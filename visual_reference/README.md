@@ -4,6 +4,11 @@
 
 > GitHub Actions в этом репозитории остаются отключёнными: файлов `.github/workflows/` нет. Создание скриншотов не выполняется автоматически.
 
+## Снимки 3D-моделей
+
+- [Новые реальные многопроекционные изображения STL, OBJ, PLY](../3d_screenshots/four_views/README.md)
+- [Скриншоты MeshLab и Meshroom без изменения разрешения](../3d_screenshots/README.md)
+
 ## Навигация
 
 - [Все Markdown и встроенные изображения](documents.md)
