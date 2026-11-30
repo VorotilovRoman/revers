@@ -7,7 +7,7 @@
 ## Снимки 3D-моделей
 
 - [Скриншоты MeshLab и Meshroom без изменения разрешения](../3d_screenshots/README.md)
-- [Ракурсы STL, OBJ и PLY непосредственно в Git](../3d_screenshots/overview/README.md)
+- [42 крупных изображения STL, OBJ и PLY](../3d_screenshots/highres/README.md)
 
 ## Навигация
 
