@@ -1,0 +1,1649 @@
+{
+  "base_commit": "fd540f916cd01ac00f12846f340ee922fb1fabb8",
+  "source_files": [
+    {
+      "path": ".gitattributes",
+      "size_in_git_bytes": 217,
+      "git_sha": "422c0ed536d7e739113f5f76ec64dbe9a598bbc8",
+      "kind": "other"
+    },
+    {
+      "path": ".idea/.gitignore",
+      "size_in_git_bytes": 98,
+      "git_sha": "b58b603fea78041071d125a30db58d79b3d49217",
+      "kind": "other"
+    },
+    {
+      "path": ".idea/inspectionProfiles/Project_Default.xml",
+      "size_in_git_bytes": 757,
+      "git_sha": "04caf68b254d37142179cc78ac16f5af2ec992d2",
+      "kind": "other"
+    },
+    {
+      "path": ".idea/inspectionProfiles/profiles_settings.xml",
+      "size_in_git_bytes": 174,
+      "git_sha": "105ce2da2d6447d11dfe32bfb846c3d5b199fc99",
+      "kind": "other"
+    },
+    {
+      "path": ".idea/modules.xml",
+      "size_in_git_bytes": 264,
+      "git_sha": "f7c112697af21b91880d4ff18172170b32258151",
+      "kind": "other"
+    },
+    {
+      "path": ".idea/revers.iml",
+      "size_in_git_bytes": 284,
+      "git_sha": "d0876a78d06ac03b5d78c8dcdb95570281c6f1d6",
+      "kind": "other"
+    },
+    {
+      "path": ".idea/vcs.xml",
+      "size_in_git_bytes": 167,
+      "git_sha": "35eb1ddfbbc029bcab630581847471d7f238ec53",
+      "kind": "other"
+    },
+    {
+      "path": "Zahvat_mehanicheskyi_creality_scan/project.obp",
+      "size_in_git_bytes": 190,
+      "git_sha": "9609badc3810034890da86fe17cabda6f73a53c8",
+      "kind": "other"
+    },
+    {
+      "path": "Zahvat_mehanicheskyi_creality_scan/pyemN_IOeU_sCgn_loBB/resources.obproj",
+      "size_in_git_bytes": 130,
+      "git_sha": "a925fb0a5e0bb00566a0230d7aa4bedb223789b7",
+      "kind": "git-lfs-pointer"
+    },
+    {
+      "path": "Zahvat_mehanicheskyi_creality_scan/pyemN_IOeU_sCgn_loBB/result/Mesh.ply",
+      "size_in_git_bytes": 133,
+      "git_sha": "df561af0e98901b2d28f8fe1822aca0436c885d1",
+      "kind": "git-lfs-pointer"
+    },
+    {
+      "path": "Zahvat_mehanicheskyi_creality_scan/sNwYJMO_lN7NwM_MkpSIV_cTJ7Sl/resources.obscan",
+      "size_in_git_bytes": 133,
+      "git_sha": "72359ccea2e28ca1e5bc867f13fe6f68abdc7cac",
+      "kind": "git-lfs-pointer"
+    },
+    {
+      "path": "Zahvat_mehanicheskyi_creality_scan/sNwYJMO_lN7NwM_MkpSIV_cTJ7Sl/result/model.ply",
+      "size_in_git_bytes": 132,
+      "git_sha": "889af4779898ea299af683bd5dcb6ef857fab655",
+      "kind": "git-lfs-pointer"
+    },
+    {
+      "path": "Zahvat_mehanicheskyi_creality_scan/sNwYJMO_lN7NwM_MkpSIV_cTJ7Sl/temp/mainLOMCache.obmc",
+      "size_in_git_bytes": 133,
+      "git_sha": "e2dab55249ef9b04a23d9e143225d3a025137dc6",
+      "kind": "git-lfs-pointer"
+    },
+    {
+      "path": "Zahvat_mehanicheskyi_creality_scan/sYzRRVa_798rof_dKQCoG_UehVm3/resources.obscan",
+      "size_in_git_bytes": 134,
+      "git_sha": "7db891e72457a3dd8cbb2c5f11b3c710ca07cee4",
+      "kind": "git-lfs-pointer"
+    },
+    {
+      "path": "Zahvat_mehanicheskyi_creality_scan/sYzRRVa_798rof_dKQCoG_UehVm3/result/Fused.ply",
+      "size_in_git_bytes": 133,
+      "git_sha": "10a7bc01c55503ac2f1dde8fc65503211ef37e17",
+      "kind": "git-lfs-pointer"
+    },
+    {
+      "path": "Zahvat_mehanicheskyi_creality_scan/sYzRRVa_798rof_dKQCoG_UehVm3/result/model.ply",
+      "size_in_git_bytes": 132,
+      "git_sha": "ec704e63772940268a489dc065618cee75540d67",
+      "kind": "git-lfs-pointer"
+    },
+    {
+      "path": "Zahvat_mehanicheskyi_creality_scan/sYzRRVa_798rof_dKQCoG_UehVm3/temp/mainLOMCache.obmc",
+      "size_in_git_bytes": 133,
+      "git_sha": "06df20232ed8b82d9128d761a5cd21e317f4d858",
+      "kind": "git-lfs-pointer"
+    },
+    {
+      "path": "Zahvat_mehanicheskyi_creality_scan/sbzjos5_kI8HAB_4M5BzS_oHFwJY/resources.obscan",
+      "size_in_git_bytes": 134,
+      "git_sha": "7b072933809f331988a3638587409411ae09b9d9",
+      "kind": "git-lfs-pointer"
+    },
+    {
+      "path": "Zahvat_mehanicheskyi_creality_scan/sbzjos5_kI8HAB_4M5BzS_oHFwJY/result/Fused.ply",
+      "size_in_git_bytes": 133,
+      "git_sha": "c826d4f4140b64c5a1bf2a52e9ecbc97e79e2154",
+      "kind": "git-lfs-pointer"
+    },
+    {
+      "path": "Zahvat_mehanicheskyi_creality_scan/sbzjos5_kI8HAB_4M5BzS_oHFwJY/result/model.ply",
+      "size_in_git_bytes": 132,
+      "git_sha": "d661f3026a163240c468c4163ac3fc697d403faf",
+      "kind": "git-lfs-pointer"
+    },
+    {
+      "path": "Zahvat_mehanicheskyi_creality_scan/sbzjos5_kI8HAB_4M5BzS_oHFwJY/temp/mainLOMCache.obmc",
+      "size_in_git_bytes": 133,
+      "git_sha": "666a168ed21b55f5b4f6589a536b2b0a98a0d70c",
+      "kind": "git-lfs-pointer"
+    },
+    {
+      "path": "Zahvat_mehanicheskyi_creality_scan/scanDataConfig.dat",
+      "size_in_git_bytes": 986,
+      "git_sha": "604cf863d1927fb1eb3a1709667eded1df35d968",
+      "kind": "other"
+    },
+    {
+      "path": "Zahvat_mehanicheskyi_creality_scan/scanParamConfig.dat",
+      "size_in_git_bytes": 2461,
+      "git_sha": "eee423b11da1fcc3a13cc68d73b1baa589dcfd4b",
+      "kind": "other"
+    },
+    {
+      "path": "Zahvat_mehanicheskyi_creality_scan/slU8j1N_zk3egL_Iowq0G_Piu9q4/resources.obscan",
+      "size_in_git_bytes": 134,
+      "git_sha": "58d1f15c88c060e3ccf8b57a3a67c7cf7df5f99d",
+      "kind": "git-lfs-pointer"
+    },
+    {
+      "path": "Zahvat_mehanicheskyi_creality_scan/slU8j1N_zk3egL_Iowq0G_Piu9q4/result/Fused.ply",
+      "size_in_git_bytes": 133,
+      "git_sha": "1929248ce71d43cbccbe3a9872929fd6bbd6d221",
+      "kind": "git-lfs-pointer"
+    },
+    {
+      "path": "Zahvat_mehanicheskyi_creality_scan/slU8j1N_zk3egL_Iowq0G_Piu9q4/result/model.ply",
+      "size_in_git_bytes": 132,
+      "git_sha": "1afef74f3149fc54f3e61bb89715104ef1828b2a",
+      "kind": "git-lfs-pointer"
+    },
+    {
+      "path": "Zahvat_mehanicheskyi_creality_scan/slU8j1N_zk3egL_Iowq0G_Piu9q4/temp/mainLOMCache.obmc",
+      "size_in_git_bytes": 133,
+      "git_sha": "146d74ba5c49fb638dea24ff0d3638ea38571635",
+      "kind": "git-lfs-pointer"
+    },
+    {
+      "path": "Zahvat_mehanicheskyi_creality_scan/thumbnail.png",
+      "size_in_git_bytes": 16019,
+      "git_sha": "3022384cb3fc6fd039a5b3adfd48bd1fa09bcf6c",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image1.jpg",
+      "size_in_git_bytes": 174079,
+      "git_sha": "4895dbf4f079bb306608286ffe7aa5604b1443d1",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image10.jpeg",
+      "size_in_git_bytes": 353982,
+      "git_sha": "a958a1570c25a2002bd8722aee86b975c9a5394b",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image11.jpeg",
+      "size_in_git_bytes": 348450,
+      "git_sha": "cf8e0d45e5e26f2d6ca3d0b551bafa7e6b139fd5",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image12.png",
+      "size_in_git_bytes": 590420,
+      "git_sha": "7a13f94841a04afba373a4d4f202c95f199a5a3d",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image13.png",
+      "size_in_git_bytes": 1248367,
+      "git_sha": "236e68ab8d3563cb48293781a63e393e4f4a23a7",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image14.png",
+      "size_in_git_bytes": 668782,
+      "git_sha": "80527a2e0124e716effe6b71631cda21e2d9234f",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image15.jpeg",
+      "size_in_git_bytes": 336299,
+      "git_sha": "63f51272154001bdac4853aa7673eafe8d342f46",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image16.jpeg",
+      "size_in_git_bytes": 358558,
+      "git_sha": "1b7cd61f30557abb5217e46ef2978561ec42f10c",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image17.jpeg",
+      "size_in_git_bytes": 357833,
+      "git_sha": "0e6e4e8b2b6d668937eb955f493e5f111b7b5323",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image18.jpeg",
+      "size_in_git_bytes": 325390,
+      "git_sha": "412187772b3e1a1e9d5b50d80b00231b8717c744",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image2.jpg",
+      "size_in_git_bytes": 675192,
+      "git_sha": "6336b26901671e1bff044130e2809bb035f460da",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image3.jpg",
+      "size_in_git_bytes": 627146,
+      "git_sha": "c495fb3540f7d6cb9e3eff82ee48a9d5ba745b14",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image4.jpg",
+      "size_in_git_bytes": 656820,
+      "git_sha": "7fc87e818494dec31849c5babc5b201f0ecaa148",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image5.jpg",
+      "size_in_git_bytes": 621484,
+      "git_sha": "477285bb7935a453404e67be4067514a25154284",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image6.jpg",
+      "size_in_git_bytes": 156992,
+      "git_sha": "bad1c8d611e7e07efb46a75dd601316f5c0cbf6c",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image7.jpeg",
+      "size_in_git_bytes": 565227,
+      "git_sha": "1254d7c2586d55999e3552efcec58b25c3b3f86e",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image8.jpeg",
+      "size_in_git_bytes": 527661,
+      "git_sha": "9694d970c87dc0e0ecd42929a6281c25cdcccdc7",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image9.jpeg",
+      "size_in_git_bytes": 371148,
+      "git_sha": "90cab9e0ffb5e13bd1f3f3f029d462d756f3631e",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР2_Воротилов/media/image1.jpg",
+      "size_in_git_bytes": 814747,
+      "git_sha": "97bade27aafee68044d0ce2444064f11fb62028a",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР2_Воротилов/media/image10.png",
+      "size_in_git_bytes": 1013049,
+      "git_sha": "31871065c6d3c5233cd61992f1425abe6305e9f2",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР2_Воротилов/media/image11.png",
+      "size_in_git_bytes": 339340,
+      "git_sha": "ca331dcd5f271c9dae8d439a3a5adf847f7fb234",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР2_Воротилов/media/image2.jpg",
+      "size_in_git_bytes": 50873,
+      "git_sha": "f0a6d6c05743aac8319191caa599afb779b5d8a0",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР2_Воротилов/media/image3.jpg",
+      "size_in_git_bytes": 137402,
+      "git_sha": "bdd2c750c9129b491525725b83a5c5686a95a4cb",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР2_Воротилов/media/image4.jpg",
+      "size_in_git_bytes": 309559,
+      "git_sha": "447b4eae30459b3b8fe661ea7acfa41a9ada8cca",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР2_Воротилов/media/image5.jpg",
+      "size_in_git_bytes": 354164,
+      "git_sha": "452841f806271917849087c4f23925366b6ab11c",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР2_Воротилов/media/image6.jpg",
+      "size_in_git_bytes": 660680,
+      "git_sha": "abb85c47a2edd5f603adb717710412619fcabe46",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР2_Воротилов/media/image7.jpg",
+      "size_in_git_bytes": 155165,
+      "git_sha": "31eaae38aa275ba5afc3b5e39924480a07f5aa72",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР2_Воротилов/media/image8.png",
+      "size_in_git_bytes": 1444818,
+      "git_sha": "4c161ddc0a69c67dca34b2b06177f1ab41076eab",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР2_Воротилов/media/image9.png",
+      "size_in_git_bytes": 1213423,
+      "git_sha": "fe9b20637485acb0abd93f2e3746eb02d6c65d4e",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР3_Воротилов/media/image1.jpg",
+      "size_in_git_bytes": 263286,
+      "git_sha": "8e4411388d2733361eb6d7da692c88fb12645512",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР3_Воротилов/media/image10.jpg",
+      "size_in_git_bytes": 166657,
+      "git_sha": "e8293dda7f4a8b4d38a79d069b1b858badaa19a1",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР3_Воротилов/media/image11.jpg",
+      "size_in_git_bytes": 117888,
+      "git_sha": "805be9d69633f95f9cc71b03f5fd2cf621983490",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР3_Воротилов/media/image12.jpg",
+      "size_in_git_bytes": 127417,
+      "git_sha": "12f767240af8578436414fb373bef5a6a0df1389",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР3_Воротилов/media/image13.jpg",
+      "size_in_git_bytes": 85958,
+      "git_sha": "911c4aa5ac3c3cf64e683fb224ba749c405810fd",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР3_Воротилов/media/image14.jpg",
+      "size_in_git_bytes": 222957,
+      "git_sha": "b42feb5be22a30809464863218d1142e661b0d81",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР3_Воротилов/media/image15.jpg",
+      "size_in_git_bytes": 406435,
+      "git_sha": "701b45a70f6562defa1dc50719e1fdabc5d9e940",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР3_Воротилов/media/image16.jpg",
+      "size_in_git_bytes": 406645,
+      "git_sha": "0a6f21f08d837aba000c4f24cde877a69f97b1df",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР3_Воротилов/media/image17.jpg",
+      "size_in_git_bytes": 410171,
+      "git_sha": "dd7f2fd2f1a5dbf8114c45978cfb10404401073d",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР3_Воротилов/media/image2.png",
+      "size_in_git_bytes": 29105,
+      "git_sha": "6e0b9d97422fc1d388be3d6ab85035fc375c804b",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР3_Воротилов/media/image3.jpg",
+      "size_in_git_bytes": 301124,
+      "git_sha": "1452a2940b19d6771ccd9dfd2ceeaca0be066c66",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР3_Воротилов/media/image4.jpg",
+      "size_in_git_bytes": 66923,
+      "git_sha": "e0ee4f634d3c987cfef49cbaac1c5433984199c8",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР3_Воротилов/media/image5.png",
+      "size_in_git_bytes": 1248367,
+      "git_sha": "236e68ab8d3563cb48293781a63e393e4f4a23a7",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР3_Воротилов/media/image6.jpg",
+      "size_in_git_bytes": 107634,
+      "git_sha": "bafdee20fff2683118669071149d0ead783c66b1",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР3_Воротилов/media/image7.jpg",
+      "size_in_git_bytes": 316995,
+      "git_sha": "6a5807ab009a294c714c131f76eb6e31d250079c",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР3_Воротилов/media/image8.jpg",
+      "size_in_git_bytes": 106172,
+      "git_sha": "87929f9ba7c6735ec3d1a6513b6631a5736d6a42",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/ЛР3_Воротилов/media/image9.png",
+      "size_in_git_bytes": 79232,
+      "git_sha": "6c16b90677768f2962241b1745a6312b73b015c9",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_ЛР_01_Анализ_объекта/media/image1.png",
+      "size_in_git_bytes": 69546,
+      "git_sha": "c567719c6daa6b244da594e39757de983a4a257e",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_ЛР_01_Анализ_объекта/media/image2.png",
+      "size_in_git_bytes": 202380,
+      "git_sha": "1fede34311061e6045e39d88bf308ebbf42462d7",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_ЛР_02_Фотограмметрия/media/image1.jpg",
+      "size_in_git_bytes": 590163,
+      "git_sha": "1768a597412107c02cfd7d71a0016a2155794335",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_ЛР_02_Фотограмметрия/media/image2.png",
+      "size_in_git_bytes": 198692,
+      "git_sha": "52195fee0fb3c37eb6c3af87027059175e54804c",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_ЛР_03_Обработка_скана/media/image1.png",
+      "size_in_git_bytes": 418228,
+      "git_sha": "2df75b6558da8d59642b23e797049a58a1f99ee8",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_ЛР_03_Обработка_скана/media/image2.png",
+      "size_in_git_bytes": 336470,
+      "git_sha": "67d2fdff3e46bb5e900a9084c961825e1952928c",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лабораторная_1/media/0a9150b6a8190deed26e79f75dfcda112d91febc.png",
+      "size_in_git_bytes": 111370,
+      "git_sha": "daaf423cc713b02ebab54b5e86203f78f5761560",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лабораторная_1/media/13b7b301f01b7c5a6f42ddb5b773d7ffc15ca10e.png",
+      "size_in_git_bytes": 51211,
+      "git_sha": "64cc2da0632e989acb71675c2c0528fd78240fb7",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лабораторная_2/media/689252bf35827ee30462c48b5af9dce7a8e14840.png",
+      "size_in_git_bytes": 108961,
+      "git_sha": "fca60053fb6e2d2f686bb3c6c03d04d82f3197c6",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лабораторная_2/media/8db7574fca82931534915d6fea9d646f4a6646f4.png",
+      "size_in_git_bytes": 96288,
+      "git_sha": "2f8b0ba79ac3ca4e12e83f8f749e565cc0d03a51",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лабораторная_2/media/e997c1088932419d9cbb1c0295e189977a5c6d2e.png",
+      "size_in_git_bytes": 96727,
+      "git_sha": "d64f00f146ad31069e954bbfcb752436f836e0d0",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лабораторная_3/media/0f7763da75d0fca333a10bb2f43fa1a66287aa8b.png",
+      "size_in_git_bytes": 89827,
+      "git_sha": "18f02317aecf26421abb748d992291e96226c0c5",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лабораторная_3/media/ff6781a6e10ea7a9ad93c61cdb825eeb71105f98.png",
+      "size_in_git_bytes": 136109,
+      "git_sha": "f7d02eb67c4ce5a372ce8a9ebaf92d0bf0ba8b5f",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лабораторная_4/media/1a2ba95aafb423ee0124301f737027b4b5f6b6f1.png",
+      "size_in_git_bytes": 98367,
+      "git_sha": "55bafc5a70a1f6a2f5b72a102b976af6224b1489",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лабораторная_4/media/a2f04211ed307da643b0b48b18db2c1a2d22426f.png",
+      "size_in_git_bytes": 67292,
+      "git_sha": "529e231b6d8e8af17a3f0913f171eff5abb72981",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лабораторная_5/media/01068c0996c663e98a82bb058d79ad33ba3cdee4.png",
+      "size_in_git_bytes": 66758,
+      "git_sha": "875d7de7c7896128888f2bbf21e6b5afbbaad2d1",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лабораторная_5/media/726e720588d86a2b535cd154e873bd9d4c7752a2.png",
+      "size_in_git_bytes": 7731,
+      "git_sha": "9f60623b18a539f165213efadd0fa41d86868d7c",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лабораторная_5/media/a0d4ff5a5e8d4ca14c12672f77a73e4f0c7054c2.png",
+      "size_in_git_bytes": 88369,
+      "git_sha": "cbe78a7d0fa9c3580d917337994d6c15a926a6fe",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лабораторная_6/media/82ded0583f06cc7cfceb661fa28e1f33e049362e.png",
+      "size_in_git_bytes": 90523,
+      "git_sha": "9d1cc0f8d5702612e396a22253bf79022cafa330",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лабораторная_6/media/88cdd676f98e1f6fc585c9c9b7af5a10643e8c7b.png",
+      "size_in_git_bytes": 148672,
+      "git_sha": "e7ac8795289c2f6b82e34d7bd4acf4bbb8342fc1",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лабораторная_6/media/d5c42cffe655c1c21e69ec7f7149d7437a1e6a69.png",
+      "size_in_git_bytes": 52252,
+      "git_sha": "0b7dd0557040e80a34f2372c2104c2e86ec9a594",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лабораторная_6/media/d81f01d4e376be61eef138c4f9bb1384256b9e9e.png",
+      "size_in_git_bytes": 102429,
+      "git_sha": "04a8ec4fd8b271ed598d01bc30d8b4b453aab2fb",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_1/media/04486116f26028811cea9b470fe8962c7727d9d9.png",
+      "size_in_git_bytes": 147118,
+      "git_sha": "daab46a3fce491b903f0bb2758be854d2c6f0ad6",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_1/media/0e3311bf8ec56a6e1d758c9ea7ab5a9a575366ee.png",
+      "size_in_git_bytes": 16056,
+      "git_sha": "bdcc4e1cec981567525501d4f2a2473408f87df6",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_1/media/14623fffe01f53d2a537ed85b46732e24a8a5c2e.png",
+      "size_in_git_bytes": 71871,
+      "git_sha": "2cb5a371a3c1dff28a7e999d59c5c1aa0baf306f",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_1/media/1785d4a7b99188286a253a2e4a592ea73068a619.png",
+      "size_in_git_bytes": 8868,
+      "git_sha": "98362458f00745c03cad7d71be142cc571e14c3f",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_1/media/508d496f787bf179035192e8e2773da39613992d.png",
+      "size_in_git_bytes": 89780,
+      "git_sha": "5b81f78e667b31c78fdb06227117f0886f3c918e",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_1/media/69ec8077b1b0eca479818035226556fb833fe30f.png",
+      "size_in_git_bytes": 8448,
+      "git_sha": "eadca9a0764ae509050fb56175f196b0b191359f",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_1/media/74d2d7e1e0fc0a5aeec96c2ec8d82da7fffbf6c9.png",
+      "size_in_git_bytes": 155575,
+      "git_sha": "c937c11461981aaf7d6c76b1b74a4a7fa2995c51",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_1/media/7996f16885c244fea79a04663730c2725a0d4300.png",
+      "size_in_git_bytes": 105628,
+      "git_sha": "633fe3c12ae60a6c168107740a2f8c86561b3455",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_1/media/7e9de67f3262a10abf3cff4dab0bc250912b4c6f.png",
+      "size_in_git_bytes": 6539,
+      "git_sha": "2dc3ccc91a6cf8529a4311ab84aa06c6a7e6c36b",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_1/media/88511416aff9bbefcdb5c8201276f163ab874951.png",
+      "size_in_git_bytes": 8080,
+      "git_sha": "928cd9acad92b2f040ecb9c47a57cc7b0458a459",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_1/media/8bcdeaf9687b0f9fbb5df8fcce1e08eb069d1df5.png",
+      "size_in_git_bytes": 11243,
+      "git_sha": "e3a883fbd8d37cb816d52f5acf88dfaed386cb31",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_1/media/ad0c5cb91743a2931c65f9422e645780730796f2.png",
+      "size_in_git_bytes": 8267,
+      "git_sha": "a996a69d6088c046f7b302763758fd9f23da9f8f",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_1/media/b5dbffd7263194c1aa603e00d6e0eef318983fd1.png",
+      "size_in_git_bytes": 6185,
+      "git_sha": "f8af85db58e02652c5e335876fd5aa3e7f0fcad2",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_1/media/c7d0d2ee4e0288083f62e339d46797612025ad5c.png",
+      "size_in_git_bytes": 120452,
+      "git_sha": "81f60f2500cb9642c7860f8832d97dcaa7832367",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_1/media/dac2a61763cd6f1d27f54bfce5dff118e4e766ef.png",
+      "size_in_git_bytes": 143531,
+      "git_sha": "16f84c77b5260efee4e794c63bbd4078f9f67128",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_1/media/e3588dc93fa6ae824e42a5a1e5f3ff6aaa7f7d36.png",
+      "size_in_git_bytes": 115722,
+      "git_sha": "c64af7287cc7c2140fe8efaf653014da4fbd9dfd",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_1/media/f5c856e42124925e7075a0adce6df51b4e56addc.png",
+      "size_in_git_bytes": 7033,
+      "git_sha": "ab1ed0636fccc867e2be68bd0304945284a40a8c",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_1/media/f69a92e4826fb5c740a979a149e7bddb6b10c401.png",
+      "size_in_git_bytes": 5770,
+      "git_sha": "e7f42b40a36b5a4c13e28bc20038e8862be9ada4",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_1/media/f702236614e5e17e20dd38d4242208b06bf29079.png",
+      "size_in_git_bytes": 114259,
+      "git_sha": "c5a598af6ae526421cbb18a8e508fb425547f1f3",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_1/media/fdd28eaea184a8a635c694508166b11cc99cf48a.png",
+      "size_in_git_bytes": 8135,
+      "git_sha": "d22c32ff7f3ecf420c10bb6537f631e934fe5c8e",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_2/media/0bb60659e7156099ae88e8712590021e205f92e5.png",
+      "size_in_git_bytes": 62292,
+      "git_sha": "57195c6c90b7403762701bcaef98d7d4dc241c32",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_2/media/1380d5592b8053514f5a5430c49da664a7e719a7.png",
+      "size_in_git_bytes": 17674,
+      "git_sha": "8a0956d4acafbcf93f3c3e55fbc8595057c5b7f8",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_2/media/1785d4a7b99188286a253a2e4a592ea73068a619.png",
+      "size_in_git_bytes": 8868,
+      "git_sha": "98362458f00745c03cad7d71be142cc571e14c3f",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_2/media/18b2b24bfaa7e0941a63181355aeebedc17b8a96.png",
+      "size_in_git_bytes": 68927,
+      "git_sha": "a254b6ddef8d307c5c9012a48a51a43bfed592f8",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_2/media/2a25352c4b29f534935259bff43f26f5553e4708.png",
+      "size_in_git_bytes": 9037,
+      "git_sha": "a9508b8773a7d217a79a43828e58b6497adce8a4",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_2/media/3be41dba9b376151e5bf8117a5c6a0fa984a2af3.png",
+      "size_in_git_bytes": 128214,
+      "git_sha": "e6101b1a64e0a6248df7d09eba2874889cd3e443",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_2/media/53b85db78d27a0536ed49bd48da573c0d59a6db8.png",
+      "size_in_git_bytes": 100854,
+      "git_sha": "07abcc0b5a0e34dda5a14ea82c81de6e54a282f1",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_2/media/5b52b914dda8bcd284ddaaa2e7b92b2c3b5ab9c0.png",
+      "size_in_git_bytes": 6197,
+      "git_sha": "fce9594c317cb626cfc9f336db68bc2d1af18356",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_2/media/913e2416ef2ea95f732c9bb12c0c7c30b578730c.png",
+      "size_in_git_bytes": 137670,
+      "git_sha": "5bb111c8d397f23c59b205ec27d62c1848bfe750",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_2/media/97e9765b6b84f388f9925279b9b6b727b75d68ad.png",
+      "size_in_git_bytes": 133554,
+      "git_sha": "d666f837c59d0de50e0650848ccc6ed36c353560",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_2/media/a2bc98774ac1ad3e4fa9bb4f6b250a7ad28faa79.png",
+      "size_in_git_bytes": 19720,
+      "git_sha": "a32523240ee36e9fd234f1dbec278d04ea3628c9",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_2/media/a63ae14f37aece85143681c33e9e83c0db2ab0eb.png",
+      "size_in_git_bytes": 119209,
+      "git_sha": "8201ba2829166a89d275fc8f19433ae624df314a",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_2/media/aedba5af0fca78ae74cabc6e5363a1dc9a7dc0c5.png",
+      "size_in_git_bytes": 113639,
+      "git_sha": "ad1cb85dd44bf745ad1ee5acd6710d9b053bc55d",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_2/media/b78072ad2f4ac4b39d7c1d5cacba571acedd2e56.png",
+      "size_in_git_bytes": 76011,
+      "git_sha": "bf5d77f45508b0f979bd8a9ba0d5bb424d6ed2dc",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_2/media/c580089e7a5ee75f0d462b62126227e354cd223f.png",
+      "size_in_git_bytes": 9392,
+      "git_sha": "1ed3e8724619f26897346333abc54d0c04549098",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_2/media/dfbe9482f5a5fe0c044c3280c84a39a349325c92.png",
+      "size_in_git_bytes": 4907,
+      "git_sha": "d38c6eac31a117290c627dfd9ea0f93ee2a73b8f",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_2/media/e1128960df77803d1b8f43d7ba51822be37893a8.png",
+      "size_in_git_bytes": 8111,
+      "git_sha": "73c4f5e2e2e58054a25f6dcaa542e66cdba75cec",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_2/media/ed6ec259ef590b31f235832f983a82e489acf261.png",
+      "size_in_git_bytes": 11191,
+      "git_sha": "9d7eefe010759a8c269cfb7006e17d6077e5f345",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_2/media/f5c856e42124925e7075a0adce6df51b4e56addc.png",
+      "size_in_git_bytes": 7033,
+      "git_sha": "ab1ed0636fccc867e2be68bd0304945284a40a8c",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_3/media/0e15a92aeeb4ec971a65f53494493e9734e0d29f.png",
+      "size_in_git_bytes": 81861,
+      "git_sha": "8bdbcf332e5e422e8726f071c6b8f646082b2bd0",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_3/media/19b33b83a03e6160fd572bedf31e6c294d4329bb.png",
+      "size_in_git_bytes": 36675,
+      "git_sha": "82c7c2201803d3154f07452658881735f3bf284f",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_3/media/38293443c1173a15724c7cc41dd288637db30e2f.png",
+      "size_in_git_bytes": 124249,
+      "git_sha": "cfb39dac0ed8de8be1f3ab932d69abb39797bc4b",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_3/media/4060e213580cfa680cf9e33a82c31ec3e20d7f94.png",
+      "size_in_git_bytes": 137852,
+      "git_sha": "10a465287c2f20e33d647fdbe2ade81cd05cfebb",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_3/media/42ce90d4df4d4b26ce3ec00100343240e0eed8c4.png",
+      "size_in_git_bytes": 102438,
+      "git_sha": "8e01dc7a528be9e9928ff6e95f3ffd49e89e68c6",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_3/media/5b48d07a2cef885f30a98c9128eecc27f7b35db4.png",
+      "size_in_git_bytes": 162783,
+      "git_sha": "cbc71c23ad82a299caa8f02a4de155f54d3d503a",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_3/media/6ea31563af2cd50056a7ec70bd967242d6fe3745.png",
+      "size_in_git_bytes": 91043,
+      "git_sha": "1076810c35f9452e295a700890ae8d0a2e0eabe1",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_3/media/8262f182093a6e56622a1dfbfb4434c27daa2d97.png",
+      "size_in_git_bytes": 152208,
+      "git_sha": "0f7c7e9d736d4fef75b90b70f39c0d06c9fbdb57",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_3/media/94d8c913ef675f8f45b383c73227ce93c4044e2c.png",
+      "size_in_git_bytes": 137660,
+      "git_sha": "e76cc61a383e97cdeba55ec2a246ae2d15a599d9",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_3/media/a4088383cd40d5f7633b3ee87ba7f5356f512f3d.png",
+      "size_in_git_bytes": 138634,
+      "git_sha": "6a0b268d7cde516bc174d247822ff2d2f9fd136a",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_3/media/b9226b06c3e65f2db94658d40fc738124761d113.png",
+      "size_in_git_bytes": 5864,
+      "git_sha": "7d87913ada1d340665a757c2df4e0236e8962a24",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_3/media/e37aec2de82dde41bac1ab295f92c17be37a6177.png",
+      "size_in_git_bytes": 10035,
+      "git_sha": "7a05b6d2e6c246248225bff4bbb4ed40967a72d5",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_3/media/e9bcc5970b37e4cc97410fc4a38c85c11ae543db.png",
+      "size_in_git_bytes": 10373,
+      "git_sha": "15eff4c742919d0e9e7873fcef5e186d4bb265c4",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_3/media/f2af3aa2e033966398d6085eff06d40f56e541f1.png",
+      "size_in_git_bytes": 10825,
+      "git_sha": "6cda67cfc18058c4630efedde0f0b69be9c8183f",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_4/media/023d01effd8a39eaf4f4d95ba027de00f081c5ed.png",
+      "size_in_git_bytes": 97196,
+      "git_sha": "f12ac0f4f77cde61632caa4b3f65ccadaf0fe694",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_4/media/06a881b18066b28e82551db7dd172545bf0e62e8.png",
+      "size_in_git_bytes": 125254,
+      "git_sha": "3820225a4db48dbf029dcb5a9622442fd5b4a970",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_4/media/2095d8ee5a25e520f51cf6b3c62d12d1e0f24ae3.png",
+      "size_in_git_bytes": 111281,
+      "git_sha": "e1487006023d812afd1a3e55b21c70387144b163",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_4/media/30b7c65b4f42414986f4706a1b2c66c3b2ae9856.png",
+      "size_in_git_bytes": 14626,
+      "git_sha": "b753b4a1a2604fb51cdd9c8123212cdcee4c0f8d",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_4/media/4063ad590008eeafbfa48f867bc2e5a068267d35.png",
+      "size_in_git_bytes": 140847,
+      "git_sha": "5afe7c24fdedd94ed4cf46ad46825f79e22c3070",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_4/media/61589f02828bc5f96b70f2cc112a9f420433a052.png",
+      "size_in_git_bytes": 146722,
+      "git_sha": "e565e81afe25f6632fa964fb5777c1681b040afa",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_4/media/7775ac18c04ddfe2571c64ae4b1cb433328101f1.png",
+      "size_in_git_bytes": 3970,
+      "git_sha": "196538f13965b2e2593117a0c6bf56b711d4426f",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_4/media/87a483d6bdc60c69a8af9050f35117b2ade5db03.png",
+      "size_in_git_bytes": 9506,
+      "git_sha": "5a7454a9060cc9f433a38ace91167c46111b0441",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_4/media/8fa16346b467ab82899f87143d45a76aea2f52b3.png",
+      "size_in_git_bytes": 136336,
+      "git_sha": "e8727b350e07b04c1041c050008ca6432505c354",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_4/media/b2f4900dc46282afe3df707b7b56dfedbd0c0b73.png",
+      "size_in_git_bytes": 8779,
+      "git_sha": "d5a9f8aedef440d47702af57a7f2380d152f93e4",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_4/media/ba8f29fa9538634bafdaac1c2a8f361b2dbd514b.png",
+      "size_in_git_bytes": 6429,
+      "git_sha": "903c9da3b4dacf0a3b90cb0ff9f0a93b6fc451d1",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_4/media/bf77ca76f1770de172feea711f9b7d41d142f79f.png",
+      "size_in_git_bytes": 79896,
+      "git_sha": "6b395846438172a7495bb6e0b8902006a9dade64",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_4/media/dec809792b0864814923b132602bc7c5610e5fd5.png",
+      "size_in_git_bytes": 111641,
+      "git_sha": "5dcb26e6afc4a3edec8962bd0682de6de89e10c3",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_4/media/f5077eb03b619c73651f94acd8cb62f125c4bd9f.png",
+      "size_in_git_bytes": 11387,
+      "git_sha": "b892f6422c29242fbf6d71be1d83133ab35a5e00",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_4/media/fb198693f5d6ab3cc6e6ff0bcadf41397edd2833.png",
+      "size_in_git_bytes": 109060,
+      "git_sha": "de54c718d4dd2ecda24f47b8d40936192eba732d",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_5/media/05b5cfb7f6edb2628de266ecc07c2249ee55518c.png",
+      "size_in_git_bytes": 90749,
+      "git_sha": "d74fc1697cf762e09a6d31cf3ee06d393b2671a5",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_5/media/07fd98c2485fcabaca19d4f3929e5946f7abaa45.png",
+      "size_in_git_bytes": 115633,
+      "git_sha": "5fd5766dc3d9ac4dd1a55b971c2f30bb16b62864",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_5/media/17ac4f13049dc06a45c5fa22cf69c7bae9d37828.png",
+      "size_in_git_bytes": 9037,
+      "git_sha": "276b022172460d692e82bef864b7c68cd1d38de1",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_5/media/1c71ee24982aa3e7dc04c72c8ed649f3833364f3.png",
+      "size_in_git_bytes": 11397,
+      "git_sha": "a2d520f245f140cc0f73fe2947e05fb799e5c29b",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_5/media/217e9177725ea42f8c8a143afef479662aecdae8.png",
+      "size_in_git_bytes": 90210,
+      "git_sha": "d07234aa7bddc4f9e6ac1d3aa0bfd80db3468011",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_5/media/34a1798f8b4a84d25f5c849575723237547f0db3.png",
+      "size_in_git_bytes": 136274,
+      "git_sha": "33accda79a63b84deb275bdd9f56bb33f1e7fec2",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_5/media/4bde4c253fe888ae0c3d01bc8718069e06740825.png",
+      "size_in_git_bytes": 159009,
+      "git_sha": "e757140c6c7b2a4219ecad643e2226108514492a",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_5/media/6281f0609930cd7355fe7ba6f631dc91e3778215.png",
+      "size_in_git_bytes": 107913,
+      "git_sha": "97937412f8999774f514fce9d6b87c6eb05d91ca",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_5/media/8b18b262e41aa710649ca713dc57bdfb7c7b8c47.png",
+      "size_in_git_bytes": 113922,
+      "git_sha": "531c92765a9835f7fed6b56ebb26e133a33d924e",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_5/media/ab617eddaced76665ce9b9dbd52cc947efb59fff.png",
+      "size_in_git_bytes": 8205,
+      "git_sha": "4349eb0b4b9e19ddacf8ccd7418721647ae4871b",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_5/media/c6e97287aa7290beacdb6f3bca05d49b777c2637.png",
+      "size_in_git_bytes": 77920,
+      "git_sha": "a66246e058e1210400a68f1cefbb6cc81a6da80a",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_5/media/d4f0d3beb0f24ce18f31bc0f588be28fda267f46.png",
+      "size_in_git_bytes": 126543,
+      "git_sha": "c84d015c4a49ce41d65f6b1a6c3beed6649daa57",
+      "kind": "raster-image"
+    },
+    {
+      "path": "md_assets/МУ_лекция_5/media/da6b3543da16b384d1875740fe47b8cd68db61c5.png",
+      "size_in_git_bytes": 13120,
+      "git_sha": "9c48dc62752b56c2e459d498b1bab60825668132",
+      "kind": "raster-image"
+    },
+    {
+      "path": "photogrammetry/Модель 1.obj",
+      "size_in_git_bytes": 133,
+      "git_sha": "4e7087afcfc0c0bfe0500bcbe3031c81a135807c",
+      "kind": "git-lfs-pointer"
+    },
+    {
+      "path": "photogrammetry/Модель 2.obj",
+      "size_in_git_bytes": 133,
+      "git_sha": "85a1db7160ce61cb75564541ce45f11cb38ee425",
+      "kind": "git-lfs-pointer"
+    },
+    {
+      "path": "photogrammetry/Модель 3.obj",
+      "size_in_git_bytes": 133,
+      "git_sha": "1d956a67fa3e6156ce61a0eabcc805c70cc3b6da",
+      "kind": "git-lfs-pointer"
+    },
+    {
+      "path": "photogrammetry/модель 1.png",
+      "size_in_git_bytes": 3168617,
+      "git_sha": "7df78745360b03a62c81b2cd207bc30805d9f510",
+      "kind": "raster-image"
+    },
+    {
+      "path": "photogrammetry/модель 2.png",
+      "size_in_git_bytes": 2511614,
+      "git_sha": "15f3dab92875210af48d1607d863388e3de5b2ce",
+      "kind": "raster-image"
+    },
+    {
+      "path": "photogrammetry/модель 3.png",
+      "size_in_git_bytes": 1710771,
+      "git_sha": "500d34bedebdab3f4bff9f1e7ec71d4991986a83",
+      "kind": "raster-image"
+    },
+    {
+      "path": "scripts/docx_to_md.py",
+      "size_in_git_bytes": 3733,
+      "git_sha": "b63e8802b1b42ab264474d865b0dceaaf430065c",
+      "kind": "other"
+    },
+    {
+      "path": "ЛР1_Воротилов.docx",
+      "size_in_git_bytes": 8948794,
+      "git_sha": "408a216d659afc955e7a5e66d1a1cc0a4538b313",
+      "kind": "docx"
+    },
+    {
+      "path": "ЛР1_Воротилов.md",
+      "size_in_git_bytes": 33467,
+      "git_sha": "2ba2be01f740846ed3208c047b3010ec6bbd6d0f",
+      "kind": "markdown"
+    },
+    {
+      "path": "ЛР2_Воротилов.docx",
+      "size_in_git_bytes": 6089595,
+      "git_sha": "3de37ed5870eca5906db1b228fec504c31e2fde9",
+      "kind": "docx"
+    },
+    {
+      "path": "ЛР2_Воротилов.md",
+      "size_in_git_bytes": 63688,
+      "git_sha": "10b3044ff55df22a06a96d596de915e804de3705",
+      "kind": "markdown"
+    },
+    {
+      "path": "ЛР3_Воротилов.docx",
+      "size_in_git_bytes": 3883541,
+      "git_sha": "2274ea113abfb080b01d8cb9bba21e72c89d2000",
+      "kind": "docx"
+    },
+    {
+      "path": "ЛР3_Воротилов.md",
+      "size_in_git_bytes": 54569,
+      "git_sha": "e4a4d570800c77fe02112b65a13020acae383547",
+      "kind": "markdown"
+    },
+    {
+      "path": "МУ_ЛР_01_Анализ_объекта.docx",
+      "size_in_git_bytes": 291256,
+      "git_sha": "d80fdd2eebdc9a76f0a4559e674c7cf676aaa92f",
+      "kind": "docx"
+    },
+    {
+      "path": "МУ_ЛР_01_Анализ_объекта.md",
+      "size_in_git_bytes": 33388,
+      "git_sha": "b135830be06c4afd80ee906baf08b6a308450f41",
+      "kind": "markdown"
+    },
+    {
+      "path": "МУ_ЛР_02_Фотограмметрия.docx",
+      "size_in_git_bytes": 809913,
+      "git_sha": "5c441c41ab94ca0478b61a04a8417ad5b2611fe2",
+      "kind": "docx"
+    },
+    {
+      "path": "МУ_ЛР_02_Фотограмметрия.md",
+      "size_in_git_bytes": 25681,
+      "git_sha": "552642fe2c8d864f92e2dfed29b7f69e6fd2268d",
+      "kind": "markdown"
+    },
+    {
+      "path": "МУ_ЛР_03_Обработка_скана.docx",
+      "size_in_git_bytes": 783033,
+      "git_sha": "6e2ec4bc8d7a550fae8e9c7f5680cf40b32a48f8",
+      "kind": "docx"
+    },
+    {
+      "path": "МУ_ЛР_03_Обработка_скана.md",
+      "size_in_git_bytes": 33928,
+      "git_sha": "96757a8abb395ca9d5a0792a2ffcbb63e0aec23a",
+      "kind": "markdown"
+    },
+    {
+      "path": "МУ_лабораторная_1.docx",
+      "size_in_git_bytes": 175024,
+      "git_sha": "d0756761989ec966520f4176cb801205dc789614",
+      "kind": "docx"
+    },
+    {
+      "path": "МУ_лабораторная_1.md",
+      "size_in_git_bytes": 38319,
+      "git_sha": "6b51e38bdabbcb771bc8186ccde6d672111713f1",
+      "kind": "markdown"
+    },
+    {
+      "path": "МУ_лабораторная_2.docx",
+      "size_in_git_bytes": 307493,
+      "git_sha": "a15eccdd97a9b1b0c3689d4272612aa383313b76",
+      "kind": "docx"
+    },
+    {
+      "path": "МУ_лабораторная_2.md",
+      "size_in_git_bytes": 34828,
+      "git_sha": "592f1c501b145a12f0e8bdc0c875180fc8d17278",
+      "kind": "markdown"
+    },
+    {
+      "path": "МУ_лабораторная_3.docx",
+      "size_in_git_bytes": 236292,
+      "git_sha": "2899ebd11e34130f34438a7112beddf65d5ea0e5",
+      "kind": "docx"
+    },
+    {
+      "path": "МУ_лабораторная_3.md",
+      "size_in_git_bytes": 39360,
+      "git_sha": "596a5a0e8189b181fa566639b56e8760744b4e97",
+      "kind": "markdown"
+    },
+    {
+      "path": "МУ_лабораторная_4.docx",
+      "size_in_git_bytes": 181281,
+      "git_sha": "70623abe07af3f633ac37ed4693a70e175834bc3",
+      "kind": "docx"
+    },
+    {
+      "path": "МУ_лабораторная_4.md",
+      "size_in_git_bytes": 33038,
+      "git_sha": "284e08ce2f6329bdc98dd169fb7291ab9c327bbb",
+      "kind": "markdown"
+    },
+    {
+      "path": "МУ_лабораторная_5.docx",
+      "size_in_git_bytes": 174026,
+      "git_sha": "dda291cde0872e8f0abede56b7fceee57d173b44",
+      "kind": "docx"
+    },
+    {
+      "path": "МУ_лабораторная_5.md",
+      "size_in_git_bytes": 36532,
+      "git_sha": "32d8f55100b8696cc1b79799082c9fedccc26a93",
+      "kind": "markdown"
+    },
+    {
+      "path": "МУ_лабораторная_6.docx",
+      "size_in_git_bytes": 392291,
+      "git_sha": "fda058db764eeaa8233bfc6242fcfd1f68289c07",
+      "kind": "docx"
+    },
+    {
+      "path": "МУ_лабораторная_6.md",
+      "size_in_git_bytes": 48796,
+      "git_sha": "41730bebac19a1bb91ab377c19e0a4ff7e6e9736",
+      "kind": "markdown"
+    },
+    {
+      "path": "МУ_лекция_1.docx",
+      "size_in_git_bytes": 1111060,
+      "git_sha": "7ef1e3f853c8bd45efc555c9bcc30a8cca2d67ea",
+      "kind": "docx"
+    },
+    {
+      "path": "МУ_лекция_1.md",
+      "size_in_git_bytes": 80827,
+      "git_sha": "0d5148d6301f6dae063d62ec776e3476c3f8ea76",
+      "kind": "markdown"
+    },
+    {
+      "path": "МУ_лекция_2.docx",
+      "size_in_git_bytes": 998209,
+      "git_sha": "3f93a885a3740966b4cf04fd94651d62b98bc3b4",
+      "kind": "docx"
+    },
+    {
+      "path": "МУ_лекция_2.md",
+      "size_in_git_bytes": 65540,
+      "git_sha": "136183afcd5f9be3664316e2165a844b22d1019b",
+      "kind": "markdown"
+    },
+    {
+      "path": "МУ_лекция_3.docx",
+      "size_in_git_bytes": 1147972,
+      "git_sha": "ee980d318a6b3abc6e3f5fd217854fabec8bf25c",
+      "kind": "docx"
+    },
+    {
+      "path": "МУ_лекция_3.md",
+      "size_in_git_bytes": 60216,
+      "git_sha": "674b341e3160fdc00caa296397a69dd811b048eb",
+      "kind": "markdown"
+    },
+    {
+      "path": "МУ_лекция_4.docx",
+      "size_in_git_bytes": 1059861,
+      "git_sha": "6d09102bf85e70dbd7b880edc27a2771bdb7d82c",
+      "kind": "docx"
+    },
+    {
+      "path": "МУ_лекция_4.md",
+      "size_in_git_bytes": 56562,
+      "git_sha": "1de1eb4f0cbb821a074256bfb964eefd28b2a9aa",
+      "kind": "markdown"
+    },
+    {
+      "path": "МУ_лекция_5.docx",
+      "size_in_git_bytes": 1004076,
+      "git_sha": "c9e6deb034870f8c7cc899010c51a20f15bea912",
+      "kind": "docx"
+    },
+    {
+      "path": "МУ_лекция_5.md",
+      "size_in_git_bytes": 51138,
+      "git_sha": "f9588ccacafa41de10325de1e06fedc6ca997736",
+      "kind": "markdown"
+    },
+    {
+      "path": "Протокол_ЛР_01.xlsx",
+      "size_in_git_bytes": 17967,
+      "git_sha": "ab42d0c8f17faa366c5d76bee67b7b36e21d561c",
+      "kind": "spreadsheet"
+    },
+    {
+      "path": "Протокол_ЛР_02.xlsx",
+      "size_in_git_bytes": 13625,
+      "git_sha": "b1f0a2a9951416612788a4277af57640c7319e37",
+      "kind": "spreadsheet"
+    },
+    {
+      "path": "Протокол_ЛР_03.xlsx",
+      "size_in_git_bytes": 13770,
+      "git_sha": "1c857fa9c92e47dcf11742d1a731b858a79cafab",
+      "kind": "spreadsheet"
+    },
+    {
+      "path": "набор фото/IMG_4512 (2).jpeg",
+      "size_in_git_bytes": 2887231,
+      "git_sha": "0652927767e6eea0a3882c8622491afb3f759235",
+      "kind": "raster-image"
+    },
+    {
+      "path": "набор фото/IMG_4513 (3).jpeg",
+      "size_in_git_bytes": 3014886,
+      "git_sha": "0e865123ee299af03443fb149c2adaef0b1e0284",
+      "kind": "raster-image"
+    },
+    {
+      "path": "набор фото/IMG_4514 (3).jpeg",
+      "size_in_git_bytes": 2929323,
+      "git_sha": "e525f7160d07981471b19a8ee0002ca266ded6ae",
+      "kind": "raster-image"
+    },
+    {
+      "path": "набор фото/IMG_4515 (3).jpeg",
+      "size_in_git_bytes": 3056809,
+      "git_sha": "2ad6e434b24da08d0fffea792aeaf1f0d9367c0d",
+      "kind": "raster-image"
+    },
+    {
+      "path": "набор фото/IMG_4516 (2).jpeg",
+      "size_in_git_bytes": 2986508,
+      "git_sha": "dd6af346d4b0340671c86ed10e6232ee2d26810e",
+      "kind": "raster-image"
+    },
+    {
+      "path": "набор фото/IMG_4517 (3).jpeg",
+      "size_in_git_bytes": 2909772,
+      "git_sha": "1224ea6d562ea9bd2d26554fb254fd89863054ec",
+      "kind": "raster-image"
+    },
+    {
+      "path": "набор фото/IMG_4518 (2).jpeg",
+      "size_in_git_bytes": 2852884,
+      "git_sha": "3f47fd739b3e822b755721470738c58835a79a2a",
+      "kind": "raster-image"
+    },
+    {
+      "path": "набор фото/IMG_4519 (2).jpeg",
+      "size_in_git_bytes": 2847841,
+      "git_sha": "b00770bde96b81703e6b806958a346b2736e885c",
+      "kind": "raster-image"
+    },
+    {
+      "path": "набор фото/IMG_4520 (2).jpeg",
+      "size_in_git_bytes": 2885136,
+      "git_sha": "e2527993f1d2f06d7da970b2f5cb9a375912fdf1",
+      "kind": "raster-image"
+    },
+    {
+      "path": "набор фото/IMG_4521 (2).jpeg",
+      "size_in_git_bytes": 2723353,
+      "git_sha": "1041c1ff125420c5070e249c53918b2ead9f6a14",
+      "kind": "raster-image"
+    },
+    {
+      "path": "набор фото/IMG_4522.jpeg",
+      "size_in_git_bytes": 2714533,
+      "git_sha": "89c9b58bd581033af6baedaefac7b4a2c10c115e",
+      "kind": "raster-image"
+    },
+    {
+      "path": "набор фото/IMG_4523.jpeg",
+      "size_in_git_bytes": 2711452,
+      "git_sha": "8898030c389d0d870cd68105992e7060a9db9c82",
+      "kind": "raster-image"
+    },
+    {
+      "path": "набор фото/IMG_4524 (1).jpeg",
+      "size_in_git_bytes": 2723049,
+      "git_sha": "3926b61eaa4b11e6b09e1aa299af541536b72330",
+      "kind": "raster-image"
+    },
+    {
+      "path": "набор фото/IMG_4525 (1).jpeg",
+      "size_in_git_bytes": 2931074,
+      "git_sha": "86678f5988a7f0ce5b3c5fb6d3cc542a985f1f1c",
+      "kind": "raster-image"
+    },
+    {
+      "path": "набор фото/IMG_4526 (1).jpeg",
+      "size_in_git_bytes": 2735635,
+      "git_sha": "d57f60533cb6d708283ca0be989cc440c55c62cd",
+      "kind": "raster-image"
+    },
+    {
+      "path": "набор фото/IMG_4527 (2).jpeg",
+      "size_in_git_bytes": 2795883,
+      "git_sha": "410c8f04de293decf2652bc274a8be0a8d4a2d63",
+      "kind": "raster-image"
+    },
+    {
+      "path": "набор фото/IMG_4528 (2).jpeg",
+      "size_in_git_bytes": 2903180,
+      "git_sha": "c0e11f88ef1869ccf76c2dc16d51076031fd5350",
+      "kind": "raster-image"
+    },
+    {
+      "path": "набор фото/IMG_4529.jpeg",
+      "size_in_git_bytes": 2585674,
+      "git_sha": "15228fb60588fa770f850489fa2666c1ae90e5c1",
+      "kind": "raster-image"
+    },
+    {
+      "path": "набор фото/IMG_4530 (2).jpeg",
+      "size_in_git_bytes": 2718190,
+      "git_sha": "c9936a8e763e81036aeb07a45d10316b4fe5d2fb",
+      "kind": "raster-image"
+    },
+    {
+      "path": "набор фото/IMG_4531 (2).jpeg",
+      "size_in_git_bytes": 2818741,
+      "git_sha": "2f46656a3812f57910e34ec91d57642e915ac0c3",
+      "kind": "raster-image"
+    },
+    {
+      "path": "набор фото/IMG_4532 (2).jpeg",
+      "size_in_git_bytes": 2591017,
+      "git_sha": "0f91c76bd60bc395d30abd7953df2c40cd0f5ced",
+      "kind": "raster-image"
+    },
+    {
+      "path": "набор фото/IMG_4533 (1).jpeg",
+      "size_in_git_bytes": 2536135,
+      "git_sha": "769479c2aedff21862dbd41850dda6fc842e4c44",
+      "kind": "raster-image"
+    },
+    {
+      "path": "набор фото/IMG_4534 (2).jpeg",
+      "size_in_git_bytes": 2621744,
+      "git_sha": "9cfa650c1b05984cf58cbb703c0eab4ef0fffec5",
+      "kind": "raster-image"
+    },
+    {
+      "path": "набор фото/IMG_4535 (1).jpeg",
+      "size_in_git_bytes": 2660959,
+      "git_sha": "5962d50fec4e97ab484a850a61248f6618496462",
+      "kind": "raster-image"
+    },
+    {
+      "path": "набор фото/IMG_4536.jpeg",
+      "size_in_git_bytes": 2611464,
+      "git_sha": "fd860394aa1d815daaa22058f8f3e99f7c41269e",
+      "kind": "raster-image"
+    },
+    {
+      "path": "набор фото/IMG_4537 (2).jpeg",
+      "size_in_git_bytes": 2471104,
+      "git_sha": "b8b7dd19311e38e13d4b11ff9c9f79feb7a4331c",
+      "kind": "raster-image"
+    },
+    {
+      "path": "набор фото/IMG_4538.jpeg",
+      "size_in_git_bytes": 2894570,
+      "git_sha": "739c9e900fa8e6412a3fcfb62c4f38971da87892",
+      "kind": "raster-image"
+    },
+    {
+      "path": "набор фото/IMG_4539.jpeg",
+      "size_in_git_bytes": 2960136,
+      "git_sha": "d24325c9d2b10eed41da3f2bd55a7540dcb12e02",
+      "kind": "raster-image"
+    },
+    {
+      "path": "набор фото/IMG_4540.jpeg",
+      "size_in_git_bytes": 2770996,
+      "git_sha": "532a3836995fc6c8139645fb82880b9a55996274",
+      "kind": "raster-image"
+    },
+    {
+      "path": "набор фото/IMG_4541.jpeg",
+      "size_in_git_bytes": 2716931,
+      "git_sha": "caecb3bcc343c9d1dca9e066d7dbd6b42f23bfeb",
+      "kind": "raster-image"
+    },
+    {
+      "path": "набор фото/IMG_4542.jpeg",
+      "size_in_git_bytes": 2709293,
+      "git_sha": "a2b3087f1e80a79c28283c541ef122088cd78817",
+      "kind": "raster-image"
+    },
+    {
+      "path": "набор фото/IMG_4543.jpeg",
+      "size_in_git_bytes": 2799781,
+      "git_sha": "e5c9532d7a283304892a881eae68aee07ae92062",
+      "kind": "raster-image"
+    },
+    {
+      "path": "набор фото/IMG_4544.jpeg",
+      "size_in_git_bytes": 2889043,
+      "git_sha": "215e8232622c883c57998a4fae4b71bacc1972f4",
+      "kind": "raster-image"
+    },
+    {
+      "path": "набор фото/IMG_4545.jpeg",
+      "size_in_git_bytes": 2824180,
+      "git_sha": "d55c440580e26dde92f7c72b9f2dd136564d2f4f",
+      "kind": "raster-image"
+    },
+    {
+      "path": "набор фото/IMG_4546.jpeg",
+      "size_in_git_bytes": 2634948,
+      "git_sha": "6af4e579ff152ab7cbd8989971127a8cd418ebc3",
+      "kind": "raster-image"
+    },
+    {
+      "path": "набор фото/IMG_4547.jpeg",
+      "size_in_git_bytes": 2700657,
+      "git_sha": "b52c70c4d7295c4e976b9f9b17bc474d2d380c9f",
+      "kind": "raster-image"
+    },
+    {
+      "path": "набор фото/IMG_4548.jpeg",
+      "size_in_git_bytes": 2692652,
+      "git_sha": "e786313c1e6303f5cd7dbfbd6cc2ef4cb20df536",
+      "kind": "raster-image"
+    },
+    {
+      "path": "набор фото/IMG_4549.jpeg",
+      "size_in_git_bytes": 3051652,
+      "git_sha": "f0a5aa16dc30baad8fee36e0c2476e6b72f76796",
+      "kind": "raster-image"
+    },
+    {
+      "path": "набор фото/IMG_4550.jpeg",
+      "size_in_git_bytes": 2984227,
+      "git_sha": "784f652292df392142821625eaa70c06f8d47537",
+      "kind": "raster-image"
+    },
+    {
+      "path": "набор фото/IMG_4551.jpeg",
+      "size_in_git_bytes": 2874625,
+      "git_sha": "b00a5b2951e2ff8596f646939e3e8514afd7d271",
+      "kind": "raster-image"
+    },
+    {
+      "path": "набор фото/IMG_4552.jpeg",
+      "size_in_git_bytes": 2923694,
+      "git_sha": "46a5e60c6138cc0bc19996c62caf268cc26d9308",
+      "kind": "raster-image"
+    },
+    {
+      "path": "фото к 1ой ЛР/IMG_4696.jpeg",
+      "size_in_git_bytes": 355526,
+      "git_sha": "006795c3f1defd1f2a06041d65835f7332aae632",
+      "kind": "raster-image"
+    },
+    {
+      "path": "фото к 1ой ЛР/IMG_4698.jpeg",
+      "size_in_git_bytes": 348450,
+      "git_sha": "cf8e0d45e5e26f2d6ca3d0b551bafa7e6b139fd5",
+      "kind": "raster-image"
+    },
+    {
+      "path": "фото к 1ой ЛР/замеры дно.jpeg",
+      "size_in_git_bytes": 336299,
+      "git_sha": "63f51272154001bdac4853aa7673eafe8d342f46",
+      "kind": "raster-image"
+    },
+    {
+      "path": "фото к 1ой ЛР/замеры пластиковая деталь сбоку.jpeg",
+      "size_in_git_bytes": 358558,
+      "git_sha": "1b7cd61f30557abb5217e46ef2978561ec42f10c",
+      "kind": "raster-image"
+    },
+    {
+      "path": "фото к 1ой ЛР/замеры пластиковая деталь спереди.jpeg",
+      "size_in_git_bytes": 357833,
+      "git_sha": "0e6e4e8b2b6d668937eb955f493e5f111b7b5323",
+      "kind": "raster-image"
+    },
+    {
+      "path": "фото к 1ой ЛР/фото детали спереди.jpeg",
+      "size_in_git_bytes": 301539,
+      "git_sha": "01852256cc3f30286e21eba61145ff7148967488",
+      "kind": "raster-image"
+    },
+    {
+      "path": "фото к 1ой ЛР/фото дно.jpeg",
+      "size_in_git_bytes": 243382,
+      "git_sha": "364caa2115ab9a7cdb4592c62a6b8c1bf204d800",
+      "kind": "raster-image"
+    },
+    {
+      "path": "фото к 1ой ЛР/фото пластиковая деталь сбоку.jpeg",
+      "size_in_git_bytes": 260240,
+      "git_sha": "f76323e6f116c968765715da05cdddc71a330373",
+      "kind": "raster-image"
+    },
+    {
+      "path": "фото к 1ой ЛР/ширина профиля замеры.jpeg",
+      "size_in_git_bytes": 325390,
+      "git_sha": "412187772b3e1a1e9d5b50d80b00231b8717c744",
+      "kind": "raster-image"
+    },
+    {
+      "path": "фото к 1ой ЛР/эскиз вид сбоку.jpeg",
+      "size_in_git_bytes": 353982,
+      "git_sha": "a958a1570c25a2002bd8722aee86b975c9a5394b",
+      "kind": "raster-image"
+    },
+    {
+      "path": "фото к 1ой ЛР/эскиз вид сверху.jpeg",
+      "size_in_git_bytes": 348450,
+      "git_sha": "cf8e0d45e5e26f2d6ca3d0b551bafa7e6b139fd5",
+      "kind": "raster-image"
+    },
+    {
+      "path": "фото к 1ой ЛР/эскиз вид спереди.jpeg",
+      "size_in_git_bytes": 371148,
+      "git_sha": "90cab9e0ffb5e13bd1f3f3f029d462d756f3631e",
+      "kind": "raster-image"
+    }
+  ]
+}
