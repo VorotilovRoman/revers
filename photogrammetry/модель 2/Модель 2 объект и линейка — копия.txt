@@ -9,3 +9,16 @@ All files opened in 1832 msec
   Mesh has a undefined number of holes (non 2-manifold mesh)
   Genus is undefined (non 2-manifold mesh)
 Applied filter: Compute Topological Measures in 488 msec
+Selected new Mesh 0
+  Removed 250287 unreferenced vertices
+Applied filter: Remove Unreferenced Vertices in 116 msec
+  V: 454508 E: 1030355 F:593367
+  Unreferenced Vertices 0
+  Boundary Edges 280637
+  Mesh is composed by 18870 connected component(s) 
+  Mesh has 14 non two manifold edges and 38 faces are incident on these edges 
+  Mesh has 1134 non two manifold vertices and 4361 faces are incident on these vertices 
+  Mesh has a undefined number of holes (non 2-manifold mesh)
+  Genus is undefined (non 2-manifold mesh)
+Applied filter: Compute Topological Measures in 488 msec
+Saved Mesh C:/Users/prodis/PycharmProjects/revers/photogrammetry/модель 2/Модель 2 объект и линейка — копия удалены un vert.obj in 1347 msec
