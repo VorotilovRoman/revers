@@ -1,0 +1,26 @@
+Opened mesh C:\Users\prodis\PycharmProjects\revers\photogrammetry\модель 3\Модель 3 объект и линейка — копия удалены un vert — копия.obj in 825 msec
+All files opened in 826 msec
+  V: 207752 E: 492202 F:290593
+  Unreferenced Vertices 0
+  Boundary Edges 112629
+  Mesh is composed by 7045 connected component(s) 
+  Mesh has 2 non two manifold edges and 6 faces are incident on these edges 
+  Mesh has 594 non two manifold vertices and 2253 faces are incident on these vertices 
+  Mesh has a undefined number of holes (non 2-manifold mesh)
+  Genus is undefined (non 2-manifold mesh)
+Applied filter: Compute Topological Measures in 225 msec
+  Removed 3068 connected components out of 7045
+  Removed 12122 unreferenced vertices
+Applied filter: Remove Isolated pieces (wrt Face Num.) in 119 msec
+  V: 195630 E: 476776 F:284149
+  Unreferenced Vertices 0
+  Boundary Edges 101109
+  Mesh is composed by 3977 connected component(s) 
+  Mesh has 2 non two manifold edges and 6 faces are incident on these edges 
+  Mesh has 531 non two manifold vertices and 2074 faces are incident on these vertices 
+  Mesh has a undefined number of holes (non 2-manifold mesh)
+  Genus is undefined (non 2-manifold mesh)
+Applied filter: Compute Topological Measures in 205 msec
+
+
+5 - появились дырки. 10 не делал.
