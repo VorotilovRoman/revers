@@ -1,7 +1,7 @@
 <!DOCTYPE MeshLabDocument>
 <MeshLabProject>
  <MeshGroup>
-  <MLMesh label="texturedMesh.obj" filename="../../../../Videos/test_photogram/фотограмметрия исходные данные/test_model 3/MeshroomCache/Texturing/bcf3179f6726cbd9995fcd30f7e701a5d257faf3/texturedMesh.obj" idInFile="-1" visible="1">
+  <MLMesh label="texturedMesh.obj" filename="Модель 3 объект и линейка.obj" idInFile="-1" visible="1">
    <MLMatrix44>
 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 
 </MLMatrix44>
