@@ -1,15 +1,5 @@
-Opened mesh C:\Users\prodis\PycharmProjects\revers\photogrammetry\модель 2\Модель 2 объект и линейка Remove Duplicate Faces.obj in 1615 msec
-All files opened in 1616 msec
-  V: 446131 E: 1021952 F:590547
-  Unreferenced Vertices 0
-  Boundary Edges 272263
-  Mesh is composed by 16069 connected component(s) 
-  Mesh has 1108 non two manifold vertices and 4288 faces are incident on these vertices 
-  Mesh has a undefined number of holes (non 2-manifold mesh)
-  Genus is undefined (non 2-manifold mesh)
-Applied filter: Compute Topological Measures in 471 msec
-  Removed 56 null faces
-Applied filter: Remove Zero Area Faces in 132 msec
+Opened mesh C:\Users\prodis\PycharmProjects\revers\photogrammetry\модель 2\Модель 2 объект и линейка Remove Zero Area Faces.obj in 1587 msec
+All files opened in 1588 msec
   V: 446131 E: 1021924 F:590491
   Unreferenced Vertices 0
   Boundary Edges 272375
@@ -17,4 +7,15 @@ Applied filter: Remove Zero Area Faces in 132 msec
   Mesh has 1108 non two manifold vertices and 4288 faces are incident on these vertices 
   Mesh has a undefined number of holes (non 2-manifold mesh)
   Genus is undefined (non 2-manifold mesh)
-Applied filter: Compute Topological Measures in 432 msec
+Applied filter: Compute Topological Measures in 464 msec
+  Removed 146905 duplicated vertices
+Applied filter: Remove Duplicate Vertices in 231 msec
+  V: 299226 E: 890457 F:590491
+  Unreferenced Vertices 0
+  Boundary Edges 9573
+  Mesh is composed by 915 connected component(s) 
+  Mesh has 66 non two manifold edges and 188 faces are incident on these edges 
+  Mesh has 101 non two manifold vertices and 552 faces are incident on these vertices 
+  Mesh has a undefined number of holes (non 2-manifold mesh)
+  Genus is undefined (non 2-manifold mesh)
+Applied filter: Compute Topological Measures in 455 msec
