@@ -1,6 +1,7 @@
 """LR3: batch process both SCALE meshes. Python 3.10+; numpy scipy vtk matplotlib.
-Run from repository root: python lr3_smooth_decimate.py
-Or specify --root PATH. Originals are never overwritten. Outputs contain geometry,
+Run from any working directory: python <path>/lr3_smooth_decimate.py
+By default paths are relative to this script in the repository root.
+An optional relative --root is resolved against the script directory. Originals are never overwritten. Outputs contain geometry,
 not UVs/materials. Distances are bidirectional sampled point-to-triangle distances.
 """
 from pathlib import Path
@@ -12,6 +13,10 @@ import numpy as np
 from scipy.sparse import coo_matrix
 import vtk
 from vtk.util.numpy_support import numpy_to_vtk, numpy_to_vtkIdTypeArray, vtk_to_numpy
+
+ROOT = Path(__file__).resolve().parent
+OUTPUT_FOLDER = 'LR3_smoothing_decimation'
+SAMPLES = 100000
 
 FILES = {
     2: (299226, 590491, 'ea4a7f6eabd315df3f95a7fc9c6d63d1c0deb856d698cef165a593bb544040fc'),
@@ -34,21 +39,25 @@ def hash_chunks(f):
 def load_obj(path):
     # Read original vertex indices without expanding the mesh at UV/normal seams.
     v, faces = [], []
-    with path.open('r', encoding='utf-8-sig') as f:
-        for line in f:
+    with path.open('rb') as f:
+        for line_number, line in enumerate(f, 1):
+            # Numeric OBJ fields are ASCII even when material names/comments
+            # are encoded using Windows-1251 or another local code page.
+            if line_number == 1:
+                line = line.removeprefix(b'\xef\xbb\xbf')
             line = line.strip()
-            if line.startswith('version https://git-lfs.github.com/spec/v1'):
-                raise ValueError(f'Git LFS pointer, not a mesh: {path}')
-            if not line or line.startswith('#'):
+            if line.startswith(b'version https://git-lfs.github.com/spec/v1'):
+                raise ValueError(f'Git LFS pointer, not a mesh: {path}. Run git lfs pull.')
+            if not line or line.startswith(b'#'):
                 continue
-            s = line.split()
-            if s[0] == 'v':
+            s = line.split(b'#', 1)[0].split()
+            if s[0] == b'v':
                 v.append([float(t) for t in s[1:4]])
-            elif s[0] == 'f':
+            elif s[0] == b'f':
                 s = s[1:]
                 if len(s) != 3:
                     raise ValueError('Expected a triangulated OBJ')
-                ix = [int(t.split('/')[0]) for t in s]
+                ix = [int(t.split(b'/')[0]) for t in s]
                 if any(j == 0 for j in ix):
                     raise ValueError('Invalid OBJ vertex index 0')
                 faces.append([j-1 if j > 0 else len(v)+j for j in ix])
@@ -198,22 +207,30 @@ def experiment(v,f,outdir,prefix,n,threshold):
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--root',type=Path,default=Path.cwd());p.add_argument('--samples',type=int,default=100000)
-    p.add_argument('--model',type=int,choices=[2,3]);p.add_argument('--threshold-mm',type=float);p.add_argument('--output-folder',default='LR3_smoothing_decimation')
+    p.add_argument('--root',type=Path,default=ROOT);p.add_argument('--samples',type=int,default=SAMPLES)
+    p.add_argument('--model',type=int,choices=[2,3]);p.add_argument('--threshold-mm',type=float);p.add_argument('--output-folder',default=OUTPUT_FOLDER)
     args=p.parse_args()
+    root=(ROOT / args.root).resolve()
+    output_folder=Path(args.output_folder)
+    if output_folder.is_absolute() or output_folder == Path('.') or '..' in output_folder.parts or output_folder.drive:
+        p.error('--output-folder must be a relative subdirectory of each model folder')
+    print(f'Repository: {root}',flush=True)
     if args.samples<100 or (args.threshold_mm is not None and args.threshold_mm<=0):p.error('Invalid samples or threshold')
     # Fail early if either requested source is missing or differs from known Git LFS hashes.
     inputs=[]
     for i in ([args.model] if args.model else [2,3]):
-        folder=args.root/'photogrammetry'/f'модель {i}'
+        folder=root/'photogrammetry'/f'модель {i}'
         src=folder/f'Модель {i} объект и линейка Remove Duplicate Vertices SCALE.obj'
         if not src.is_file():raise FileNotFoundError(src)
         expected=FILES[i]
-        if digest(src)!=expected[2]:raise ValueError(f'Source SHA256 mismatch or Git LFS pointer: {src}')
+        with src.open('rb') as check:
+            if check.read(64).startswith(b'version https://git-lfs.github.com/spec/v1'):
+                raise ValueError(f'Git LFS pointer, not a mesh: {src}. Run git lfs pull.')
+        if digest(src)!=expected[2]:raise ValueError(f'Source SHA256 mismatch: {src}')
         inputs.append((i,folder,src,expected))
     for i,folder,src,(nv,nf,_) in inputs:
         v,f=load_obj(src)
         if (len(v),len(f))!=(nv,nf):raise ValueError(f'Unexpected geometry counts: {src}: {len(v)}, {len(f)}')
-        experiment(v,f,folder/args.output_folder,f'Модель {i} SCALE',args.samples,args.threshold_mm)
+        experiment(v,f,folder/output_folder,f'Модель {i} SCALE',args.samples,args.threshold_mm)
 
 if __name__=='__main__': main()
