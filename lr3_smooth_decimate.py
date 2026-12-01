@@ -3,6 +3,7 @@ Run from any working directory: python <path>/lr3_smooth_decimate.py
 By default paths are relative to this script in the repository root.
 An optional relative --root is resolved against the script directory. Originals are never overwritten. Outputs contain geometry,
 not UVs/materials. Distances are bidirectional sampled point-to-triangle distances.
+py -m pip install numpy scipy vtk matplotlib
 """
 from pathlib import Path
 import argparse

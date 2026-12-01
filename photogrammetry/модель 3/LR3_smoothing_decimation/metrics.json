@@ -1,0 +1,174 @@
+{
+  "reference_vertices": 147101,
+  "reference_faces": 287848,
+  "sample_count_per_direction": 100000,
+  "seed_reference": 2026,
+  "seed_variant": 2027,
+  "method": "Uniform Laplacian Taubin lambda=0.5 mu=-0.53; fixed endpoints of open/nonmanifold edges; VTK quadric decimation with volume preservation and boundary weight 10 (where supported). Independently derived from SCALE. Bidirectional sampled unsigned point-to-triangle distance; not exact Hausdorff.",
+  "units": "nominal mm, scale validity not independently verified",
+  "geometry_only": true,
+  "fixed_vertices_in_smoothing": 8277,
+  "trial_threshold_mm": null,
+  "variants": [
+    {
+      "variant": "SMOOTH 3",
+      "vertices": 147101,
+      "faces": 287848,
+      "percent_faces": 100.0,
+      "file": "Модель 3 SCALE SMOOTH 3.obj",
+      "sha256": "bc482bfc0e76863ebdd36b88b0da564e2d815389dee90a62fe314a5110a8ed30",
+      "deviation_mm_nominal": {
+        "reference_to_variant": {
+          "max": 0.9109570390889997,
+          "rms": 0.024467459659788603,
+          "mean": 0.013509799881700988,
+          "p95": 0.04563194502773211,
+          "n": 100000
+        },
+        "variant_to_reference": {
+          "max": 0.45422518669599965,
+          "rms": 0.022128517385133193,
+          "mean": 0.012308886290172577,
+          "p95": 0.04125003178337493,
+          "n": 100000
+        },
+        "combined": {
+          "max": 0.9109570390889997,
+          "rms": 0.023327321576506854,
+          "mean": 0.012909343085936782,
+          "p95": 0.04346243601621657,
+          "n": 200000
+        }
+      },
+      "seconds": 9.58
+    },
+    {
+      "variant": "SMOOTH 10",
+      "vertices": 147101,
+      "faces": 287848,
+      "percent_faces": 100.0,
+      "file": "Модель 3 SCALE SMOOTH 10.obj",
+      "sha256": "c36ca68f3c8ffc9a7a5efdc13453fe11e4cc4baaa7870fece725e0c586c3c63c",
+      "deviation_mm_nominal": {
+        "reference_to_variant": {
+          "max": 2.0329525337093557,
+          "rms": 0.048789574291763255,
+          "mean": 0.024771851409289846,
+          "p95": 0.08374665988383988,
+          "n": 100000
+        },
+        "variant_to_reference": {
+          "max": 1.0482590822449664,
+          "rms": 0.04378057294483688,
+          "mean": 0.022632025166948788,
+          "p95": 0.07687111720735919,
+          "n": 100000
+        },
+        "combined": {
+          "max": 2.0329525337093557,
+          "rms": 0.046352783772658515,
+          "mean": 0.02370193828811932,
+          "p95": 0.08063191894695057,
+          "n": 200000
+        }
+      },
+      "seconds": 9.97
+    },
+    {
+      "variant": "DECIMATE 50",
+      "vertices": 74185,
+      "faces": 143923,
+      "percent_faces": 49.99965259442484,
+      "file": "Модель 3 SCALE DECIMATE 50.obj",
+      "sha256": "99911ddb2007ba352eb4fa1078ef271b6d41d7753f7df7d4fe624fe6bcc6e931",
+      "deviation_mm_nominal": {
+        "reference_to_variant": {
+          "max": 2.2813051556249357,
+          "rms": 0.03466997852300173,
+          "mean": 0.006948803404379462,
+          "p95": 0.02187149011390488,
+          "n": 100000
+        },
+        "variant_to_reference": {
+          "max": 0.09917002003355097,
+          "rms": 0.007152276062496615,
+          "mean": 0.0034955372977551833,
+          "p95": 0.016579135777961183,
+          "n": 100000
+        },
+        "combined": {
+          "max": 2.2813051556249357,
+          "rms": 0.025031604659505585,
+          "mean": 0.005222170351067323,
+          "p95": 0.019319998222684466,
+          "n": 200000
+        }
+      },
+      "seconds": 14.44
+    },
+    {
+      "variant": "DECIMATE 20",
+      "vertices": 30418,
+      "faces": 57568,
+      "percent_faces": 19.999444151079736,
+      "file": "Модель 3 SCALE DECIMATE 20.obj",
+      "sha256": "38f1e35d1228c8b04765b6c5515d14ee4626e8cee2106ce51bb2052090d1186d",
+      "deviation_mm_nominal": {
+        "reference_to_variant": {
+          "max": 3.6218178206011697,
+          "rms": 0.05033306849290463,
+          "mean": 0.020485938119152048,
+          "p95": 0.06088668345511976,
+          "n": 100000
+        },
+        "variant_to_reference": {
+          "max": 0.1781096808032926,
+          "rms": 0.022738958565829585,
+          "mean": 0.014477234024811918,
+          "p95": 0.05009137484357237,
+          "n": 100000
+        },
+        "combined": {
+          "max": 3.6218178206011697,
+          "rms": 0.03905430847275332,
+          "mean": 0.017481586071981983,
+          "p95": 0.05525056154995207,
+          "n": 200000
+        }
+      },
+      "seconds": 10.44
+    },
+    {
+      "variant": "DECIMATE 10",
+      "vertices": 15425,
+      "faces": 28783,
+      "percent_faces": 9.999374669964704,
+      "file": "Модель 3 SCALE DECIMATE 10.obj",
+      "sha256": "d04892b8ad3ff37426372dff7705b351fc83b00466223788c9993d1e9302b045",
+      "deviation_mm_nominal": {
+        "reference_to_variant": {
+          "max": 3.552950613229069,
+          "rms": 0.07169750866585492,
+          "mean": 0.040387357799747926,
+          "p95": 0.11476699764535253,
+          "n": 100000
+        },
+        "variant_to_reference": {
+          "max": 0.5008865760272619,
+          "rms": 0.04552401538016794,
+          "mean": 0.03170512083378428,
+          "p95": 0.09675286922192503,
+          "n": 100000
+        },
+        "combined": {
+          "max": 3.552950613229069,
+          "rms": 0.06005401204425941,
+          "mean": 0.03604623931676611,
+          "p95": 0.10556999621795506,
+          "n": 200000
+        }
+      },
+      "seconds": 13.97
+    }
+  ]
+}
