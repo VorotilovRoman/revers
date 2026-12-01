@@ -1,0 +1,21 @@
+Opened mesh C:\Users\prodis\PycharmProjects\revers\photogrammetry\модель 2\Модель 2 объект и линейка Remove Isolated (2).obj in 1606 msec
+All files opened in 1609 msec
+  V: 446131 E: 1021952 F:590566
+  Unreferenced Vertices 0
+  Boundary Edges 272234
+  Mesh is composed by 16069 connected component(s) 
+  Mesh has 14 non two manifold edges and 38 faces are incident on these edges 
+  Mesh has 1108 non two manifold vertices and 4288 faces are incident on these vertices 
+  Mesh has a undefined number of holes (non 2-manifold mesh)
+  Genus is undefined (non 2-manifold mesh)
+Applied filter: Compute Topological Measures in 480 msec
+  Successfully deleted 19 duplicated faces
+Applied filter: Remove Duplicate Faces in 183 msec
+  V: 446131 E: 1021952 F:590547
+  Unreferenced Vertices 0
+  Boundary Edges 272263
+  Mesh is composed by 16069 connected component(s) 
+  Mesh has 1108 non two manifold vertices and 4288 faces are incident on these vertices 
+  Mesh has a undefined number of holes (non 2-manifold mesh)
+  Genus is undefined (non 2-manifold mesh)
+Applied filter: Compute Topological Measures in 476 msec
