@@ -33,3 +33,72 @@ Applied filter: Delete Selected Faces in 145 msec
 Started Mode Select Faces in a rectangular region
   Deleted 32293 faces.
 Applied filter: Delete Selected Faces in 141 msec
+Started Mode Select Faces in a rectangular region
+  Deleted 22387 faces.
+Applied filter: Delete Selected Faces in 157 msec
+Started Mode Select Faces in a rectangular region
+  Deleted 31362 faces.
+Applied filter: Delete Selected Faces in 136 msec
+Started Mode Select Faces in a rectangular region
+  Deleted 16099 faces.
+Applied filter: Delete Selected Faces in 142 msec
+Started Mode Select Faces in a rectangular region
+  Deleted 22276 faces.
+Applied filter: Delete Selected Faces in 125 msec
+Started Mode Select Faces in a rectangular region
+Started Mode Select Faces in a rectangular region
+  Deleted 8268 faces.
+Applied filter: Delete Selected Faces in 133 msec
+Started Mode Select Faces in a rectangular region
+  Deleted 7432 faces.
+Applied filter: Delete Selected Faces in 126 msec
+Started Mode Select Faces in a rectangular region
+  Deleted 6789 faces.
+Applied filter: Delete Selected Faces in 125 msec
+Started Mode Select Faces in a rectangular region
+  Deleted 110 faces.
+Applied filter: Delete Selected Faces in 125 msec
+Started Mode Select Faces in a rectangular region
+Started Mode Select Faces in a rectangular region
+  Deleted 6756 faces.
+Applied filter: Delete Selected Faces in 124 msec
+Started Mode Select Faces in a rectangular region
+  Deleted 1102 faces.
+Applied filter: Delete Selected Faces in 127 msec
+Started Mode Select Faces in a rectangular region
+  Deleted 2637 faces.
+Applied filter: Delete Selected Faces in 135 msec
+Started Mode Select Faces in a rectangular region
+  Deleted 1251 faces.
+Applied filter: Delete Selected Faces in 134 msec
+Started Mode Select Faces in a rectangular region
+  Deleted 1597 faces.
+Applied filter: Delete Selected Faces in 143 msec
+Started Mode Select Faces in a rectangular region
+  Deleted 1684 faces.
+Applied filter: Delete Selected Faces in 146 msec
+Started Mode Select Faces in a rectangular region
+  Deleted 3084 faces.
+Applied filter: Delete Selected Faces in 134 msec
+
+  V: 704795 E: 1030355 F:593367
+  Unreferenced Vertices 250287
+  Boundary Edges 280637
+  Mesh is composed by 18870 connected component(s) 
+  Mesh has 56 non two manifold edges and 38 faces are incident on these edges 
+  Mesh has 1134 non two manifold vertices and 4361 faces are incident on these vertices 
+  Mesh has a undefined number of holes (non 2-manifold mesh)
+  Genus is undefined (non 2-manifold mesh)
+Applied filter: Compute Topological Measures in 466 msec
+
+
+Saved Mesh C:/Users/prodis/PycharmProjects/revers/photogrammetry/модель 2/Модель 2 объект и линейка.obj in 1501 msec
+  V: 704795 E: 1030355 F:593367
+  Unreferenced Vertices 250287
+  Boundary Edges 280637
+  Mesh is composed by 18870 connected component(s) 
+  Mesh has 56 non two manifold edges and 38 faces are incident on these edges 
+  Mesh has 1134 non two manifold vertices and 4361 faces are incident on these vertices 
+  Mesh has a undefined number of holes (non 2-manifold mesh)
+  Genus is undefined (non 2-manifold mesh)
+Applied filter: Compute Topological Measures in 439 msec
