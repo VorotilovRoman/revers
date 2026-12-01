@@ -1,0 +1,43 @@
+Opened mesh C:/Users/prodis/Videos/test_photogram/фотограмметрия исходные данные/test_model 3/MeshroomCache/Texturing/bcf3179f6726cbd9995fcd30f7e701a5d257faf3/texturedMesh.obj in 1388 msec
+All files opened in 1389 msec
+Selected new Mesh 0
+  V: 485169 E: 1173518 F:700318
+  Unreferenced Vertices 0
+  Boundary Edges 246124
+  Mesh is composed by 13821 connected component(s) 
+  Mesh has 21 non two manifold edges and 60 faces are incident on these edges 
+  Mesh has 1159 non two manifold vertices and 4604 faces are incident on these vertices 
+  Mesh has a undefined number of holes (non 2-manifold mesh)
+  Genus is undefined (non 2-manifold mesh)
+Applied filter: Compute Topological Measures in 620 msec
+Started Mode Select Faces in a rectangular region
+  Deleted 55040 faces.
+Applied filter: Delete Selected Faces in 178 msec
+Started Mode Select Faces in a rectangular region
+  Deleted 64034 faces.
+Applied filter: Delete Selected Faces in 131 msec
+Started Mode Select Faces in a rectangular region
+  Deleted 48715 faces.
+Applied filter: Delete Selected Faces in 123 msec
+Started Mode Select Faces in a rectangular region
+  Deleted 11173 faces.
+Applied filter: Delete Selected Faces in 108 msec
+Started Mode Select Faces in a rectangular region
+  Deleted 4495 faces.
+Applied filter: Delete Selected Faces in 112 msec
+Started Mode Select Faces in a rectangular region
+Started Mode Select Faces in a rectangular region
+  Deleted 4039 faces.
+Applied filter: Delete Selected Faces in 109 msec
+Started Mode Select Faces in a rectangular region
+  Deleted 34993 faces.
+Applied filter: Delete Selected Faces in 109 msec
+Started Mode Select Faces in a rectangular region
+  Deleted 5489 faces.
+Applied filter: Delete Selected Faces in 105 msec
+Started Mode Select Faces in a rectangular region
+  Deleted 28276 faces.
+Applied filter: Delete Selected Faces in 98 msec
+Started Mode Select Faces in a rectangular region
+  Deleted 25724 faces.
+Applied filter: Delete Selected Faces in 98 msec

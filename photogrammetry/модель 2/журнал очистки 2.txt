@@ -1,0 +1,35 @@
+
+Applied filter: Compute Topological Measures in 740 msec
+  V: 704795 E: 1576288 F:901404
+  Unreferenced Vertices 0
+  Boundary Edges 448422
+  Mesh is composed by 31834 connected component(s) 
+  Mesh has 116 non two manifold edges and 78 faces are incident on these edges 
+  Mesh has 1764 non two manifold vertices and 6833 faces are incident on these vertices 
+  Mesh has a undefined number of holes (non 2-manifold mesh)
+  Genus is undefined (non 2-manifold mesh)
+Applied filter: Compute Topological Measures in 723 msec
+Started Mode Select Faces in a rectangular region
+  Deleted 52512 faces.
+Applied filter: Delete Selected Faces in 224 msec
+Started Mode Select Faces in a rectangular region
+  Deleted 147 faces.
+Applied filter: Delete Selected Faces in 206 msec
+Started Mode Select Faces in a rectangular region
+  Deleted 162 faces.
+Applied filter: Delete Selected Faces in 155 msec
+Started Mode Select Faces in a rectangular region
+  Deleted 49069 faces.
+Applied filter: Delete Selected Faces in 153 msec
+Started Mode Select Faces in a rectangular region
+  Deleted 33173 faces.
+Applied filter: Delete Selected Faces in 148 msec
+Started Mode Select Faces in a rectangular region
+  Deleted 7844 faces.
+Applied filter: Delete Selected Faces in 147 msec
+Started Mode Select Faces in a rectangular region
+  Deleted 3 faces.
+Applied filter: Delete Selected Faces in 145 msec
+Started Mode Select Faces in a rectangular region
+  Deleted 32293 faces.
+Applied filter: Delete Selected Faces in 141 msec
