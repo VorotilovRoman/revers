@@ -1,0 +1,218 @@
+<html><head>
+<link rel="stylesheet" type="text/css" href="http://jsxgraph.uni-bayreuth.de/distrib/jsxgraph.css" />
+<link rel="stylesheet" type="text/css" href="http://imagine.enpc.fr/~moulonp/style.css" /><script type="text/javascript" src="http://cdnjs.cloudflare.com/ajax/libs/jsxgraph/0.93/jsxgraphcore.js"></script>
+<title>[log] Sequential SfM reconstruction</title>
+</head>
+<h1>[log] Sequential SfM reconstruction</h1>
+<hr>Dataset info:Views count: 80<br><h3>Essential Matrix.</h3>
+
+<b>Robust Essential matrix:</b><br>-> View I:<br>id: 630477941<br>image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4515 (1).jpeg<br>-> View J:<br>id: 2097009928<br>image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4517 (1).jpeg<br><br>- Threshold: 16.9861<br>- Resection status: OK<br>- # points used for robust Essential matrix estimation: 209<br>- # points validated by robust estimation: 163<br>- % points validated: 0.779904<br><h3>Initial triangulation - Residual of the robust estimation.<br>Thresholded at: 16.9861</h3>
+<h3>Histogram of residuals</h3>
+
+<div id="InitialPairTriangulationKeptInfo" class="jxgbox" style="width:600px; height:300px;"></div>
+<script type="text/javascript">
+var board = JXG.JSXGraph.initBoard('InitialPairTriangulationKeptInfo', {boundingbox: [-10, 10, 10, -10], axis:true,showCopyright:false});
+board.suspendUpdate();
+var data0= [0.00000,0.20690,0.41379,0.62069,0.82759,1.03448,1.24138,1.44828,1.65517,1.86207,2.06897,2.27586,2.48276,2.68966,2.89655,3.10345,3.31034,3.51724,3.72414,3.93103,4.13793,4.34483,4.55172,4.75862,4.96552,5.17241,5.37931,5.58621,5.79310,6.00000,];
+var data1= [35.00000,34.00000,34.00000,55.00000,20.00000,25.00000,20.00000,13.00000,17.00000,18.00000,9.00000,6.00000,6.00000,7.00000,6.00000,5.00000,6.00000,2.00000,2.00000,2.00000,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,1.00000,1.00000,0.00000,0.00000,];
+board.createElement('chart', [ data0,data1], {chartStyle:'line,point',labels:[ data0,data1],strokeColor:'#0000ff',highlightStrokeColor:'#0000ff'});
+var p2 = board.create('point',[16.98613,0.00000], {fixed:true});
+var p3 = board.create('point',[16.98613,35.00000], {fixed:true});
+var li = board.create('line',[p2,p3], {strokeColor:'00ff00',strokeWidth:2});
+board.unsuspendUpdate();
+board.setBoundingBox([-1.20000,66.00000,7.20000,-11.00000]);
+</script>
+<hr><h4>Robust resection of view 1245892519: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4517 (2).jpeg<br>- Threshold (error max): 4.45899<br>- Resection status: OK<br>- # points used for Resection: 163<br>- # points validated by robust estimation: 163<br>- % points validated: 1<br><h4>Robust resection of view 985347801: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4515 (2).jpeg<br>- Threshold (error max): 6.92188<br>- Resection status: OK<br>- # points used for Resection: 197<br>- # points validated by robust estimation: 192<br>- % points validated: 0.974619<br><h4>Robust resection of view 1787497557: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4515.jpeg<br>- Threshold (error max): 5.37973<br>- Resection status: OK<br>- # points used for Resection: 197<br>- # points validated by robust estimation: 193<br>- % points validated: 0.979695<br><h4>Robust resection of view 32988784: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4517.jpeg<br>- Threshold (error max): 7.10028<br>- Resection status: OK<br>- # points used for Resection: 197<br>- # points validated by robust estimation: 188<br>- % points validated: 0.954315<br><h4>Robust resection of view 1974488245: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4516.jpeg<br>- Threshold (error max): 9.95027<br>- Resection status: OK<br>- # points used for Resection: 95<br>- # points validated by robust estimation: 92<br>- % points validated: 0.968421<br><h4>Robust resection of view 1029365869: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4516 (2).jpeg<br>- Threshold (error max): 6.9286<br>- Resection status: OK<br>- # points used for Resection: 628<br>- # points validated by robust estimation: 609<br>- % points validated: 0.969745<br><h4>Robust resection of view 198950043: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4516 (1).jpeg<br>- Threshold (error max): 5.48929<br>- Resection status: OK<br>- # points used for Resection: 642<br>- # points validated by robust estimation: 622<br>- % points validated: 0.968847<br><h4>Robust resection of view 1168930887: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4540.jpeg<br>- Threshold (error max): 18.9304<br>- Resection status: OK<br>- # points used for Resection: 98<br>- # points validated by robust estimation: 91<br>- % points validated: 0.928571<br><h4>Robust resection of view 1554174482: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4535.jpeg<br>- Threshold (error max): 33.2325<br>- Resection status: OK<br>- # points used for Resection: 77<br>- # points validated by robust estimation: 71<br>- % points validated: 0.922078<br><h4>Robust resection of view 288620735: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4535 (1).jpeg<br>- Threshold (error max): 11.3295<br>- Resection status: OK<br>- # points used for Resection: 180<br>- # points validated by robust estimation: 149<br>- % points validated: 0.827778<br><h4>Robust resection of view 1141691455: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4513 (1).jpeg<br>- Threshold (error max): 12.7007<br>- Resection status: OK<br>- # points used for Resection: 112<br>- # points validated by robust estimation: 101<br>- % points validated: 0.901786<br><h4>Robust resection of view 1235626793: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4513.jpeg<br>- Threshold (error max): 5.58477<br>- Resection status: OK<br>- # points used for Resection: 352<br>- # points validated by robust estimation: 320<br>- % points validated: 0.909091<br><h4>Robust resection of view 198371478: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4513 (2).jpeg<br>- Threshold (error max): 5.02615<br>- Resection status: OK<br>- # points used for Resection: 341<br>- # points validated by robust estimation: 319<br>- % points validated: 0.935484<br><h4>Robust resection of view 1834274053: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4514 (2).jpeg<br>- Threshold (error max): 8.55613<br>- Resection status: OK<br>- # points used for Resection: 171<br>- # points validated by robust estimation: 150<br>- % points validated: 0.877193<br><h4>Robust resection of view 1996861519: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4514.jpeg<br>- Threshold (error max): 5.18838<br>- Resection status: OK<br>- # points used for Resection: 872<br>- # points validated by robust estimation: 816<br>- % points validated: 0.93578<br><h4>Robust resection of view 965913202: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4514 (1).jpeg<br>- Threshold (error max): 4.11923<br>- Resection status: OK<br>- # points used for Resection: 884<br>- # points validated by robust estimation: 823<br>- % points validated: 0.930995<br><h4>Robust resection of view 1106792411: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4512 (1).jpeg<br>- Threshold (error max): 10.5441<br>- Resection status: OK<br>- # points used for Resection: 186<br>- # points validated by robust estimation: 151<br>- % points validated: 0.811828<br><h4>Robust resection of view 1380901252: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4512 (2).jpeg<br>- Threshold (error max): 5.41307<br>- Resection status: OK<br>- # points used for Resection: 552<br>- # points validated by robust estimation: 505<br>- % points validated: 0.914855<br><h4>Robust resection of view 1550468936: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4512.jpeg<br>- Threshold (error max): 4.54903<br>- Resection status: OK<br>- # points used for Resection: 565<br>- # points validated by robust estimation: 524<br>- % points validated: 0.927434<br><h4>Robust resection of view 239538370: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4520 (1).jpeg<br>- Threshold (error max): 14.977<br>- Resection status: OK<br>- # points used for Resection: 139<br>- # points validated by robust estimation: 128<br>- % points validated: 0.920863<br><h4>Robust resection of view 1306207219: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4520 (2).jpeg<br>- Threshold (error max): 6.42114<br>- Resection status: OK<br>- # points used for Resection: 397<br>- # points validated by robust estimation: 365<br>- % points validated: 0.919395<br><h4>Robust resection of view 467189477: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4520.jpeg<br>- Threshold (error max): 5.40766<br>- Resection status: OK<br>- # points used for Resection: 402<br>- # points validated by robust estimation: 381<br>- % points validated: 0.947761<br><h4>Robust resection of view 1369091334: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4519.jpeg<br>- Threshold (error max): 14.244<br>- Resection status: OK<br>- # points used for Resection: 221<br>- # points validated by robust estimation: 193<br>- % points validated: 0.873303<br><h4>Robust resection of view 1715385285: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4519 (2).jpeg<br>- Threshold (error max): 6.139<br>- Resection status: OK<br>- # points used for Resection: 836<br>- # points validated by robust estimation: 775<br>- % points validated: 0.927033<br><h4>Robust resection of view 22277501: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4519 (1).jpeg<br>- Threshold (error max): 5.00716<br>- Resection status: OK<br>- # points used for Resection: 816<br>- # points validated by robust estimation: 762<br>- % points validated: 0.933824<br><h4>Robust resection of view 812759285: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4518 (1).jpeg<br>- Threshold (error max): 12.0503<br>- Resection status: OK<br>- # points used for Resection: 197<br>- # points validated by robust estimation: 161<br>- % points validated: 0.817259<br><h4>Robust resection of view 91620812: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4518 (2).jpeg<br>- Threshold (error max): 4.28812<br>- Resection status: OK<br>- # points used for Resection: 628<br>- # points validated by robust estimation: 558<br>- % points validated: 0.888535<br><h4>Robust resection of view 2003366868: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4518.jpeg<br>- Threshold (error max): 3.47174<br>- Resection status: OK<br>- # points used for Resection: 638<br>- # points validated by robust estimation: 572<br>- % points validated: 0.896552<br><h4>Robust resection of view 146341135: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4530 (1).jpeg<br>- Threshold (error max): 15.5493<br>- Resection status: OK<br>- # points used for Resection: 97<br>- # points validated by robust estimation: 50<br>- % points validated: 0.515464<br><h4>Robust resection of view 1388312447: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4552.jpeg<br>- Threshold (error max): 23.276<br>- Resection status: OK<br>- # points used for Resection: 111<br>- # points validated by robust estimation: 103<br>- % points validated: 0.927928<br><h4>Robust resection of view 567834217: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4530 (2).jpeg<br>- Threshold (error max): 15.2232<br>- Resection status: OK<br>- # points used for Resection: 99<br>- # points validated by robust estimation: 51<br>- % points validated: 0.515152<br><h4>Robust resection of view 948518413: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4530.jpeg<br>- Threshold (error max): 15.2232<br>- Resection status: OK<br>- # points used for Resection: 100<br>- # points validated by robust estimation: 53<br>- % points validated: 0.53<br><h4>Robust resection of view 1997468897: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4536.jpeg<br>- Threshold (error max): 18.07<br>- Resection status: OK<br>- # points used for Resection: 194<br>- # points validated by robust estimation: 176<br>- % points validated: 0.907216<br><h4>Robust resection of view 204088322: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4541.jpeg<br>- Threshold (error max): 14.2731<br>- Resection status: OK<br>- # points used for Resection: 239<br>- # points validated by robust estimation: 214<br>- % points validated: 0.895397<br><h4>Robust resection of view 1483346680: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4551.jpeg<br>- Threshold (error max): 23.8797<br>- Resection status: OK<br>- # points used for Resection: 57<br>- # points validated by robust estimation: 56<br>- % points validated: 0.982456<br><h4>Robust resection of view 2016550778: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4524 (1).jpeg<br>- Threshold (error max): 21.0638<br>- Resection status: OK<br>- # points used for Resection: 74<br>- # points validated by robust estimation: 43<br>- % points validated: 0.581081<br><h4>Robust resection of view 300682571: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4524.jpeg<br>- Threshold (error max): 17.108<br>- Resection status: OK<br>- # points used for Resection: 72<br>- # points validated by robust estimation: 40<br>- % points validated: 0.555556<br><h4>Robust resection of view 332170439: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4537 (1).jpeg<br>- Threshold (error max): 21.1327<br>- Resection status: OK<br>- # points used for Resection: 127<br>- # points validated by robust estimation: 113<br>- % points validated: 0.889764<br><h4>Robust resection of view 1570364647: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4537 (2).jpeg<br>- Threshold (error max): 19.2324<br>- Resection status: OK<br>- # points used for Resection: 127<br>- # points validated by robust estimation: 112<br>- % points validated: 0.88189<br><h4>Robust resection of view 1711262698: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4537.jpeg<br>- Threshold (error max): 26.3414<br>- Resection status: OK<br>- # points used for Resection: 128<br>- # points validated by robust estimation: 119<br>- % points validated: 0.929688<br><h4>Robust resection of view 823210618: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4531 (1).jpeg<br>- Threshold (error max): 7.98814<br>- Resection status: OK<br>- # points used for Resection: 136<br>- # points validated by robust estimation: 97<br>- % points validated: 0.713235<br><h4>Robust resection of view 1494927089: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4531.jpeg<br>- Threshold (error max): 8.35551<br>- Resection status: OK<br>- # points used for Resection: 136<br>- # points validated by robust estimation: 98<br>- % points validated: 0.720588<br><h4>Robust resection of view 565071417: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4531 (2).jpeg<br>- Threshold (error max): 8.72764<br>- Resection status: OK<br>- # points used for Resection: 132<br>- # points validated by robust estimation: 97<br>- % points validated: 0.734848<br><h4>Robust resection of view 60646765: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4542.jpeg<br>- Threshold (error max): 13.0712<br>- Resection status: OK<br>- # points used for Resection: 176<br>- # points validated by robust estimation: 151<br>- % points validated: 0.857955<br><h4>Robust resection of view 1302872774: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4527 (2).jpeg<br>- Threshold (error max): 11.9774<br>- Resection status: OK<br>- # points used for Resection: 132<br>- # points validated by robust estimation: 90<br>- % points validated: 0.681818<br><h4>Robust resection of view 1543763245: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4527.jpeg<br>- Threshold (error max): 9.86221<br>- Resection status: OK<br>- # points used for Resection: 130<br>- # points validated by robust estimation: 87<br>- % points validated: 0.669231<br><h4>Robust resection of view 632552205: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4527 (1).jpeg<br>- Threshold (error max): 8.60673<br>- Resection status: OK<br>- # points used for Resection: 127<br>- # points validated by robust estimation: 85<br>- % points validated: 0.669291<br><h4>Robust resection of view 367602274: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4526 (1).jpeg<br>- Threshold (error max): 11.174<br>- Resection status: OK<br>- # points used for Resection: 136<br>- # points validated by robust estimation: 79<br>- % points validated: 0.580882<br><h4>Robust resection of view 646037027: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4526.jpeg<br>- Threshold (error max): 13.9919<br>- Resection status: OK<br>- # points used for Resection: 142<br>- # points validated by robust estimation: 88<br>- % points validated: 0.619718<br><h4>Robust resection of view 714297957: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4525 (1).jpeg<br>- Threshold (error max): 7.19725<br>- Resection status: OK<br>- # points used for Resection: 222<br>- # points validated by robust estimation: 171<br>- % points validated: 0.77027<br><h4>Robust resection of view 1584364852: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4525.jpeg<br>- Threshold (error max): 6.74777<br>- Resection status: OK<br>- # points used for Resection: 225<br>- # points validated by robust estimation: 174<br>- % points validated: 0.773333<br><h4>Robust resection of view 1389987607: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4528 (1).jpeg<br>- Threshold (error max): 11.9464<br>- Resection status: OK<br>- # points used for Resection: 257<br>- # points validated by robust estimation: 217<br>- % points validated: 0.844358<br><h4>Robust resection of view 808307266: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4528 (2).jpeg<br>- Threshold (error max): 9.97695<br>- Resection status: OK<br>- # points used for Resection: 256<br>- # points validated by robust estimation: 211<br>- % points validated: 0.824219<br><h4>Robust resection of view 1808809444: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4528.jpeg<br>- Threshold (error max): 9.80706<br>- Resection status: OK<br>- # points used for Resection: 255<br>- # points validated by robust estimation: 209<br>- % points validated: 0.819608<br><h4>Robust resection of view 947996220: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4522.jpeg<br>- Threshold (error max): 10.4824<br>- Resection status: OK<br>- # points used for Resection: 189<br>- # points validated by robust estimation: 149<br>- % points validated: 0.78836<br><h4>Robust resection of view 446231523: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4529.jpeg<br>- Threshold (error max): 10.9745<br>- Resection status: OK<br>- # points used for Resection: 109<br>- # points validated by robust estimation: 82<br>- % points validated: 0.752294<br><h4>Robust resection of view 1606344893: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4534 (2).jpeg<br>- Threshold (error max): 14.8976<br>- Resection status: OK<br>- # points used for Resection: 55<br>- # points validated by robust estimation: 47<br>- % points validated: 0.854545<br><h4>Robust resection of view 17239668: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4521 (2).jpeg<br>- Threshold (error max): 13.2929<br>- Resection status: OK<br>- # points used for Resection: 181<br>- # points validated by robust estimation: 130<br>- % points validated: 0.718232<br><h4>Robust resection of view 1339312222: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4521 (1).jpeg<br>- Threshold (error max): 12.5893<br>- Resection status: OK<br>- # points used for Resection: 184<br>- # points validated by robust estimation: 133<br>- % points validated: 0.722826<br><h4>Robust resection of view 1176483766: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4534 (1).jpeg<br>- Threshold (error max): 6.84038<br>- Resection status: OK<br>- # points used for Resection: 208<br>- # points validated by robust estimation: 185<br>- % points validated: 0.889423<br><h4>Robust resection of view 626976266: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4521.jpeg<br>- Threshold (error max): 12.9801<br>- Resection status: OK<br>- # points used for Resection: 188<br>- # points validated by robust estimation: 135<br>- % points validated: 0.718085<br><h4>Robust resection of view 1547743487: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4534.jpeg<br>- Threshold (error max): 7.12949<br>- Resection status: OK<br>- # points used for Resection: 209<br>- # points validated by robust estimation: 186<br>- % points validated: 0.889952<br><h4>Robust resection of view 542809306: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4539.jpeg<br>- Threshold (error max): 12.3714<br>- Resection status: OK<br>- # points used for Resection: 90<br>- # points validated by robust estimation: 83<br>- % points validated: 0.922222<br><h4>Robust resection of view 701150512: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4546.jpeg<br>- Threshold (error max): 21.5113<br>- Resection status: OK<br>- # points used for Resection: 53<br>- # points validated by robust estimation: 26<br>- % points validated: 0.490566<br><h4>Robust resection of view 168264112: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4550.jpeg<br>- Threshold (error max): 19.1123<br>- Resection status: OK<br>- # points used for Resection: 35<br>- # points validated by robust estimation: 28<br>- % points validated: 0.8<br><h4>Robust resection of view 1431868771: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4543.jpeg<br>- Threshold (error max): 21.5367<br>- Resection status: OK<br>- # points used for Resection: 39<br>- # points validated by robust estimation: 24<br>- % points validated: 0.615385<br><h4>Robust resection of view 1932604914: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4523.jpeg<br>- Threshold (error max): 11.1794<br>- Resection status: OK<br>- # points used for Resection: 62<br>- # points validated by robust estimation: 41<br>- % points validated: 0.66129<br><h4>Robust resection of view 427816431: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4544.jpeg<br>- Threshold (error max): 25.4121<br>- Resection status: OK<br>- # points used for Resection: 67<br>- # points validated by robust estimation: 28<br>- % points validated: 0.41791<br><h4>Robust resection of view 1982289586: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4547.jpeg<br>- Threshold (error max): 17.8085<br>- Resection status: FAILED<br>- # points used for Resection: 44<br>- # points validated by robust estimation: 21<br>- % points validated: 0.477273<br><h4>Robust resection of view 2031508283: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4538.jpeg<br>- Threshold (error max): 20.1322<br>- Resection status: OK<br>- # points used for Resection: 36<br>- # points validated by robust estimation: 33<br>- % points validated: 0.916667<br><h4>Robust resection of view 389919534: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4545.jpeg<br>- Threshold (error max): 23.6813<br>- Resection status: OK<br>- # points used for Resection: 46<br>- # points validated by robust estimation: 30<br>- % points validated: 0.652174<br><h4>Robust resection of view 1670722933: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4549.jpeg<br>- Threshold (error max): 15.8534<br>- Resection status: OK<br>- # points used for Resection: 37<br>- # points validated by robust estimation: 30<br>- % points validated: 0.810811<br><h4>Robust resection of view 1623340429: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4548.jpeg<br>- Threshold (error max): 10.8754<br>- Resection status: OK<br>- # points used for Resection: 39<br>- # points validated by robust estimation: 26<br>- % points validated: 0.666667<br><h4>Robust resection of view 1579378310: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4532.jpeg<br>- Threshold (error max): 22.3697<br>- Resection status: FAILED<br>- # points used for Resection: 21<br>- # points validated by robust estimation: 17<br>- % points validated: 0.809524<br><h4>Robust resection of view 1525310518: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4532 (2).jpeg<br>- Threshold (error max): 22.3697<br>- Resection status: FAILED<br>- # points used for Resection: 20<br>- # points validated by robust estimation: 16<br>- % points validated: 0.8<br><h4>Robust resection of view 897176571: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4532 (1).jpeg<br>- Threshold (error max): 23.7074<br>- Resection status: FAILED<br>- # points used for Resection: 19<br>- # points validated by robust estimation: 15<br>- % points validated: 0.789474<br><h4>Robust resection of view 10962782: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4533 (1).jpeg<br>- Threshold (error max): 26.1651<br>- Resection status: FAILED<br>- # points used for Resection: 15<br>- # points validated by robust estimation: 12<br>- % points validated: 0.8<br><h4>Robust resection of view 570722688: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4533.jpeg<br>- Threshold (error max): 28.1291<br>- Resection status: FAILED<br>- # points used for Resection: 16<br>- # points validated by robust estimation: 13<br>- % points validated: 0.8125<br><h4>Robust resection of view 1982289586: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4547.jpeg<br>- Threshold (error max): 21.8019<br>- Resection status: OK<br>- # points used for Resection: 70<br>- # points validated by robust estimation: 40<br>- % points validated: 0.571429<br><h4>Robust resection of view 1579378310: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4532.jpeg<br>- Threshold (error max): 33.0856<br>- Resection status: OK<br>- # points used for Resection: 54<br>- # points validated by robust estimation: 47<br>- % points validated: 0.87037<br><h4>Robust resection of view 1525310518: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4532 (2).jpeg<br>- Threshold (error max): 34.7745<br>- Resection status: OK<br>- # points used for Resection: 53<br>- # points validated by robust estimation: 46<br>- % points validated: 0.867925<br><h4>Robust resection of view 897176571: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4532 (1).jpeg<br>- Threshold (error max): 32.3157<br>- Resection status: OK<br>- # points used for Resection: 52<br>- # points validated by robust estimation: 45<br>- % points validated: 0.865385<br><h4>Robust resection of view 10962782: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4533 (1).jpeg<br>- Threshold (error max): 39.9974<br>- Resection status: OK<br>- # points used for Resection: 43<br>- # points validated by robust estimation: 36<br>- % points validated: 0.837209<br><h4>Robust resection of view 570722688: <br></h4>
+
+- Image path: C:/Users/prodis/Downloads/фотограметрия/фотограметрия/IMG_4533.jpeg<br>- Threshold (error max): 33.6077<br>- Resection status: OK<br>- # points used for Resection: 44<br>- # points validated by robust estimation: 36<br>- % points validated: 0.818182<br><hr><h3>Structure from Motion process finished.</h3>
+Structure from Motion statistics:<br>- # input images: 80<br>- # camera calibrated: 80<br>- # poses: 80
+<br>- # landmarks: 11623<br>- elapsed time: 21.382<br>- residual RMSE: 1.56236<h2>Histogram of reprojection-residuals</h2>
+
+<div id="3DtoImageResiduals" class="jxgbox" style="width:600px; height:300px;"></div>
+<script type="text/javascript">
+var board = JXG.JSXGraph.initBoard('3DtoImageResiduals', {boundingbox: [-10, 10, 10, -10], axis:true,showCopyright:false});
+board.suspendUpdate();
+var data0= [0.00000,0.20139,0.40278,0.60417,0.80556,1.00694,1.20833,1.40972,1.61111,1.81250,2.01389,2.21528,2.41667,2.61806,2.81944,3.02083,3.22222,3.42361,3.62500,3.82639,4.02778,4.22917,4.43056,4.63194,4.83333,5.03472,5.23611,5.43750,5.63889,5.84028,6.04167,6.24306,6.44444,6.64583,6.84722,7.04861,7.25000,7.45139,7.65278,7.85417,8.05556,8.25694,8.45833,8.65972,8.86111,9.06250,9.26389,9.46528,9.66667,9.86806,10.06944,10.27083,10.47222,10.67361,10.87500,11.07639,11.27778,11.47917,11.68056,11.88194,12.08333,12.28472,12.48611,12.68750,12.88889,13.09028,13.29167,13.49306,13.69444,13.89583,14.09722,14.29861,14.50000,14.70139,14.90278,15.10417,15.30556,15.50694,15.70833,15.90972,16.11111,16.31250,16.51389,16.71528,16.91667,17.11806,17.31944,17.52083,17.72222,17.92361,18.12500,18.32639,18.52778,18.72917,18.93056,19.13194,19.33333,19.53472,19.73611,19.93750,20.13889,20.34028,20.54167,20.74306,20.94444,21.14583,21.34722,21.54861,21.75000,21.95139,22.15278,22.35417,22.55556,22.75694,22.95833,23.15972,23.36111,23.56250,23.76389,23.96528,24.16667,24.36806,24.56944,24.77083,24.97222,25.17361,25.37500,25.57639,25.77778,25.97917,26.18056,26.38194,26.58333,26.78472,26.98611,27.18750,27.38889,27.59028,27.79167,27.99306,28.19444,28.39583,28.59722,28.79861,29.00000,];
+var data1= [7104.00000,7099.00000,6800.00000,5583.00000,4974.00000,3992.00000,3530.00000,2866.00000,2477.00000,2049.00000,1888.00000,1592.00000,1434.00000,1200.00000,1056.00000,981.00000,782.00000,704.00000,614.00000,578.00000,546.00000,436.00000,375.00000,339.00000,342.00000,295.00000,287.00000,221.00000,195.00000,158.00000,140.00000,121.00000,106.00000,96.00000,103.00000,118.00000,87.00000,54.00000,65.00000,74.00000,48.00000,39.00000,64.00000,38.00000,35.00000,40.00000,32.00000,23.00000,23.00000,22.00000,20.00000,11.00000,18.00000,7.00000,5.00000,13.00000,9.00000,17.00000,11.00000,5.00000,2.00000,6.00000,3.00000,5.00000,5.00000,6.00000,1.00000,2.00000,4.00000,1.00000,1.00000,1.00000,2.00000,0.00000,2.00000,3.00000,0.00000,1.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,2.00000,1.00000,0.00000,0.00000,];
+board.createElement('chart', [ data0,data1], {chartStyle:'line,point',labels:[ data0,data1],strokeColor:'#0000ff',highlightStrokeColor:'#0000ff'});
+board.unsuspendUpdate();
+board.setBoundingBox([-5.80000,8524.80000,34.80000,-1420.80000]);
+</script>
+
+<div id="3DtoTracksSize" class="jxgbox" style="width:600px; height:300px;"></div>
+<script type="text/javascript">
+var board = JXG.JSXGraph.initBoard('3DtoTracksSize', {boundingbox: [-10, 10, 10, -10], axis:true,showCopyright:false});
+board.suspendUpdate();
+var data0= [0.00000,1.03125,2.06250,3.09375,4.12500,5.15625,6.18750,7.21875,8.25000,9.28125,10.31250,11.34375,12.37500,13.40625,14.43750,15.46875,16.50000,17.53125,18.56250,19.59375,20.62500,21.65625,22.68750,23.71875,24.75000,25.78125,26.81250,27.84375,28.87500,29.90625,30.93750,31.96875,33.00000,];
+var data1= [0.00000,0.00000,1225.00000,647.00000,2777.00000,1851.00000,3410.00000,446.00000,248.00000,449.00000,125.00000,70.00000,138.00000,44.00000,28.00000,40.00000,32.00000,26.00000,16.00000,6.00000,7.00000,11.00000,8.00000,3.00000,7.00000,3.00000,0.00000,2.00000,0.00000,2.00000,0.00000,0.00000,2.00000,];
+board.createElement('chart', [ data0,data1], {chartStyle:'line,point',labels:[ data0,data1],strokeColor:'#0000ff',highlightStrokeColor:'#0000ff'});
+board.unsuspendUpdate();
+board.setBoundingBox([-6.60000,4092.00000,39.60000,-682.00000]);
+</script>
+</html>
