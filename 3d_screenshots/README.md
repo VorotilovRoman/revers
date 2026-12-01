@@ -17,19 +17,19 @@
 
 ### Скриншот проекта Meshroom, 552 кадров
 
-Источник: [photogrammetry/модель 1.png](../photogrammetry/%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%201.png)
+Источник: [photogrammetry/модель 1.png](../photogrammetry/%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%201/%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%201.png)
 
 ![Скриншот проекта Meshroom, 552 кадров](meshroom/01_SfM_552_frames.png)
 
 ### Скриншот проекта Meshroom, 306 кадров
 
-Источник: [photogrammetry/модель 2.png](../photogrammetry/%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%202.png)
+Источник: [photogrammetry/модель 2.png](../photogrammetry/%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%202/%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%202.png)
 
 ![Скриншот проекта Meshroom, 306 кадров](meshroom/02_SfM_306_frames.png)
 
 ### Скриншот проекта Meshroom, 80 фотографий
 
-Источник: [photogrammetry/модель 3.png](../photogrammetry/%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%203.png)
+Источник: [photogrammetry/модель 3.png](../photogrammetry/%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%203/%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%203.png)
 
 ![Скриншот проекта Meshroom, 80 фотографий](meshroom/03_SfM_80_photos.png)
 

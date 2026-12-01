@@ -8,21 +8,21 @@
 
 ### Попытка 1
 
-[Скриншот Meshroom](../photogrammetry/%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%201.png) · [OBJ](../photogrammetry/%D0%9C%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%201.obj)
+[Скриншот Meshroom](../photogrammetry/%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%201/%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%201.png) · [OBJ](../photogrammetry/%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%201/%D0%9C%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%201.obj)
 
-<img src="../photogrammetry/%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%201.png" width="550" alt="Meshroom 1">
+<img src="../photogrammetry/%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%201/%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%201.png" width="550" alt="Meshroom 1">
 
 ### Попытка 2
 
-[Скриншот Meshroom](../photogrammetry/%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%202.png) · [OBJ](../photogrammetry/%D0%9C%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%202.obj)
+[Скриншот Meshroom](../photogrammetry/%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%202/%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%202.png) · [OBJ](../photogrammetry/%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%202/%D0%9C%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%202.obj)
 
-<img src="../photogrammetry/%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%202.png" width="550" alt="Meshroom 2">
+<img src="../photogrammetry/%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%202/%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%202.png" width="550" alt="Meshroom 2">
 
 ### Попытка 3
 
-[Скриншот Meshroom](../photogrammetry/%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%203.png) · [OBJ](../photogrammetry/%D0%9C%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%203.obj)
+[Скриншот Meshroom](../photogrammetry/%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%203/%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%203.png) · [OBJ](../photogrammetry/%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%203/%D0%9C%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%203.obj)
 
-<img src="../photogrammetry/%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%203.png" width="550" alt="Meshroom 3">
+<img src="../photogrammetry/%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%203/%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%203.png" width="550" alt="Meshroom 3">
 
 ## CrealityScan
 
