@@ -1,0 +1,1758 @@
+{
+  "sha256": "d9aa6828572b38cb9022b3f6dc0e5f7bda7f25e2b54465e0c25310e04f7fba51",
+  "columns": [
+    "X",
+    "Y",
+    "Z",
+    "nx",
+    "ny",
+    "nz"
+  ],
+  "units": "mm",
+  "bands": [
+    {
+      "key": "protrusion_-3_top",
+      "axis": "Z",
+      "center": -3.0,
+      "thickness": 1.0,
+      "selection": "Y<-14; radial<6",
+      "vertices": 338
+    },
+    {
+      "key": "protrusion_-3_P0",
+      "axis": "Z",
+      "center": -3.0,
+      "thickness": 1.0,
+      "selection": "P0; abs(X)>8; ny<-.9",
+      "vertices": 362
+    },
+    {
+      "key": "protrusion_-1.5_top",
+      "axis": "Z",
+      "center": -1.5,
+      "thickness": 1.0,
+      "selection": "Y<-14; radial<6",
+      "vertices": 323
+    },
+    {
+      "key": "protrusion_-1.5_P0",
+      "axis": "Z",
+      "center": -1.5,
+      "thickness": 1.0,
+      "selection": "P0; abs(X)>8; ny<-.9",
+      "vertices": 488
+    },
+    {
+      "key": "protrusion_0_top",
+      "axis": "Z",
+      "center": 0.0,
+      "thickness": 1.0,
+      "selection": "Y<-14; radial<6",
+      "vertices": 227
+    },
+    {
+      "key": "protrusion_0_P0",
+      "axis": "Z",
+      "center": 0.0,
+      "thickness": 1.0,
+      "selection": "P0; abs(X)>8; ny<-.9",
+      "vertices": 488
+    },
+    {
+      "key": "protrusion_1.5_top",
+      "axis": "Z",
+      "center": 1.5,
+      "thickness": 1.0,
+      "selection": "Y<-14; radial<6",
+      "vertices": 128
+    },
+    {
+      "key": "protrusion_1.5_P0",
+      "axis": "Z",
+      "center": 1.5,
+      "thickness": 1.0,
+      "selection": "P0; abs(X)>8; ny<-.9",
+      "vertices": 551
+    },
+    {
+      "key": "protrusion_3_top",
+      "axis": "Z",
+      "center": 3.0,
+      "thickness": 1.0,
+      "selection": "Y<-14; radial<6",
+      "vertices": 255
+    },
+    {
+      "key": "protrusion_3_P0",
+      "axis": "Z",
+      "center": 3.0,
+      "thickness": 1.0,
+      "selection": "P0; abs(X)>8; ny<-.9",
+      "vertices": 559
+    },
+    {
+      "key": "base_109.8",
+      "axis": "Y",
+      "center": 110.3,
+      "thickness": 1.0,
+      "selection": "whole slab",
+      "vertices": 3488
+    },
+    {
+      "key": "base_110",
+      "axis": "Y",
+      "center": 110.5,
+      "thickness": 1.0,
+      "selection": "whole slab",
+      "vertices": 3589
+    },
+    {
+      "key": "base_112",
+      "axis": "Y",
+      "center": 112.5,
+      "thickness": 1.0,
+      "selection": "whole slab",
+      "vertices": 4022
+    },
+    {
+      "key": "base_114",
+      "axis": "Y",
+      "center": 114.5,
+      "thickness": 1.0,
+      "selection": "whole slab",
+      "vertices": 4154
+    },
+    {
+      "key": "base_116",
+      "axis": "Y",
+      "center": 116.5,
+      "thickness": 1.0,
+      "selection": "whole slab",
+      "vertices": 3935
+    },
+    {
+      "key": "base_118",
+      "axis": "Y",
+      "center": 118.5,
+      "thickness": 1.0,
+      "selection": "whole slab",
+      "vertices": 6254
+    },
+    {
+      "key": "base_119",
+      "axis": "Y",
+      "center": 119.5,
+      "thickness": 1.0,
+      "selection": "whole slab",
+      "vertices": 28143
+    },
+    {
+      "key": "A_D1_110",
+      "axis": "Y",
+      "center": 110.0,
+      "thickness": 0.25,
+      "selection": "whole slab",
+      "vertices": 790
+    },
+    {
+      "key": "A_D1_112",
+      "axis": "Y",
+      "center": 112.0,
+      "thickness": 0.25,
+      "selection": "whole slab",
+      "vertices": 1028
+    },
+    {
+      "key": "A_D1_114",
+      "axis": "Y",
+      "center": 114.0,
+      "thickness": 0.25,
+      "selection": "whole slab",
+      "vertices": 1063
+    },
+    {
+      "key": "A_D1_116",
+      "axis": "Y",
+      "center": 116.0,
+      "thickness": 0.25,
+      "selection": "whole slab",
+      "vertices": 985
+    },
+    {
+      "key": "A_D1_118",
+      "axis": "Y",
+      "center": 118.0,
+      "thickness": 0.25,
+      "selection": "whole slab",
+      "vertices": 1209
+    },
+    {
+      "key": "A_D2_-8_minus",
+      "axis": "Y",
+      "center": -8.0,
+      "thickness": 0.3,
+      "selection": "coordinate<-18; normal<-.85",
+      "vertices": 944
+    },
+    {
+      "key": "A_D2_-8_plus",
+      "axis": "Y",
+      "center": -8.0,
+      "thickness": 0.3,
+      "selection": "coordinate>18; normal>.85",
+      "vertices": 1010
+    },
+    {
+      "key": "A_D3_-8_minus",
+      "axis": "Y",
+      "center": -8.0,
+      "thickness": 0.3,
+      "selection": "coordinate<-18; normal<-.85",
+      "vertices": 342
+    },
+    {
+      "key": "A_D3_-8_plus",
+      "axis": "Y",
+      "center": -8.0,
+      "thickness": 0.3,
+      "selection": "coordinate>18; normal>.85",
+      "vertices": 337
+    },
+    {
+      "key": "A_D2_-4_minus",
+      "axis": "Y",
+      "center": -4.0,
+      "thickness": 0.3,
+      "selection": "coordinate<-18; normal<-.85",
+      "vertices": 915
+    },
+    {
+      "key": "A_D2_-4_plus",
+      "axis": "Y",
+      "center": -4.0,
+      "thickness": 0.3,
+      "selection": "coordinate>18; normal>.85",
+      "vertices": 991
+    },
+    {
+      "key": "A_D3_-4_minus",
+      "axis": "Y",
+      "center": -4.0,
+      "thickness": 0.3,
+      "selection": "coordinate<-18; normal<-.85",
+      "vertices": 338
+    },
+    {
+      "key": "A_D3_-4_plus",
+      "axis": "Y",
+      "center": -4.0,
+      "thickness": 0.3,
+      "selection": "coordinate>18; normal>.85",
+      "vertices": 312
+    },
+    {
+      "key": "A_D2_0_minus",
+      "axis": "Y",
+      "center": 0.0,
+      "thickness": 0.3,
+      "selection": "coordinate<-18; normal<-.85",
+      "vertices": 789
+    },
+    {
+      "key": "A_D2_0_plus",
+      "axis": "Y",
+      "center": 0.0,
+      "thickness": 0.3,
+      "selection": "coordinate>18; normal>.85",
+      "vertices": 815
+    },
+    {
+      "key": "A_D3_0_minus",
+      "axis": "Y",
+      "center": 0.0,
+      "thickness": 0.3,
+      "selection": "coordinate<-18; normal<-.85",
+      "vertices": 342
+    },
+    {
+      "key": "A_D3_0_plus",
+      "axis": "Y",
+      "center": 0.0,
+      "thickness": 0.3,
+      "selection": "coordinate>18; normal>.85",
+      "vertices": 306
+    },
+    {
+      "key": "A_D2_4_minus",
+      "axis": "Y",
+      "center": 4.0,
+      "thickness": 0.3,
+      "selection": "coordinate<-18; normal<-.85",
+      "vertices": 1019
+    },
+    {
+      "key": "A_D2_4_plus",
+      "axis": "Y",
+      "center": 4.0,
+      "thickness": 0.3,
+      "selection": "coordinate>18; normal>.85",
+      "vertices": 1000
+    },
+    {
+      "key": "A_D3_4_minus",
+      "axis": "Y",
+      "center": 4.0,
+      "thickness": 0.3,
+      "selection": "coordinate<-18; normal<-.85",
+      "vertices": 352
+    },
+    {
+      "key": "A_D3_4_plus",
+      "axis": "Y",
+      "center": 4.0,
+      "thickness": 0.3,
+      "selection": "coordinate>18; normal>.85",
+      "vertices": 309
+    },
+    {
+      "key": "A_D2_8_minus",
+      "axis": "Y",
+      "center": 8.0,
+      "thickness": 0.3,
+      "selection": "coordinate<-18; normal<-.85",
+      "vertices": 952
+    },
+    {
+      "key": "A_D2_8_plus",
+      "axis": "Y",
+      "center": 8.0,
+      "thickness": 0.3,
+      "selection": "coordinate>18; normal>.85",
+      "vertices": 954
+    },
+    {
+      "key": "A_D3_8_minus",
+      "axis": "Y",
+      "center": 8.0,
+      "thickness": 0.3,
+      "selection": "coordinate<-18; normal<-.85",
+      "vertices": 339
+    },
+    {
+      "key": "A_D3_8_plus",
+      "axis": "Y",
+      "center": 8.0,
+      "thickness": 0.3,
+      "selection": "coordinate>18; normal>.85",
+      "vertices": 261
+    },
+    {
+      "key": "A_D4_104.0_0_minus",
+      "axis": "Y",
+      "center": 104.0,
+      "thickness": 0.25,
+      "selection": "Z in (-23,-18); X<-24; nx<-.85",
+      "vertices": 16
+    },
+    {
+      "key": "A_D4_104.0_0_plus",
+      "axis": "Y",
+      "center": 104.0,
+      "thickness": 0.25,
+      "selection": "Z in (-23,-18); X>24; nx>.85",
+      "vertices": 11
+    },
+    {
+      "key": "A_D4_104.0_1_minus",
+      "axis": "Y",
+      "center": 104.0,
+      "thickness": 0.25,
+      "selection": "Z in (18,23); X<-24; nx<-.85",
+      "vertices": 20
+    },
+    {
+      "key": "A_D4_104.0_1_plus",
+      "axis": "Y",
+      "center": 104.0,
+      "thickness": 0.25,
+      "selection": "Z in (18,23); X>24; nx>.85",
+      "vertices": 17
+    },
+    {
+      "key": "A_D4_105.0_0_minus",
+      "axis": "Y",
+      "center": 105.0,
+      "thickness": 0.25,
+      "selection": "Z in (-23,-18); X<-24; nx<-.85",
+      "vertices": 18
+    },
+    {
+      "key": "A_D4_105.0_0_plus",
+      "axis": "Y",
+      "center": 105.0,
+      "thickness": 0.25,
+      "selection": "Z in (-23,-18); X>24; nx>.85",
+      "vertices": 27
+    },
+    {
+      "key": "A_D4_105.0_1_minus",
+      "axis": "Y",
+      "center": 105.0,
+      "thickness": 0.25,
+      "selection": "Z in (18,23); X<-24; nx<-.85",
+      "vertices": 18
+    },
+    {
+      "key": "A_D4_105.0_1_plus",
+      "axis": "Y",
+      "center": 105.0,
+      "thickness": 0.25,
+      "selection": "Z in (18,23); X>24; nx>.85",
+      "vertices": 24
+    },
+    {
+      "key": "A_D4_106.0_0_minus",
+      "axis": "Y",
+      "center": 106.0,
+      "thickness": 0.25,
+      "selection": "Z in (-23,-18); X<-24; nx<-.85",
+      "vertices": 19
+    },
+    {
+      "key": "A_D4_106.0_0_plus",
+      "axis": "Y",
+      "center": 106.0,
+      "thickness": 0.25,
+      "selection": "Z in (-23,-18); X>24; nx>.85",
+      "vertices": 21
+    },
+    {
+      "key": "A_D4_106.0_1_minus",
+      "axis": "Y",
+      "center": 106.0,
+      "thickness": 0.25,
+      "selection": "Z in (18,23); X<-24; nx<-.85",
+      "vertices": 17
+    },
+    {
+      "key": "A_D4_106.0_1_plus",
+      "axis": "Y",
+      "center": 106.0,
+      "thickness": 0.25,
+      "selection": "Z in (18,23); X>24; nx>.85",
+      "vertices": 27
+    },
+    {
+      "key": "A_D4_107.0_0_minus",
+      "axis": "Y",
+      "center": 107.0,
+      "thickness": 0.25,
+      "selection": "Z in (-23,-18); X<-24; nx<-.85",
+      "vertices": 20
+    },
+    {
+      "key": "A_D4_107.0_0_plus",
+      "axis": "Y",
+      "center": 107.0,
+      "thickness": 0.25,
+      "selection": "Z in (-23,-18); X>24; nx>.85",
+      "vertices": 16
+    },
+    {
+      "key": "A_D4_107.0_1_minus",
+      "axis": "Y",
+      "center": 107.0,
+      "thickness": 0.25,
+      "selection": "Z in (18,23); X<-24; nx<-.85",
+      "vertices": 24
+    },
+    {
+      "key": "A_D4_107.0_1_plus",
+      "axis": "Y",
+      "center": 107.0,
+      "thickness": 0.25,
+      "selection": "Z in (18,23); X>24; nx>.85",
+      "vertices": 20
+    },
+    {
+      "key": "A_D4_108.0_0_minus",
+      "axis": "Y",
+      "center": 108.0,
+      "thickness": 0.25,
+      "selection": "Z in (-23,-18); X<-24; nx<-.85",
+      "vertices": 24
+    },
+    {
+      "key": "A_D4_108.0_0_plus",
+      "axis": "Y",
+      "center": 108.0,
+      "thickness": 0.25,
+      "selection": "Z in (-23,-18); X>24; nx>.85",
+      "vertices": 22
+    },
+    {
+      "key": "A_D4_108.0_1_minus",
+      "axis": "Y",
+      "center": 108.0,
+      "thickness": 0.25,
+      "selection": "Z in (18,23); X<-24; nx<-.85",
+      "vertices": 22
+    },
+    {
+      "key": "A_D4_108.0_1_plus",
+      "axis": "Y",
+      "center": 108.0,
+      "thickness": 0.25,
+      "selection": "Z in (18,23); X>24; nx>.85",
+      "vertices": 18
+    },
+    {
+      "key": "A_D6_-4",
+      "axis": "X",
+      "center": -4.0,
+      "thickness": 0.25,
+      "selection": "whole slab",
+      "vertices": 3537
+    },
+    {
+      "key": "A_D6_-2",
+      "axis": "X",
+      "center": -2.0,
+      "thickness": 0.25,
+      "selection": "whole slab",
+      "vertices": 3157
+    },
+    {
+      "key": "A_D6_0",
+      "axis": "X",
+      "center": 0.0,
+      "thickness": 0.25,
+      "selection": "whole slab",
+      "vertices": 3443
+    },
+    {
+      "key": "A_D6_2",
+      "axis": "X",
+      "center": 2.0,
+      "thickness": 0.25,
+      "selection": "whole slab",
+      "vertices": 3427
+    },
+    {
+      "key": "A_D6_4",
+      "axis": "X",
+      "center": 4.0,
+      "thickness": 0.25,
+      "selection": "whole slab",
+      "vertices": 3605
+    },
+    {
+      "key": "B_D1_111",
+      "axis": "Y",
+      "center": 111.0,
+      "thickness": 0.25,
+      "selection": "whole slab",
+      "vertices": 995
+    },
+    {
+      "key": "B_D1_113",
+      "axis": "Y",
+      "center": 113.0,
+      "thickness": 0.25,
+      "selection": "whole slab",
+      "vertices": 1020
+    },
+    {
+      "key": "B_D1_115",
+      "axis": "Y",
+      "center": 115.0,
+      "thickness": 0.25,
+      "selection": "whole slab",
+      "vertices": 1040
+    },
+    {
+      "key": "B_D1_117",
+      "axis": "Y",
+      "center": 117.0,
+      "thickness": 0.25,
+      "selection": "whole slab",
+      "vertices": 978
+    },
+    {
+      "key": "B_D1_119",
+      "axis": "Y",
+      "center": 119.0,
+      "thickness": 0.25,
+      "selection": "whole slab",
+      "vertices": 6619
+    },
+    {
+      "key": "B_D2_-6_minus",
+      "axis": "Y",
+      "center": -6.0,
+      "thickness": 0.3,
+      "selection": "coordinate<-18; normal<-.85",
+      "vertices": 941
+    },
+    {
+      "key": "B_D2_-6_plus",
+      "axis": "Y",
+      "center": -6.0,
+      "thickness": 0.3,
+      "selection": "coordinate>18; normal>.85",
+      "vertices": 993
+    },
+    {
+      "key": "B_D3_-6_minus",
+      "axis": "Y",
+      "center": -6.0,
+      "thickness": 0.3,
+      "selection": "coordinate<-18; normal<-.85",
+      "vertices": 315
+    },
+    {
+      "key": "B_D3_-6_plus",
+      "axis": "Y",
+      "center": -6.0,
+      "thickness": 0.3,
+      "selection": "coordinate>18; normal>.85",
+      "vertices": 360
+    },
+    {
+      "key": "B_D2_-2_minus",
+      "axis": "Y",
+      "center": -2.0,
+      "thickness": 0.3,
+      "selection": "coordinate<-18; normal<-.85",
+      "vertices": 914
+    },
+    {
+      "key": "B_D2_-2_plus",
+      "axis": "Y",
+      "center": -2.0,
+      "thickness": 0.3,
+      "selection": "coordinate>18; normal>.85",
+      "vertices": 893
+    },
+    {
+      "key": "B_D3_-2_minus",
+      "axis": "Y",
+      "center": -2.0,
+      "thickness": 0.3,
+      "selection": "coordinate<-18; normal<-.85",
+      "vertices": 339
+    },
+    {
+      "key": "B_D3_-2_plus",
+      "axis": "Y",
+      "center": -2.0,
+      "thickness": 0.3,
+      "selection": "coordinate>18; normal>.85",
+      "vertices": 291
+    },
+    {
+      "key": "B_D2_2_minus",
+      "axis": "Y",
+      "center": 2.0,
+      "thickness": 0.3,
+      "selection": "coordinate<-18; normal<-.85",
+      "vertices": 868
+    },
+    {
+      "key": "B_D2_2_plus",
+      "axis": "Y",
+      "center": 2.0,
+      "thickness": 0.3,
+      "selection": "coordinate>18; normal>.85",
+      "vertices": 948
+    },
+    {
+      "key": "B_D3_2_minus",
+      "axis": "Y",
+      "center": 2.0,
+      "thickness": 0.3,
+      "selection": "coordinate<-18; normal<-.85",
+      "vertices": 359
+    },
+    {
+      "key": "B_D3_2_plus",
+      "axis": "Y",
+      "center": 2.0,
+      "thickness": 0.3,
+      "selection": "coordinate>18; normal>.85",
+      "vertices": 303
+    },
+    {
+      "key": "B_D2_6_minus",
+      "axis": "Y",
+      "center": 6.0,
+      "thickness": 0.3,
+      "selection": "coordinate<-18; normal<-.85",
+      "vertices": 1009
+    },
+    {
+      "key": "B_D2_6_plus",
+      "axis": "Y",
+      "center": 6.0,
+      "thickness": 0.3,
+      "selection": "coordinate>18; normal>.85",
+      "vertices": 981
+    },
+    {
+      "key": "B_D3_6_minus",
+      "axis": "Y",
+      "center": 6.0,
+      "thickness": 0.3,
+      "selection": "coordinate<-18; normal<-.85",
+      "vertices": 343
+    },
+    {
+      "key": "B_D3_6_plus",
+      "axis": "Y",
+      "center": 6.0,
+      "thickness": 0.3,
+      "selection": "coordinate>18; normal>.85",
+      "vertices": 306
+    },
+    {
+      "key": "B_D2_10_minus",
+      "axis": "Y",
+      "center": 10.0,
+      "thickness": 0.3,
+      "selection": "coordinate<-18; normal<-.85",
+      "vertices": 978
+    },
+    {
+      "key": "B_D2_10_plus",
+      "axis": "Y",
+      "center": 10.0,
+      "thickness": 0.3,
+      "selection": "coordinate>18; normal>.85",
+      "vertices": 953
+    },
+    {
+      "key": "B_D3_10_minus",
+      "axis": "Y",
+      "center": 10.0,
+      "thickness": 0.3,
+      "selection": "coordinate<-18; normal<-.85",
+      "vertices": 337
+    },
+    {
+      "key": "B_D3_10_plus",
+      "axis": "Y",
+      "center": 10.0,
+      "thickness": 0.3,
+      "selection": "coordinate>18; normal>.85",
+      "vertices": 348
+    },
+    {
+      "key": "B_D4_104.5_0_minus",
+      "axis": "Y",
+      "center": 104.5,
+      "thickness": 0.25,
+      "selection": "Z in (-23,-18); X<-24; nx<-.85",
+      "vertices": 19
+    },
+    {
+      "key": "B_D4_104.5_0_plus",
+      "axis": "Y",
+      "center": 104.5,
+      "thickness": 0.25,
+      "selection": "Z in (-23,-18); X>24; nx>.85",
+      "vertices": 23
+    },
+    {
+      "key": "B_D4_104.5_1_minus",
+      "axis": "Y",
+      "center": 104.5,
+      "thickness": 0.25,
+      "selection": "Z in (18,23); X<-24; nx<-.85",
+      "vertices": 23
+    },
+    {
+      "key": "B_D4_104.5_1_plus",
+      "axis": "Y",
+      "center": 104.5,
+      "thickness": 0.25,
+      "selection": "Z in (18,23); X>24; nx>.85",
+      "vertices": 25
+    },
+    {
+      "key": "B_D4_105.5_0_minus",
+      "axis": "Y",
+      "center": 105.5,
+      "thickness": 0.25,
+      "selection": "Z in (-23,-18); X<-24; nx<-.85",
+      "vertices": 17
+    },
+    {
+      "key": "B_D4_105.5_0_plus",
+      "axis": "Y",
+      "center": 105.5,
+      "thickness": 0.25,
+      "selection": "Z in (-23,-18); X>24; nx>.85",
+      "vertices": 18
+    },
+    {
+      "key": "B_D4_105.5_1_minus",
+      "axis": "Y",
+      "center": 105.5,
+      "thickness": 0.25,
+      "selection": "Z in (18,23); X<-24; nx<-.85",
+      "vertices": 26
+    },
+    {
+      "key": "B_D4_105.5_1_plus",
+      "axis": "Y",
+      "center": 105.5,
+      "thickness": 0.25,
+      "selection": "Z in (18,23); X>24; nx>.85",
+      "vertices": 22
+    },
+    {
+      "key": "B_D4_106.5_0_minus",
+      "axis": "Y",
+      "center": 106.5,
+      "thickness": 0.25,
+      "selection": "Z in (-23,-18); X<-24; nx<-.85",
+      "vertices": 19
+    },
+    {
+      "key": "B_D4_106.5_0_plus",
+      "axis": "Y",
+      "center": 106.5,
+      "thickness": 0.25,
+      "selection": "Z in (-23,-18); X>24; nx>.85",
+      "vertices": 19
+    },
+    {
+      "key": "B_D4_106.5_1_minus",
+      "axis": "Y",
+      "center": 106.5,
+      "thickness": 0.25,
+      "selection": "Z in (18,23); X<-24; nx<-.85",
+      "vertices": 19
+    },
+    {
+      "key": "B_D4_106.5_1_plus",
+      "axis": "Y",
+      "center": 106.5,
+      "thickness": 0.25,
+      "selection": "Z in (18,23); X>24; nx>.85",
+      "vertices": 26
+    },
+    {
+      "key": "B_D4_107.5_0_minus",
+      "axis": "Y",
+      "center": 107.5,
+      "thickness": 0.25,
+      "selection": "Z in (-23,-18); X<-24; nx<-.85",
+      "vertices": 20
+    },
+    {
+      "key": "B_D4_107.5_0_plus",
+      "axis": "Y",
+      "center": 107.5,
+      "thickness": 0.25,
+      "selection": "Z in (-23,-18); X>24; nx>.85",
+      "vertices": 24
+    },
+    {
+      "key": "B_D4_107.5_1_minus",
+      "axis": "Y",
+      "center": 107.5,
+      "thickness": 0.25,
+      "selection": "Z in (18,23); X<-24; nx<-.85",
+      "vertices": 18
+    },
+    {
+      "key": "B_D4_107.5_1_plus",
+      "axis": "Y",
+      "center": 107.5,
+      "thickness": 0.25,
+      "selection": "Z in (18,23); X>24; nx>.85",
+      "vertices": 22
+    },
+    {
+      "key": "B_D4_108.5_0_minus",
+      "axis": "Y",
+      "center": 108.5,
+      "thickness": 0.25,
+      "selection": "Z in (-23,-18); X<-24; nx<-.85",
+      "vertices": 13
+    },
+    {
+      "key": "B_D4_108.5_0_plus",
+      "axis": "Y",
+      "center": 108.5,
+      "thickness": 0.25,
+      "selection": "Z in (-23,-18); X>24; nx>.85",
+      "vertices": 19
+    },
+    {
+      "key": "B_D4_108.5_1_minus",
+      "axis": "Y",
+      "center": 108.5,
+      "thickness": 0.25,
+      "selection": "Z in (18,23); X<-24; nx<-.85",
+      "vertices": 17
+    },
+    {
+      "key": "B_D4_108.5_1_plus",
+      "axis": "Y",
+      "center": 108.5,
+      "thickness": 0.25,
+      "selection": "Z in (18,23); X>24; nx>.85",
+      "vertices": 24
+    },
+    {
+      "key": "B_D6_-3",
+      "axis": "X",
+      "center": -3.0,
+      "thickness": 0.25,
+      "selection": "whole slab",
+      "vertices": 3332
+    },
+    {
+      "key": "B_D6_-1",
+      "axis": "X",
+      "center": -1.0,
+      "thickness": 0.25,
+      "selection": "whole slab",
+      "vertices": 3301
+    },
+    {
+      "key": "B_D6_1",
+      "axis": "X",
+      "center": 1.0,
+      "thickness": 0.25,
+      "selection": "whole slab",
+      "vertices": 3409
+    },
+    {
+      "key": "B_D6_3",
+      "axis": "X",
+      "center": 3.0,
+      "thickness": 0.25,
+      "selection": "whole slab",
+      "vertices": 3589
+    },
+    {
+      "key": "B_D6_5",
+      "axis": "X",
+      "center": 5.0,
+      "thickness": 0.25,
+      "selection": "whole slab",
+      "vertices": 3701
+    },
+    {
+      "key": "F2_0.3_-36.8",
+      "axis": "Z",
+      "center": -36.8,
+      "thickness": 0.3,
+      "selection": "radial 3..7 from F2 seed",
+      "vertices": 128
+    },
+    {
+      "key": "F2_0.3_-36",
+      "axis": "Z",
+      "center": -36.0,
+      "thickness": 0.3,
+      "selection": "radial 3..7 from F2 seed",
+      "vertices": 118
+    },
+    {
+      "key": "F2_0.3_-35.2",
+      "axis": "Z",
+      "center": -35.2,
+      "thickness": 0.3,
+      "selection": "radial 3..7 from F2 seed",
+      "vertices": 149
+    },
+    {
+      "key": "F2_0.3_-34.4",
+      "axis": "Z",
+      "center": -34.4,
+      "thickness": 0.3,
+      "selection": "radial 3..7 from F2 seed",
+      "vertices": 144
+    },
+    {
+      "key": "F2_0.3_-33.6",
+      "axis": "Z",
+      "center": -33.6,
+      "thickness": 0.3,
+      "selection": "radial 3..7 from F2 seed",
+      "vertices": 132
+    },
+    {
+      "key": "F2_0.35_-36.8",
+      "axis": "Z",
+      "center": -36.8,
+      "thickness": 0.35,
+      "selection": "radial 3..7 from F2 seed",
+      "vertices": 151
+    },
+    {
+      "key": "F2_0.35_-36",
+      "axis": "Z",
+      "center": -36.0,
+      "thickness": 0.35,
+      "selection": "radial 3..7 from F2 seed",
+      "vertices": 156
+    },
+    {
+      "key": "F2_0.35_-35.2",
+      "axis": "Z",
+      "center": -35.2,
+      "thickness": 0.35,
+      "selection": "radial 3..7 from F2 seed",
+      "vertices": 171
+    },
+    {
+      "key": "F2_0.35_-34.4",
+      "axis": "Z",
+      "center": -34.4,
+      "thickness": 0.35,
+      "selection": "radial 3..7 from F2 seed",
+      "vertices": 162
+    },
+    {
+      "key": "F2_0.35_-33.6",
+      "axis": "Z",
+      "center": -33.6,
+      "thickness": 0.35,
+      "selection": "radial 3..7 from F2 seed",
+      "vertices": 150
+    },
+    {
+      "key": "F2_0.4_-36.8",
+      "axis": "Z",
+      "center": -36.8,
+      "thickness": 0.4,
+      "selection": "radial 3..7 from F2 seed",
+      "vertices": 173
+    },
+    {
+      "key": "F2_0.4_-36",
+      "axis": "Z",
+      "center": -36.0,
+      "thickness": 0.4,
+      "selection": "radial 3..7 from F2 seed",
+      "vertices": 183
+    },
+    {
+      "key": "F2_0.4_-35.2",
+      "axis": "Z",
+      "center": -35.2,
+      "thickness": 0.4,
+      "selection": "radial 3..7 from F2 seed",
+      "vertices": 188
+    },
+    {
+      "key": "F2_0.4_-34.4",
+      "axis": "Z",
+      "center": -34.4,
+      "thickness": 0.4,
+      "selection": "radial 3..7 from F2 seed",
+      "vertices": 184
+    },
+    {
+      "key": "F2_0.4_-33.6",
+      "axis": "Z",
+      "center": -33.6,
+      "thickness": 0.4,
+      "selection": "radial 3..7 from F2 seed",
+      "vertices": 177
+    },
+    {
+      "key": "F2_0.5_-36.8",
+      "axis": "Z",
+      "center": -36.8,
+      "thickness": 0.5,
+      "selection": "radial 3..7 from F2 seed",
+      "vertices": 222
+    },
+    {
+      "key": "F2_0.5_-36",
+      "axis": "Z",
+      "center": -36.0,
+      "thickness": 0.5,
+      "selection": "radial 3..7 from F2 seed",
+      "vertices": 227
+    },
+    {
+      "key": "F2_0.5_-35.2",
+      "axis": "Z",
+      "center": -35.2,
+      "thickness": 0.5,
+      "selection": "radial 3..7 from F2 seed",
+      "vertices": 239
+    },
+    {
+      "key": "F2_0.5_-34.4",
+      "axis": "Z",
+      "center": -34.4,
+      "thickness": 0.5,
+      "selection": "radial 3..7 from F2 seed",
+      "vertices": 237
+    },
+    {
+      "key": "F2_0.5_-33.6",
+      "axis": "Z",
+      "center": -33.6,
+      "thickness": 0.5,
+      "selection": "radial 3..7 from F2 seed",
+      "vertices": 230
+    },
+    {
+      "key": "H1_depth_0.25_th_0.25",
+      "axis": "Z",
+      "center": -19.4945597,
+      "thickness": 0.25,
+      "selection": "radial<4; full diagnostic ROI, not exact fit subset",
+      "vertices": 213
+    },
+    {
+      "key": "H1_depth_0.5_th_0.25",
+      "axis": "Z",
+      "center": -19.2445597,
+      "thickness": 0.25,
+      "selection": "radial<4; full diagnostic ROI, not exact fit subset",
+      "vertices": 99
+    },
+    {
+      "key": "H1_depth_0.75_th_0.25",
+      "axis": "Z",
+      "center": -18.9945597,
+      "thickness": 0.25,
+      "selection": "radial<4; full diagnostic ROI, not exact fit subset",
+      "vertices": 103
+    },
+    {
+      "key": "H1_depth_1_th_0.25",
+      "axis": "Z",
+      "center": -18.7445597,
+      "thickness": 0.25,
+      "selection": "radial<4; full diagnostic ROI, not exact fit subset",
+      "vertices": 45
+    },
+    {
+      "key": "H1_depth_1.25_th_0.25",
+      "axis": "Z",
+      "center": -18.4945597,
+      "thickness": 0.25,
+      "selection": "radial<4; full diagnostic ROI, not exact fit subset",
+      "vertices": 31
+    },
+    {
+      "key": "H1_depth_0.2_th_0.2",
+      "axis": "Z",
+      "center": -19.5445597,
+      "thickness": 0.2,
+      "selection": "radial<4; full diagnostic ROI, not exact fit subset",
+      "vertices": 264
+    },
+    {
+      "key": "H1_depth_0.4_th_0.2",
+      "axis": "Z",
+      "center": -19.3445597,
+      "thickness": 0.2,
+      "selection": "radial<4; full diagnostic ROI, not exact fit subset",
+      "vertices": 80
+    },
+    {
+      "key": "H1_depth_0.6_th_0.2",
+      "axis": "Z",
+      "center": -19.1445597,
+      "thickness": 0.2,
+      "selection": "radial<4; full diagnostic ROI, not exact fit subset",
+      "vertices": 91
+    },
+    {
+      "key": "H1_depth_0.8_th_0.2",
+      "axis": "Z",
+      "center": -18.9445597,
+      "thickness": 0.2,
+      "selection": "radial<4; full diagnostic ROI, not exact fit subset",
+      "vertices": 71
+    },
+    {
+      "key": "H1_depth_1_th_0.2",
+      "axis": "Z",
+      "center": -18.7445597,
+      "thickness": 0.2,
+      "selection": "radial<4; full diagnostic ROI",
+      "vertices": 35
+    },
+    {
+      "key": "H1_axial_X",
+      "axis": "X",
+      "center": -18.390955628,
+      "thickness": 0.25,
+      "selection": "through reference centre; nominal Z direction, not verified physical axis",
+      "vertices": 84
+    },
+    {
+      "key": "H1_axial_Y",
+      "axis": "Y",
+      "center": 0.19635794,
+      "thickness": 0.25,
+      "selection": "through reference centre; nominal Z direction, not verified physical axis",
+      "vertices": 77
+    },
+    {
+      "key": "H2_depth_0.25_th_0.25",
+      "axis": "Z",
+      "center": -19.4750691,
+      "thickness": 0.25,
+      "selection": "radial<4; full diagnostic ROI, not exact fit subset",
+      "vertices": 255
+    },
+    {
+      "key": "H2_depth_0.5_th_0.25",
+      "axis": "Z",
+      "center": -19.2250691,
+      "thickness": 0.25,
+      "selection": "radial<4; full diagnostic ROI, not exact fit subset",
+      "vertices": 97
+    },
+    {
+      "key": "H2_depth_0.75_th_0.25",
+      "axis": "Z",
+      "center": -18.9750691,
+      "thickness": 0.25,
+      "selection": "radial<4; full diagnostic ROI, not exact fit subset",
+      "vertices": 39
+    },
+    {
+      "key": "H2_depth_1_th_0.25",
+      "axis": "Z",
+      "center": -18.7250691,
+      "thickness": 0.25,
+      "selection": "radial<4; full diagnostic ROI, not exact fit subset",
+      "vertices": 49
+    },
+    {
+      "key": "H2_depth_1.25_th_0.25",
+      "axis": "Z",
+      "center": -18.4750691,
+      "thickness": 0.25,
+      "selection": "radial<4; full diagnostic ROI, not exact fit subset",
+      "vertices": 35
+    },
+    {
+      "key": "H2_depth_0.2_th_0.2",
+      "axis": "Z",
+      "center": -19.5250691,
+      "thickness": 0.2,
+      "selection": "radial<4; full diagnostic ROI, not exact fit subset",
+      "vertices": 255
+    },
+    {
+      "key": "H2_depth_0.4_th_0.2",
+      "axis": "Z",
+      "center": -19.3250691,
+      "thickness": 0.2,
+      "selection": "radial<4; full diagnostic ROI, not exact fit subset",
+      "vertices": 104
+    },
+    {
+      "key": "H2_depth_0.6_th_0.2",
+      "axis": "Z",
+      "center": -19.125069099999997,
+      "thickness": 0.2,
+      "selection": "radial<4; full diagnostic ROI, not exact fit subset",
+      "vertices": 62
+    },
+    {
+      "key": "H2_depth_0.8_th_0.2",
+      "axis": "Z",
+      "center": -18.925069099999998,
+      "thickness": 0.2,
+      "selection": "radial<4; full diagnostic ROI, not exact fit subset",
+      "vertices": 35
+    },
+    {
+      "key": "H2_depth_1_th_0.2",
+      "axis": "Z",
+      "center": -18.7250691,
+      "thickness": 0.2,
+      "selection": "radial<4; full diagnostic ROI",
+      "vertices": 34
+    },
+    {
+      "key": "H2_axial_X",
+      "axis": "X",
+      "center": 19.461914622,
+      "thickness": 0.25,
+      "selection": "through reference centre; nominal Z direction, not verified physical axis",
+      "vertices": 79
+    },
+    {
+      "key": "H2_axial_Y",
+      "axis": "Y",
+      "center": 0.03545562,
+      "thickness": 0.25,
+      "selection": "through reference centre; nominal Z direction, not verified physical axis",
+      "vertices": 71
+    },
+    {
+      "key": "H3_depth_0.25_th_0.25",
+      "axis": "Z",
+      "center": 19.49138228,
+      "thickness": 0.25,
+      "selection": "radial<4; full diagnostic ROI, not exact fit subset",
+      "vertices": 203
+    },
+    {
+      "key": "H3_depth_0.5_th_0.25",
+      "axis": "Z",
+      "center": 19.24138228,
+      "thickness": 0.25,
+      "selection": "radial<4; full diagnostic ROI, not exact fit subset",
+      "vertices": 120
+    },
+    {
+      "key": "H3_depth_0.75_th_0.25",
+      "axis": "Z",
+      "center": 18.99138228,
+      "thickness": 0.25,
+      "selection": "radial<4; full diagnostic ROI, not exact fit subset",
+      "vertices": 71
+    },
+    {
+      "key": "H3_depth_1_th_0.25",
+      "axis": "Z",
+      "center": 18.74138228,
+      "thickness": 0.25,
+      "selection": "radial<4; full diagnostic ROI, not exact fit subset",
+      "vertices": 37
+    },
+    {
+      "key": "H3_depth_1.25_th_0.25",
+      "axis": "Z",
+      "center": 18.49138228,
+      "thickness": 0.25,
+      "selection": "radial<4; full diagnostic ROI, not exact fit subset",
+      "vertices": 64
+    },
+    {
+      "key": "H3_axial_X",
+      "axis": "X",
+      "center": -19.326693675,
+      "thickness": 0.25,
+      "selection": "through reference centre; nominal Z direction, not verified physical axis",
+      "vertices": 69
+    },
+    {
+      "key": "H3_axial_Y",
+      "axis": "Y",
+      "center": -0.19578315,
+      "thickness": 0.25,
+      "selection": "through reference centre; nominal Z direction, not verified physical axis",
+      "vertices": 83
+    },
+    {
+      "key": "H4_depth_0.25_th_0.25",
+      "axis": "Z",
+      "center": 19.47257018,
+      "thickness": 0.25,
+      "selection": "radial<4; full diagnostic ROI, not exact fit subset",
+      "vertices": 553
+    },
+    {
+      "key": "H4_depth_0.5_th_0.25",
+      "axis": "Z",
+      "center": 19.22257018,
+      "thickness": 0.25,
+      "selection": "radial<4; full diagnostic ROI, not exact fit subset",
+      "vertices": 699
+    },
+    {
+      "key": "H4_depth_0.75_th_0.25",
+      "axis": "Z",
+      "center": 18.97257018,
+      "thickness": 0.25,
+      "selection": "radial<4; full diagnostic ROI, not exact fit subset",
+      "vertices": 294
+    },
+    {
+      "key": "H4_depth_1_th_0.25",
+      "axis": "Z",
+      "center": 18.72257018,
+      "thickness": 0.25,
+      "selection": "radial<4; full diagnostic ROI, not exact fit subset",
+      "vertices": 133
+    },
+    {
+      "key": "H4_depth_1.25_th_0.25",
+      "axis": "Z",
+      "center": 18.47257018,
+      "thickness": 0.25,
+      "selection": "radial<4; full diagnostic ROI, not exact fit subset",
+      "vertices": 90
+    },
+    {
+      "key": "H4_axial_X",
+      "axis": "X",
+      "center": 18.25573468,
+      "thickness": 0.25,
+      "selection": "through reference centre; nominal Z direction, not verified physical axis",
+      "vertices": 82
+    },
+    {
+      "key": "H4_axial_Y",
+      "axis": "Y",
+      "center": -0.03603041,
+      "thickness": 0.25,
+      "selection": "through reference centre; nominal Z direction, not verified physical axis",
+      "vertices": 70
+    },
+    {
+      "key": "body_Y_76",
+      "axis": "Y",
+      "center": 76.0,
+      "thickness": 0.25,
+      "selection": "full slab, not fit subset",
+      "vertices": 2035
+    },
+    {
+      "key": "body_Y_78",
+      "axis": "Y",
+      "center": 78.0,
+      "thickness": 0.25,
+      "selection": "full slab, not fit subset",
+      "vertices": 1951
+    },
+    {
+      "key": "body_Y_80",
+      "axis": "Y",
+      "center": 80.0,
+      "thickness": 0.25,
+      "selection": "full slab, not fit subset",
+      "vertices": 1857
+    },
+    {
+      "key": "body_Y_82",
+      "axis": "Y",
+      "center": 82.0,
+      "thickness": 0.25,
+      "selection": "full slab, not fit subset",
+      "vertices": 1800
+    },
+    {
+      "key": "body_Y_84",
+      "axis": "Y",
+      "center": 84.0,
+      "thickness": 0.25,
+      "selection": "full slab, not fit subset",
+      "vertices": 1751
+    },
+    {
+      "key": "body_Y_86",
+      "axis": "Y",
+      "center": 86.0,
+      "thickness": 0.25,
+      "selection": "full slab, not fit subset",
+      "vertices": 1592
+    },
+    {
+      "key": "body_Y_88",
+      "axis": "Y",
+      "center": 88.0,
+      "thickness": 0.25,
+      "selection": "full slab, not fit subset",
+      "vertices": 1550
+    },
+    {
+      "key": "body_Y_38",
+      "axis": "Y",
+      "center": 38.0,
+      "thickness": 0.25,
+      "selection": "full slab, not fit subset",
+      "vertices": 365
+    },
+    {
+      "key": "body_Y_39",
+      "axis": "Y",
+      "center": 39.0,
+      "thickness": 0.25,
+      "selection": "full slab, not fit subset",
+      "vertices": 425
+    },
+    {
+      "key": "body_Y_40",
+      "axis": "Y",
+      "center": 40.0,
+      "thickness": 0.25,
+      "selection": "full slab, not fit subset",
+      "vertices": 503
+    },
+    {
+      "key": "body_Y_41",
+      "axis": "Y",
+      "center": 41.0,
+      "thickness": 0.25,
+      "selection": "full slab, not fit subset",
+      "vertices": 611
+    },
+    {
+      "key": "body_Y_42",
+      "axis": "Y",
+      "center": 42.0,
+      "thickness": 0.25,
+      "selection": "full slab, not fit subset",
+      "vertices": 655
+    },
+    {
+      "key": "body_Y_43",
+      "axis": "Y",
+      "center": 43.0,
+      "thickness": 0.25,
+      "selection": "full slab, not fit subset",
+      "vertices": 751
+    },
+    {
+      "key": "body_Y_44",
+      "axis": "Y",
+      "center": 44.0,
+      "thickness": 0.25,
+      "selection": "full slab, not fit subset",
+      "vertices": 717
+    },
+    {
+      "key": "F1_-36.8",
+      "axis": "Z",
+      "center": -36.8,
+      "thickness": 0.3,
+      "selection": "radial 3..7 from F1 seed",
+      "vertices": 224
+    },
+    {
+      "key": "F1_-36",
+      "axis": "Z",
+      "center": -36.0,
+      "thickness": 0.3,
+      "selection": "radial 3..7 from F1 seed",
+      "vertices": 211
+    },
+    {
+      "key": "F1_-35.2",
+      "axis": "Z",
+      "center": -35.2,
+      "thickness": 0.3,
+      "selection": "radial 3..7 from F1 seed",
+      "vertices": 161
+    },
+    {
+      "key": "F1_-34.4",
+      "axis": "Z",
+      "center": -34.4,
+      "thickness": 0.3,
+      "selection": "radial 3..7 from F1 seed",
+      "vertices": 146
+    },
+    {
+      "key": "F1_-33.6",
+      "axis": "Z",
+      "center": -33.6,
+      "thickness": 0.3,
+      "selection": "radial 3..7 from F1 seed",
+      "vertices": 150
+    },
+    {
+      "key": "mount_Y_49.25",
+      "axis": "Y",
+      "center": 49.25,
+      "thickness": 0.25,
+      "selection": "full slab; mounting diagnostic",
+      "vertices": 2626
+    },
+    {
+      "key": "mount_Y_49.5",
+      "axis": "Y",
+      "center": 49.5,
+      "thickness": 0.25,
+      "selection": "full slab; mounting diagnostic",
+      "vertices": 25073
+    },
+    {
+      "key": "mount_Y_49.75",
+      "axis": "Y",
+      "center": 49.75,
+      "thickness": 0.25,
+      "selection": "full slab; mounting diagnostic",
+      "vertices": 43304
+    },
+    {
+      "key": "mount_Y_50.0",
+      "axis": "Y",
+      "center": 50.0,
+      "thickness": 0.25,
+      "selection": "full slab; mounting diagnostic",
+      "vertices": 16029
+    },
+    {
+      "key": "mount_Y_50.25",
+      "axis": "Y",
+      "center": 50.25,
+      "thickness": 0.25,
+      "selection": "full slab; mounting diagnostic",
+      "vertices": 6736
+    },
+    {
+      "key": "mount_Y_50.5",
+      "axis": "Y",
+      "center": 50.5,
+      "thickness": 0.25,
+      "selection": "full slab; mounting diagnostic",
+      "vertices": 4567
+    },
+    {
+      "key": "mount_Y_50.75",
+      "axis": "Y",
+      "center": 50.75,
+      "thickness": 0.25,
+      "selection": "full slab; mounting diagnostic",
+      "vertices": 3246
+    },
+    {
+      "key": "mount_Y_51.0",
+      "axis": "Y",
+      "center": 51.0,
+      "thickness": 0.25,
+      "selection": "full slab; mounting diagnostic",
+      "vertices": 3281
+    },
+    {
+      "key": "mount_Y_51.25",
+      "axis": "Y",
+      "center": 51.25,
+      "thickness": 0.25,
+      "selection": "full slab; mounting diagnostic",
+      "vertices": 3249
+    },
+    {
+      "key": "mount_Y_51.5",
+      "axis": "Y",
+      "center": 51.5,
+      "thickness": 0.25,
+      "selection": "full slab; mounting diagnostic",
+      "vertices": 3131
+    },
+    {
+      "key": "baseline_X_0",
+      "axis": "X",
+      "center": 0.0,
+      "thickness": 0.3,
+      "selection": "full baseline slab",
+      "vertices": 4120
+    },
+    {
+      "key": "baseline_Y_0",
+      "axis": "Y",
+      "center": 0.0,
+      "thickness": 0.3,
+      "selection": "full baseline slab",
+      "vertices": 3035
+    },
+    {
+      "key": "baseline_Z_0",
+      "axis": "Z",
+      "center": 0.0,
+      "thickness": 0.3,
+      "selection": "full baseline slab",
+      "vertices": 4299
+    },
+    {
+      "key": "original_D2D3_Y_-5",
+      "axis": "Y",
+      "center": -5.0,
+      "thickness": 0.3,
+      "selection": "full original control slab",
+      "vertices": 3391
+    },
+    {
+      "key": "original_D2D3_Y_0",
+      "axis": "Y",
+      "center": 0.0,
+      "thickness": 0.3,
+      "selection": "full original control slab",
+      "vertices": 3035
+    },
+    {
+      "key": "original_D2D3_Y_5",
+      "axis": "Y",
+      "center": 5.0,
+      "thickness": 0.3,
+      "selection": "full original control slab",
+      "vertices": 3377
+    },
+    {
+      "key": "original_D2D3_Y_10",
+      "axis": "Y",
+      "center": 10.0,
+      "thickness": 0.3,
+      "selection": "full original control slab",
+      "vertices": 3133
+    },
+    {
+      "key": "original_D2D3_Y_15",
+      "axis": "Y",
+      "center": 15.0,
+      "thickness": 0.3,
+      "selection": "full original control slab",
+      "vertices": 2737
+    },
+    {
+      "key": "P0_terrace",
+      "axis": "Y",
+      "center": -10.1,
+      "thickness": 1.2,
+      "selection": "normal sign -1; use Z strips +/-1 mm at -8,-4,0,4,8",
+      "vertices": 58054
+    },
+    {
+      "key": "P1_terrace",
+      "axis": "Y",
+      "center": 29.85,
+      "thickness": 1.2,
+      "selection": "normal sign 1; use Z strips +/-1 mm at -8,-4,0,4,8",
+      "vertices": 10277
+    },
+    {
+      "key": "P2_terrace",
+      "axis": "Y",
+      "center": 44.7,
+      "thickness": 1.2,
+      "selection": "normal sign -1; use Z strips +/-1 mm at -8,-4,0,4,8",
+      "vertices": 9217
+    },
+    {
+      "key": "P3_terrace",
+      "axis": "Y",
+      "center": 49.65,
+      "thickness": 1.2,
+      "selection": "normal sign -1; use Z strips +/-1 mm at -8,-4,0,4,8",
+      "vertices": 76317
+    },
+    {
+      "key": "P4_terrace",
+      "axis": "Y",
+      "center": 109.2,
+      "thickness": 1.2,
+      "selection": "normal sign -1; use Z strips +/-1 mm at -8,-4,0,4,8",
+      "vertices": 7297
+    },
+    {
+      "key": "P5_terrace",
+      "axis": "Y",
+      "center": 119.25,
+      "thickness": 1.2,
+      "selection": "normal sign 1; use Z strips +/-1 mm at -8,-4,0,4,8",
+      "vertices": 25625
+    }
+  ]
+}

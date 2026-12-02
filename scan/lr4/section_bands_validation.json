@@ -1,0 +1,28 @@
+{
+  "mesh_sha256": "d9aa6828572b38cb9022b3f6dc0e5f7bda7f25e2b54465e0c25310e04f7fba51",
+  "filtered_vertices": 1153213,
+  "bands": 218,
+  "vertex_records": 484760,
+  "categories": {
+    "protrusion": 10,
+    "base": 10,
+    "A/B": 100,
+    "fittings": 25,
+    "H_transverse": 30,
+    "H_axial": 8,
+    "body_adapter": 14,
+    "mounting": 10,
+    "baseline_control": 5,
+    "terraces": 6
+  },
+  "max_numeric_delta_mm": 7.62939453125e-06,
+  "F2_pairs_match": true,
+  "all_finite": true,
+  "all_nonempty": true,
+  "within_slabs": true,
+  "AB_spatial_disjoint_per_dimension": true,
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "limitations": "Same mesh and algorithm; no operator independence. Some historical bands are diagnostic ROI, not identical fit subsets. D5 remains shared agreed series. Float32 subtraction differences tolerated at 1e-5 mm."
+}
