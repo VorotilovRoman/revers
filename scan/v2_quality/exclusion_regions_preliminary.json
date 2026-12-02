@@ -1,0 +1,56 @@
+{
+  "mesh_sha256": "4ce77e8e14b95d714e61b69458e54d3ac16827b0d3481d09052f22415ff3f0d0",
+  "coordinate_system": "V2",
+  "units": "mm",
+  "status": "preliminary; no new reconstructed geometry",
+  "regions": [
+    {
+      "id": "R1",
+      "reason": "open contour and local self-intersections",
+      "center_mm": [
+        -21.784461975,
+        64.641546249,
+        -11.221804619
+      ],
+      "provisional_exclusion_radius_mm": 2,
+      "radius_note": "Conservative screening distance chosen for initial inspection, not measured defect extent; revise after local repair.",
+      "boundary_vertex_indices_zero_based": [
+        457137,
+        485182,
+        471078,
+        471077
+      ],
+      "intersecting_original_face_pairs_zero_based": [
+        [
+          1861400,
+          2313215
+        ],
+        [
+          2313213,
+          2313215
+        ]
+      ]
+    },
+    {
+      "id": "R2",
+      "reason": "unconfirmed separate shell",
+      "component_vertices": 4304,
+      "component_faces": 8628,
+      "bbox_mm": [
+        [
+          19.148290634,
+          1.427301168,
+          18.430257797
+        ],
+        [
+          27.351024628,
+          23.379264832,
+          19.110961914
+        ]
+      ],
+      "selection": "separate connected component by vertex adjacency; preserve in V2; exclude from measurement"
+    }
+  ],
+  "previous_crealityscan_reconstruction": "locations unknown; not certified as measured",
+  "new_patches": []
+}
