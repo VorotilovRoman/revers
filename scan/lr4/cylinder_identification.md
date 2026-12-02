@@ -30,3 +30,13 @@
 Дополнение: семь полос корпуса подтверждают E=51,981 и W=57,206 мм; [численные серии](catalog_followup.json). Точная модификация не установлена.
 
 ![Сопоставление габаритов](catalog_extents.svg)
+
+## Исходные иллюстрации
+
+![Фотография экземпляра](figures/source/cylinder_photo.jpeg)
+
+![Сравнительный чертёж семейства](figures/source/cq2b_catalog_drawing.png)
+
+![Поперечные сечения](figures/body_sections.png)
+
+![Предполагаемые границы материалов](figures/axial_transition.png)

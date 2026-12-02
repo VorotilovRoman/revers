@@ -54,5 +54,9 @@
 
 ![Сводные графики](primitive_quality.svg)
 
-[Численные данные](geometry_metrics.json). [Скрипт](../../scripts/lr4_geometry_checks.py). Полные отрезки сечений и графики точек создаются локальным запуском; в Git опубликованы численный протокол и сводный SVG, не весь NPZ или PNG.
+[Численные данные](geometry_metrics.json). [Скрипт](../../scripts/lr4_geometry_checks.py). Опубликованы [координаты всех 30 сечений](sections.npz), исходные графики и численный протокол. Файлы воспроизводятся локальным запуском.
+
+![Точные центральные сечения](figures/central_sections.svg)
+
+![Остатки цилиндрических подгонок](figures/cylinder_residuals.png)
 
