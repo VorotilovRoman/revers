@@ -24,3 +24,5 @@
 [Заключительный экспорт](section_export.md): [NPZ](section_bands.npz), [реестр](section_bands_manifest.json), [повторный расчёт](final_series_recomputed.json), [проверка](section_bands_validation.json), [скрипт](../../scripts/lr4_finalize.py). Импорт подтверждён.
 
 [Лист проверки и принятия результатов](../../audit/LR4_acceptance_checklist.md).
+
+Рабочие и условные номиналы, серии A/Б и общий Д-5 приняты по сообщению участника. [Лист принятия](../../audit/LR4_acceptance_checklist.md). Подписи и защита пока не подтверждены.
