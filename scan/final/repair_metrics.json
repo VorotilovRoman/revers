@@ -1,0 +1,527 @@
+{
+  "source_sha256": "4ce77e8e14b95d714e61b69458e54d3ac16827b0d3481d09052f22415ff3f0d0",
+  "removed_faces": [
+    193846,
+    193847,
+    880739,
+    1464247,
+    1464250,
+    1861400,
+    2313212,
+    2313213,
+    2313214,
+    2313215,
+    2313216,
+    2313217
+  ],
+  "removed_unused_vertices": [
+    457137,
+    471077,
+    471078,
+    484417,
+    485182
+  ],
+  "boundary_vertex_indices": [
+    443311,
+    457155,
+    481336,
+    484419,
+    471076,
+    468028
+  ],
+  "boundary_coordinates_mm": [
+    [
+      -22.276094436645508,
+      64.5138931274414,
+      -12.125662803649902
+    ],
+    [
+      -21.892683029174805,
+      64.02510070800781,
+      -11.459076881408691
+    ],
+    [
+      -21.366308212280273,
+      64.19648742675781,
+      -10.353779792785645
+    ],
+    [
+      -21.406272888183594,
+      64.36373901367188,
+      -10.323321342468262
+    ],
+    [
+      -21.850900650024414,
+      65.13517761230469,
+      -11.424159049987793
+    ],
+    [
+      -22.051544189453125,
+      65.15753173828125,
+      -11.755843162536621
+    ]
+  ],
+  "new_faces_source_indices": [
+    [
+      457155,
+      481336,
+      484419
+    ],
+    [
+      457155,
+      484419,
+      471076
+    ],
+    [
+      457155,
+      471076,
+      468028
+    ],
+    [
+      443311,
+      457155,
+      468028
+    ]
+  ],
+  "new_face_indices_final": [
+    2315316,
+    2315317,
+    2315318,
+    2315319
+  ],
+  "candidates": [
+    {
+      "faces": [
+        [
+          484419,
+          471076,
+          468028
+        ],
+        [
+          481336,
+          484419,
+          468028
+        ],
+        [
+          457155,
+          481336,
+          468028
+        ],
+        [
+          443311,
+          457155,
+          468028
+        ]
+      ],
+      "existing_diagonal": false,
+      "intersections": [],
+      "patch_self_intersections": [],
+      "min_quality": 0.15223297059104388
+    },
+    {
+      "faces": [
+        [
+          481336,
+          484419,
+          471076
+        ],
+        [
+          481336,
+          471076,
+          468028
+        ],
+        [
+          457155,
+          481336,
+          468028
+        ],
+        [
+          443311,
+          457155,
+          468028
+        ]
+      ],
+      "existing_diagonal": false,
+      "intersections": [],
+      "patch_self_intersections": [],
+      "min_quality": 0.1771972968659239
+    },
+    {
+      "faces": [
+        [
+          457155,
+          481336,
+          484419
+        ],
+        [
+          484419,
+          471076,
+          468028
+        ],
+        [
+          457155,
+          484419,
+          468028
+        ],
+        [
+          443311,
+          457155,
+          468028
+        ]
+      ],
+      "existing_diagonal": false,
+      "intersections": [],
+      "patch_self_intersections": [],
+      "min_quality": 0.1863114644584202
+    },
+    {
+      "faces": [
+        [
+          481336,
+          484419,
+          471076
+        ],
+        [
+          457155,
+          481336,
+          471076
+        ],
+        [
+          457155,
+          471076,
+          468028
+        ],
+        [
+          443311,
+          457155,
+          468028
+        ]
+      ],
+      "existing_diagonal": false,
+      "intersections": [],
+      "patch_self_intersections": [],
+      "min_quality": 0.1771972968659239
+    },
+    {
+      "faces": [
+        [
+          457155,
+          481336,
+          484419
+        ],
+        [
+          457155,
+          484419,
+          471076
+        ],
+        [
+          457155,
+          471076,
+          468028
+        ],
+        [
+          443311,
+          457155,
+          468028
+        ]
+      ],
+      "existing_diagonal": false,
+      "intersections": [],
+      "patch_self_intersections": [],
+      "min_quality": 0.22939508218097832
+    },
+    {
+      "faces": [
+        [
+          443311,
+          457155,
+          481336
+        ],
+        [
+          484419,
+          471076,
+          468028
+        ],
+        [
+          481336,
+          484419,
+          468028
+        ],
+        [
+          443311,
+          481336,
+          468028
+        ]
+      ],
+      "existing_diagonal": false,
+      "intersections": [],
+      "patch_self_intersections": [],
+      "min_quality": 0.15223297059104388
+    },
+    {
+      "faces": [
+        [
+          443311,
+          457155,
+          481336
+        ],
+        [
+          481336,
+          484419,
+          471076
+        ],
+        [
+          481336,
+          471076,
+          468028
+        ],
+        [
+          443311,
+          481336,
+          468028
+        ]
+      ],
+      "existing_diagonal": false,
+      "intersections": [],
+      "patch_self_intersections": [],
+      "min_quality": 0.1771972968659239
+    },
+    {
+      "faces": [
+        [
+          457155,
+          481336,
+          484419
+        ],
+        [
+          443311,
+          457155,
+          484419
+        ],
+        [
+          484419,
+          471076,
+          468028
+        ],
+        [
+          443311,
+          484419,
+          468028
+        ]
+      ],
+      "existing_diagonal": false,
+      "intersections": [],
+      "patch_self_intersections": [],
+      "min_quality": 0.1863114644584202
+    },
+    {
+      "faces": [
+        [
+          443311,
+          457155,
+          481336
+        ],
+        [
+          443311,
+          481336,
+          484419
+        ],
+        [
+          484419,
+          471076,
+          468028
+        ],
+        [
+          443311,
+          484419,
+          468028
+        ]
+      ],
+      "existing_diagonal": false,
+      "intersections": [],
+      "patch_self_intersections": [],
+      "min_quality": 0.14939017562772045
+    },
+    {
+      "faces": [
+        [
+          481336,
+          484419,
+          471076
+        ],
+        [
+          457155,
+          481336,
+          471076
+        ],
+        [
+          443311,
+          457155,
+          471076
+        ],
+        [
+          443311,
+          471076,
+          468028
+        ]
+      ],
+      "existing_diagonal": false,
+      "intersections": [],
+      "patch_self_intersections": [],
+      "min_quality": 0.1771972968659239
+    },
+    {
+      "faces": [
+        [
+          457155,
+          481336,
+          484419
+        ],
+        [
+          457155,
+          484419,
+          471076
+        ],
+        [
+          443311,
+          457155,
+          471076
+        ],
+        [
+          443311,
+          471076,
+          468028
+        ]
+      ],
+      "existing_diagonal": false,
+      "intersections": [],
+      "patch_self_intersections": [],
+      "min_quality": 0.22939508218097832
+    },
+    {
+      "faces": [
+        [
+          443311,
+          457155,
+          481336
+        ],
+        [
+          481336,
+          484419,
+          471076
+        ],
+        [
+          443311,
+          481336,
+          471076
+        ],
+        [
+          443311,
+          471076,
+          468028
+        ]
+      ],
+      "existing_diagonal": false,
+      "intersections": [],
+      "patch_self_intersections": [],
+      "min_quality": 0.1771972968659239
+    },
+    {
+      "faces": [
+        [
+          457155,
+          481336,
+          484419
+        ],
+        [
+          443311,
+          457155,
+          484419
+        ],
+        [
+          443311,
+          484419,
+          471076
+        ],
+        [
+          443311,
+          471076,
+          468028
+        ]
+      ],
+      "existing_diagonal": false,
+      "intersections": [],
+      "patch_self_intersections": [],
+      "min_quality": 0.22939508218097832
+    },
+    {
+      "faces": [
+        [
+          443311,
+          457155,
+          481336
+        ],
+        [
+          443311,
+          481336,
+          484419
+        ],
+        [
+          443311,
+          484419,
+          471076
+        ],
+        [
+          443311,
+          471076,
+          468028
+        ]
+      ],
+      "existing_diagonal": false,
+      "intersections": [],
+      "patch_self_intersections": [],
+      "min_quality": 0.14939017562772045
+    }
+  ],
+  "retained_neighbor_triangles": 27,
+  "topology": {
+    "vertices": 1157602,
+    "faces": 2315320,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "inconsistent_regular_edges": 0,
+    "components": 2,
+    "component_vertex_counts": [
+      1153298,
+      4304
+    ],
+    "component_face_counts": [
+      2306692,
+      8628
+    ]
+  },
+  "unchanged_retained_vertex_coordinates": true,
+  "unchanged_retained_faces": true,
+  "patch_area_mm2": 1.3526570796966553,
+  "old_region_area_mm2": 1.486482474710606,
+  "old_to_patch_sample_mm": {
+    "n": 1092,
+    "median": 0.009983901876379122,
+    "p95": 0.029088016495163217,
+    "max": 0.03822371952063675
+  },
+  "patch_to_old_sample_mm": {
+    "n": 364,
+    "median": 0.01067505424151645,
+    "p95": 0.031354419559913076,
+    "max": 0.0793156506596086
+  },
+  "small_component_inside_main_vertices": 4304,
+  "small_component_vertices": 4304,
+  "small_component_policy": "retained; excluded from metrology",
+  "output_sha256": {
+    "scan_final.ply": "d9aa6828572b38cb9022b3f6dc0e5f7bda7f25e2b54465e0c25310e04f7fba51",
+    "scan_final.stl": "fc49d1a0ce79d13fd397a141a9cee029b61911833edb6e65f3ef0fd5d40d7cdd"
+  },
+  "limits": "Local intersection checks; no global self-intersection certification; previous CrealityScan patches unknown."
+}
