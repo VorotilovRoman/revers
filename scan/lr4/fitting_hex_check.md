@@ -24,4 +24,8 @@ F2: среднее 10,404394 мм, R=0,235618 мм, s=0,117776 мм; лишь 3/
 
 ![График подгонки](fitting_hex.svg)
 
-[Численная сводка](fitting_hex_metrics.json), [воспроизводимый расчёт](../../scripts/lr4_fitting_check.py). Оригинальный PNG и полный локальный JSON с центрами, количеством точек по граням и медианами предоставляются отдельно для импорта. 
+[Численная сводка](fitting_hex_metrics.json), [воспроизводимый расчёт](../../scripts/lr4_fitting_check.py). [Полный JSON](hex_metrics_full.json) и изображения опубликованы, размеры и Git blob SHA-1 сверены с реестром.
+
+![Подгонки](figures/hex_sections.png)
+
+![Осевые зоны](figures/fitting_axial.png) 
