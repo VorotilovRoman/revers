@@ -121,7 +121,12 @@
   "limitations": [
     "No global self-intersection or full vertex-manifold certification",
     "Previous CrealityScan patches not localized",
-    "No proof of physical identity of inner shell",
-    "Binary exports and detailed computational package pending local import"
-  ]
+    "No proof of physical identity of inner shell"
+  ],
+  "publication": {
+    "commit": "dabfaee9edd29c548a7223bcc8f449664f59b7e5",
+    "archive_regular_files_sha1_match": 7,
+    "lfs_pointer_oid_size_match": 2,
+    "remote_lfs_payload_redownloaded": false
+  }
 }
