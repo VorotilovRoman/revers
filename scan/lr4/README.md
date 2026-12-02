@@ -1,0 +1,18 @@
+# Материалы ЛР4
+
+Рабочая модель: [V2](../final/scan_final.ply). [Сводный протокол](protocol_A.md), [таблица номиналов v12](../../tables/lr4_nominals_v12.md), [индивидуальные бланки](individual_protocols.md). Полные промежуточные текстовые результаты до сокращения основного отчёта сохранены в [редакции a3dcf19](https://github.com/VorotilovRoman/revers/blob/a3dcf19e7d76829a67f945a8f3a19673adc61fd2/ЛР4_Воротилов_Метелкин.md).
+
+| Материалы | Файлы |
+|---|---|
+| Сечения | [протокол](geometry_checks.md), [NPZ](sections.npz) |
+| Линейные размеры и плоскости | [серии](linear_series.json), [уточнения](dimensions_followup.json) |
+| Втулки | [данные](insert_sections.json) |
+| Примитивы | [данные](geometry_metrics.json), [дополнительная подгонка](refined_primitives.md) |
+| Покупные компоненты | [идентификация](cylinder_identification.md), [каталожная сверка](catalog_followup.json), [фитинги](fitting_hex_check.md), [полные данные](hex_metrics_full.json) |
+| Радиусы и оси | [проверка](radius_axis_checks.md) |
+| Продольные размеры | [протокол](axial_heights.md), [данные](axial_heights.json) |
+| Крепёж | [диагностика](mounting_diagnostics.md) |
+| Наклонный переход | [диагностика](chamfer_diagnostics.md) |
+| Иллюстрации | [figures](figures/) |
+
+Итоговый измерительный лист и график наклонного перехода подготовлены в чате и ожидают импорта. До появления файлов не добавлены неработающие ссылки.
