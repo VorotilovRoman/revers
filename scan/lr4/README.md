@@ -15,4 +15,4 @@
 | Наклонный переход | [диагностика](chamfer_diagnostics.md) |
 | Иллюстрации | [figures](figures/) |
 
-Итоговый измерительный лист и график наклонного перехода подготовлены в чате и ожидают импорта. До появления файлов не добавлены неработающие ссылки.
+Итоговые иллюстрации импортированы и проверены: [лист PNG](figures/lr4_assembly_dimensions.png), [SVG](figures/lr4_assembly_dimensions.svg), [диагностика P1](figures/lr4_chamfer_sections.png).
