@@ -1,6 +1,6 @@
 # Материалы ЛР4
 
-Рабочая модель: [V2](../final/scan_final.ply). [Сводный протокол](protocol_A.md), [таблица номиналов v12](../../tables/lr4_nominals_v12.md), [индивидуальные бланки](individual_protocols.md). Полные промежуточные текстовые результаты до сокращения основного отчёта сохранены в [редакции a3dcf19](https://github.com/VorotilovRoman/revers/blob/a3dcf19e7d76829a67f945a8f3a19673adc61fd2/ЛР4_Воротилов_Метелкин.md).
+Рабочая модель: [V2](../final/scan_final.ply). [Сводный протокол](protocol_A.md), [таблица номиналов v13](../../tables/lr4_nominals_v13.md), [индивидуальные бланки](individual_protocols.md). Полные промежуточные текстовые результаты до сокращения основного отчёта сохранены в [редакции a3dcf19](https://github.com/VorotilovRoman/revers/blob/a3dcf19e7d76829a67f945a8f3a19673adc61fd2/ЛР4_Воротилов_Метелкин.md).
 
 | Материалы | Файлы |
 |---|---|
@@ -16,3 +16,5 @@
 | Иллюстрации | [figures](figures/) |
 
 Итоговые иллюстрации импортированы и проверены: [лист PNG](figures/lr4_assembly_dimensions.png), [SVG](figures/lr4_assembly_dimensions.svg), [диагностика P1](figures/lr4_chamfer_sections.png).
+
+[Заключительная проверка](closeout_geometry.md).
