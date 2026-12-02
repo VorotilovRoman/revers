@@ -1,6 +1,6 @@
 # Материалы ЛР4
 
-Рабочая модель: [V2](../final/scan_final.ply). [Сводный протокол](protocol_A.md), [таблица номиналов v14](../../tables/lr4_nominals_v14.md), [индивидуальные бланки](individual_protocols.md). Полные промежуточные текстовые результаты до сокращения основного отчёта сохранены в [редакции a3dcf19](https://github.com/VorotilovRoman/revers/blob/a3dcf19e7d76829a67f945a8f3a19673adc61fd2/ЛР4_Воротилов_Метелкин.md).
+Рабочая модель: [V2](../final/scan_final.ply). [Сводный протокол](protocol_A.md), [таблица номиналов v14](../../tables/lr4_nominals_v14.md), [индивидуальные расчётные листы](individual_protocols.md). Полные промежуточные текстовые результаты до сокращения основного отчёта сохранены в [редакции a3dcf19](https://github.com/VorotilovRoman/revers/blob/a3dcf19e7d76829a67f945a8f3a19673adc61fd2/ЛР4_Воротилов_Метелкин.md).
 
 | Материалы | Файлы |
 |---|---|
@@ -20,3 +20,5 @@
 [Заключительная проверка](closeout_geometry.md).
 
 [Заключительные серии](final_series.md).
+
+[Заключительный экспорт](section_export.md): [NPZ](section_bands.npz), [реестр](section_bands_manifest.json), [повторный расчёт](final_series_recomputed.json), [проверка](section_bands_validation.json), [скрипт](../../scripts/lr4_finalize.py). Импорт подтверждён.
