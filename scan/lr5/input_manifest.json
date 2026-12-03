@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source_commit": "0ea14035c7112540cf128d7a18615c6a06dac264",
-  "description": "Exact paths; historical inputs pinned by git blob hash, downloader and instructions resolved at selected checkout.",
+  "description": "Exact paths; historical inputs pinned by git blob hash, current LR5 draft, plan and downloader resolved at selected checkout.",
   "files": [
     {
       "path": ".gitattributes",
@@ -2809,11 +2809,6 @@
       "git_size": 19477
     },
     {
-      "path": "ЛР5_Воротилов_Метелкин.md",
-      "git_blob": "d645bd866c6cb1954167db5e3b5749e517ec071e",
-      "git_size": 16996
-    },
-    {
       "path": "МУ_ЛР_01_Анализ_объекта.docx",
       "git_blob": "d80fdd2eebdc9a76f0a4559e674c7cf676aaa92f",
       "git_size": 291256
@@ -3283,6 +3278,7 @@
     "ЛР5_План_выполнения.md",
     "scan/lr5/INPUTS.md",
     "scan/lr5/input_manifest.json",
-    "scripts/download_lr5_inputs.py"
+    "scripts/download_lr5_inputs.py",
+    "ЛР5_Воротилов_Метелкин.md"
   ]
 }
