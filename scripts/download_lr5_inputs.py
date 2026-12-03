@@ -11,7 +11,7 @@ import tempfile
 import sys
 
 # EDIT HERE. Use a new directory if the downloaded inputs were edited.
-DESTINATION = Path(r"D:\\LR5_inputs")
+DESTINATION = Path(r"D:\LR5_inputs")
 REPOSITORY = "https://github.com/VorotilovRoman/revers.git"
 REF = "main"  # can be a branch or exact commit reachable from origin
 MANIFEST = "scan/lr5/input_manifest.json"
@@ -76,6 +76,8 @@ def main():
             report["expected_files"] = len(items)
             report["source_commit"] = manifest["source_commit"]
             # Populate Git index for LFS checkout without checking out unrelated files.
+            git(root, "update-ref", "refs/heads/lr5-input", commit)
+            git(root, "symbolic-ref", "HEAD", "refs/heads/lr5-input")
             git(root, "read-tree", commit)
             for pos, item in enumerate(items, 1):
                 name = item["path"]
@@ -95,11 +97,18 @@ def main():
                             raise FileExistsError("Different destination file; use a new folder")
                         status = "already_verified"
                     else:
-                        src.write_bytes(data)
                         if ptr:
-                            # Fetch the exact object ID, then materialize via LFS checkout.
-                            git(root, "lfs", "fetch", "--object-id", "origin", ptr[0], capture=False)
-                            git(root, "lfs", "checkout", name, capture=False)
+                            # Stream pointer through the standard LFS smudge filter.
+                            env = dict(os.environ)
+                            env.pop("GIT_LFS_SKIP_SMUDGE", None)
+                            env.pop("GIT_LFS_SKIP_DOWNLOAD_ERRORS", None)
+                            with src.open("wb") as out:
+                                subprocess.run(["git", "-c", "lfs.fetchinclude=", "-c", "lfs.fetchexclude=",
+                                                "-c", "lfs.skipdownloaderrors=false",
+                                                "lfs", "smudge", "--", name], cwd=root, env=env,
+                                               input=data, stdout=out, check=True)
+                        else:
+                            src.write_bytes(data)
                         if src.stat().st_size != size or digest(src) != expected:
                             raise ValueError("Downloaded content hash/size mismatch (possibly LFS pointer)")
                         target.parent.mkdir(parents=True, exist_ok=True)
