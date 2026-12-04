@@ -260,7 +260,7 @@
         washer (zh-pin cx cz (- face 1.5) face 8.0 "ZH_CENTRAL_WASHER")
         tool (zh-pin cx cz (- face 1.52) (+ face 0.02) 5.0 "ZH_CENTRAL_WASHER"))
   (zh-cut washer tool)
-  ;; Head includes a small central neck through the washer (union, no hidden shank).
+  ;; Existing OD10 envelope passes through the washer bore; no hidden shank.
   (setq head (zh-pin cx cz (- face (nth 7 v)) face (/ (nth 12 v) 2.0) "ZH_NOSE")
         tool (zh-prism (zh-hex cx cz (/ 5.0 (sqrt 3.0)))
                       (- face (nth 7 v) 0.02) (+ (- face (nth 7 v)) 3.0) "ZH_NOSE"))
@@ -428,5 +428,33 @@
       (setq ans (getkword "\nSAVEAS copy of V5.2 only. Apply V5.3 candidate [Yes/No] <No>: "))
       (if (= ans "Yes") (zh-rebuild v "MODEL") (prompt "\nCancelled.")))
     (prompt "\nRefused: require nominal V5.2 MODEL, 38 parameters and 12 tagged entities.")) (princ))
-(prompt "\nV5.3 CANDIDATE: ZHUPGRADEV53, ZHPARAM, ZHEDIT, ZHREBUILD. SAVEAS copy only.")
+(defun c:ZHVERIFY (/ v mode expected ids e ed layer actual wrong ok p)
+  ;; Read-only structural check. Does not certify topology or geometry.
+  (setq v (zh-values) mode (zh-mode))
+  (if (not (and (zh-record) (zh-valid v) (= mode "MODEL")))
+    (prompt "\nZH_VERIFY_FAILED: missing or invalid MODEL record.")
+    (progn
+      (setq expected '(("ZH_MOUNT" . 1) ("ZH_THREADED_INSERTS" . 4)
+                       ("ZH_NOSE" . 1) ("ZH_NECK" . 1) ("ZH_SHOULDER" . 1)
+                       ("ZH_BODY" . 1) ("ZH_CAP" . 1) ("ZH_FITTINGS" . 2)))
+      (if (>= (nth 32 v) 2.0)
+        (setq expected (append expected '(("ZH_CAP_FASTENER_HEADS" . 4)))))
+      (if (= (nth 32 v) 3.0)
+        (setq expected (append expected '(("ZH_UPPER_COVER" . 1)
+             ("ZH_UPPER_FASTENER_HEADS" . 4) ("ZH_CENTRAL_WASHER" . 1)))))
+      (setq ids (zh-ids (zh-selection)) actual nil wrong 0 ok T)
+      (foreach e ids
+        (setq ed (entget e) layer (cdr (assoc 8 ed)) p (assoc layer actual))
+        (if (/= (cdr (assoc 0 ed)) "3DSOLID") (setq wrong (1+ wrong)))
+        (setq actual (if p (subst (cons layer (1+ (cdr p))) p actual)
+                         (cons (cons layer 1) actual))))
+      (foreach p expected
+        (if (not (equal p (assoc (car p) actual))) (setq ok nil))
+        (prompt (strcat "\n" (car p) " expected=" (itoa (cdr p))
+                        " actual=" (itoa (if (assoc (car p) actual) (cdr (assoc (car p) actual)) 0)))))
+      (if (or (/= wrong 0) (/= (length expected) (length actual))) (setq ok nil))
+      (prompt (strcat "\nTagged entities=" (itoa (length ids)) " non-solids=" (itoa wrong)))
+      (if ok (prompt "\nZH_VERIFY_OK (structure only)") (prompt "\nZH_VERIFY_FAILED"))))
+  (princ))
+(prompt "\nV5.3 CANDIDATE: ZHUPGRADEV53, ZHPARAM, ZHEDIT, ZHREBUILD, ZHVERIFY. SAVEAS copy only.")
 (princ)
