@@ -84,17 +84,21 @@ def main():
     p.add_argument('--scan',type=Path,default=ROOT/'scan/final/scan_final.ply')
     p.add_argument('--output',type=Path,default=ROOT/'scan/lr6/local_transverse_sections')
     p.add_argument('--self-test',action='store_true')
+    p.add_argument('--junction',action='store_true',help='extra Y=29.5..30.5 at 0.05 mm, separate output directory')
     a=p.parse_args()
     if a.self_test:
         self_test(); return
+    if a.junction and a.output == ROOT/'scan/lr6/local_transverse_sections':
+        a.output = ROOT/'scan/lr6/local_neck_junction'
+    planes = tuple(round(29.5 + i*.05, 2) for i in range(21)) if a.junction else PLANES
     sha=digest(a.scan)
     if sha != SHA:
         raise ValueError('Wrong scan SHA-256; fetch original PLY with git lfs pull, do not use LFS pointer')
     mesh=trimesh.load(a.scan,force='mesh',process=False)
     shell=main_shell(mesh)
     # R1 buffer is Y=64.64 +/- 2; it cannot intersect these planes.
-    assert all(abs(y-64.64154624938965)>2 for y in PLANES)
-    arrays={f'Y_{y:g}':cut(shell,y) for y in PLANES}
+    assert all(abs(y-64.64154624938965)>2 for y in planes)
+    arrays={f'Y_{y:g}':cut(shell,y) for y in planes}
     report=dict(sha256=sha,coordinate_system='V2',units='mm',method='triangle-plane intersections; largest vertex-connected component; no alignment or scaling',
                 caveat='R1 buffer outside requested planes; R2 excluded by main component criterion; previous unknown repairs remain; degree2 is graph diagnostic only',
                 sections={k:summarize(s) for k,s in arrays.items()})
