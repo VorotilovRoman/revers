@@ -1,0 +1,188 @@
+{
+  "source_commit": "4a58a62aa7a9ca8495e8c26ec6417242edbebe52",
+  "source_blobs": [
+    "85b553056f395bbe0e3eb066a3cda9d673195e89",
+    "b16db1cb809ed0753c231212447840b089cd46d4"
+  ],
+  "method": "greedy common angular vertex removal; max sampled radial chord error over 13 design rings, nominal ring and 10 interpolated radial profiles. Holdout comparison is a radial-polygon approximation, not actual ACIS LOFT. Blend 1 only in holdout; intermediate blends and full surfaces not certified.",
+  "adaptive": {
+    "vertices": 64,
+    "indices": [
+      0,
+      7,
+      13,
+      16,
+      18,
+      19,
+      22,
+      25,
+      26,
+      28,
+      30,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      48,
+      52,
+      53,
+      56,
+      57,
+      58,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      80,
+      87,
+      93,
+      97,
+      103,
+      107,
+      111,
+      115,
+      116,
+      118,
+      121,
+      138,
+      145,
+      150,
+      154,
+      156,
+      161,
+      168,
+      175
+    ],
+    "max_sampled_design_error_mm": 0.1248162940239741,
+    "metrics": {
+      "junction": {
+        "original": {
+          "n": 892,
+          "rms": 0.055746741424749426,
+          "max": 0.7859051126558967
+        },
+        "reduced": {
+          "n": 892,
+          "rms": 0.06772079618860988,
+          "max": 0.7859051126558931
+        },
+        "design_difference": {
+          "n": 900,
+          "rms": 0.0386794011959111,
+          "max": 0.11753703861833564
+        }
+      },
+      "main": {
+        "original": {
+          "n": 900,
+          "rms": 0.12292748190774931,
+          "max": 1.2340656614712664
+        },
+        "reduced": {
+          "n": 900,
+          "rms": 0.12814689479717423,
+          "max": 1.2340656614712664
+        },
+        "design_difference": {
+          "n": 900,
+          "rms": 0.03743126962001158,
+          "max": 0.11794650997508782
+        }
+      }
+    }
+  },
+  "coarse": {
+    "vertices": 30,
+    "indices": [
+      0,
+      6,
+      12,
+      18,
+      24,
+      30,
+      36,
+      42,
+      48,
+      54,
+      60,
+      66,
+      72,
+      78,
+      84,
+      90,
+      96,
+      102,
+      108,
+      114,
+      120,
+      126,
+      132,
+      138,
+      144,
+      150,
+      156,
+      162,
+      168,
+      174
+    ],
+    "max_sampled_design_error_mm": 2.7925625182727742,
+    "metrics": {
+      "junction": {
+        "original": {
+          "n": 892,
+          "rms": 0.055746741424749426,
+          "max": 0.7859051126558967
+        },
+        "reduced": {
+          "n": 892,
+          "rms": 0.4205983600656045,
+          "max": 2.7591078812925467
+        },
+        "design_difference": {
+          "n": 900,
+          "rms": 0.42609470584362813,
+          "max": 2.7090054173400873
+        }
+      },
+      "main": {
+        "original": {
+          "n": 900,
+          "rms": 0.12292748190774931,
+          "max": 1.2340656614712664
+        },
+        "reduced": {
+          "n": 900,
+          "rms": 0.16843783621010477,
+          "max": 1.2748664927997453
+        },
+        "design_difference": {
+          "n": 900,
+          "rms": 0.13697366682055984,
+          "max": 1.4262298985962634
+        }
+      }
+    }
+  },
+  "full_vertices": 180,
+  "full_rings": 13
+}
