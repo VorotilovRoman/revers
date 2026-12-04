@@ -1,0 +1,25 @@
+{
+  "source_commit": "eccfa2617a6b67cb570ffea9e8805d429dbf6ac3",
+  "source_blob_sha": "a39cc8f154bfb3f0f97b58afa9b7ae4f2d1244eb",
+  "ring_count": 13,
+  "vertices_per_ring": 180,
+  "radii_count": 2340,
+  "max_abs_radius_diff_mm": 4.997513514126695e-10,
+  "max_abs_nominal_diff_mm": 4.989804125443698e-10,
+  "sections": [
+    30,
+    30.1,
+    30.2,
+    30.3,
+    30.4,
+    30.5,
+    31.5,
+    32.5,
+    33.5,
+    34.5,
+    35.5,
+    36,
+    45
+  ],
+  "validation": "Comparison of numeric literals with published JSON, not native CAD geometry"
+}
