@@ -6,3 +6,6 @@
 scan/alignment_v2/scan_aligned_full_v2.stl filter=lfs diff=lfs merge=lfs -text
 scan/final/scan_final.ply filter=lfs diff=lfs merge=lfs -text
 scan/final/scan_final.stl filter=lfs diff=lfs merge=lfs -text
+
+# Small generated diagnostic OBJ is a regular Git blob, not LFS.
+scan/lr6/neck_entry_diagnostic_loft.obj -filter diff merge -text
