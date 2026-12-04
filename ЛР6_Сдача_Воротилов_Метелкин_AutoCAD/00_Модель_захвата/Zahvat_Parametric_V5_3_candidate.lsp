@@ -1,3 +1,5 @@
+;;; Fastener clarification: CapSeatMode=2 adds 4 separate diagnostic lower head envelopes.
+;;; Mode 0/1 and migration defaults unchanged; upper heads and hidden fasteners not modeled.
 ;;; V5.3 CANDIDATE, AutoCAD 2025. Native LOFT not yet tested.
 ;;; SAVEAS copy of validated V5.2 MODEL only; APPLOAD, ZHUPGRADEV53.
 ;;; NeckBlend=0 uses exact V5.2 extrusion; 1 uses 13 measured/nominal polygon profiles.
@@ -70,7 +72,10 @@
        (> (nth 37 v) 0.1) (< (nth 37 v) (nth 13 v))
        (< (+ (nth 37 v) (* 0.24 (nth 13 v)) (abs (nth 35 v))) (/ (nth 23 v) 2.0))
        (< (+ (/ (nth 13 v) 2.0) (abs (nth 36 v))) (/ (nth 23 v) 2.0))
-       (or (= (nth 32 v) 0.0) (= (nth 32 v) 1.0))
+       (member (nth 32 v) '(0.0 1.0 2.0))
+       ;; Mode 2: diagnostic visible heads inside the legacy seat envelope.
+       (or (/= (nth 32 v) 2.0)
+           (and (> (nth 14 v) 2.0) (> (nth 15 v) 0.5)))
        (vl-every '(lambda (i) (and (> (nth i v) 0.1) (< (nth i v) 1000)))
                   '(0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 28 29 31))
        (< (abs (nth 27 v)) 5.0) (< (abs (nth 30 v)) 5.0)
@@ -208,12 +213,32 @@
     (zh-to-face insert (car f) (cadr f) (* side half) side))
   (prompt "\nZH_THREADED_INSERTS=4"))
 (defun zh-cap-seats (cap face v / offset r sx sz)
-  ;; Square pattern estimated from the photo of the end cap. Cylindrical seats are blind.
+  ;; Historical conditional pocket envelope; photo confirms installed heads, not hidden depth.
   (setq offset (/ (nth 16 v) 2.0) r (/ (nth 14 v) 2.0))
   (foreach sx '(-1 1)
     (foreach sz '(-1 1)
       (zh-cut cap (zh-pin (* sx offset) (* sz offset) (- face (nth 15 v)) (+ face 0.02) r "ZH_CAP"))))
   (prompt "\nZH_BOLT_SEATS=4"))
+(defun zh-cap-heads (face v / offset r top bottom depth sx sz x z head tool)
+  ;; Photo-confirmed installed heads, NOT a measured screw standard.
+  ;; Diagnostic geometry only: cylindrical visible envelope, hex socket.
+  ;; Diameter=0.95*SeatDiameter; socket AF=0.5*SeatDiameter.
+  ;; Recess=0.1*SeatDepth; visible envelope height=0.8*SeatDepth.
+  ;; Socket depth=0.5*SeatDepth. No shanks or hidden threads.
+  (setq offset (/ (nth 16 v) 2.0)
+        r (* 0.475 (nth 14 v))
+        top (- face (* 0.1 (nth 15 v)))
+        bottom (- face (* 0.9 (nth 15 v)))
+        depth (* 0.5 (nth 15 v)))
+  (foreach sx '(-1 1)
+    (foreach sz '(-1 1)
+      (setq x (* sx offset) z (* sz offset)
+            head (zh-pin x z bottom top r "ZH_CAP_FASTENER_HEADS")
+            tool (zh-prism
+                   (zh-hex x z (/ (* 0.5 (nth 14 v)) (sqrt 3.0)))
+                   (- top depth) (+ top 0.02) "ZH_CAP_FASTENER_HEADS"))
+      (zh-cut head tool)))
+  (prompt "\nZH_CAP_FASTENER_HEADS=4 (diagnostic envelopes; dimensions unverified)"))
 (defun zh53-neck-solid (v y1 y2 / a r p i rad ang pts profiles e result before vars)
   (setq a (nth 38 v))
   (if (= a 0.0)
@@ -261,9 +286,13 @@
   (zh-pin 0 0 y2 y3 (/ (nth 23 v) 2.0) "ZH_SHOULDER")
   (zh-prism (zh-body e w (nth 33 v) (nth 34 v)) y3 y4 "ZH_BODY")
   (setq cap (zh-prism (zh-cap (+ e 4.0) (nth 24 v) (nth 25 v) (nth 28 v) (nth 29 v) (nth 30 v) (nth 31 v)) y4 y5 "ZH_CAP"))
-  (if (= (nth 32 v) 1.0)
-    (progn (prompt "\nZH_WARNING: cap seats are legacy unverified hypotheses.") (zh-cap-seats cap y5 v))
-    (prompt "\nZH_BOLT_SEATS=0 (exterior-only diagnostic)"))
+  (cond
+    ((= (nth 32 v) 0.0)
+      (prompt "\nZH_BOLT_SEATS=0 (exterior-only diagnostic)"))
+    (T
+      (prompt "\nZH_WARNING: cap seat dimensions are conditional, not measured.")
+      (zh-cap-seats cap y5 v)
+      (if (= (nth 32 v) 2.0) (zh-cap-heads y5 v))))
   ;; Two visible fitting envelopes, with no thread or hidden bores modeled.
   (setq rail (* w (/ -30.5 57.0)))
   (foreach fit '((0.26 0.30 5.77 13.2) (0.67 0.80 6.00 11.6))
@@ -300,12 +329,12 @@
       (setq old (zh-ids (zh-selection)) de (getvar "DELOBJ") layer (getvar "CLAYER") snaps (getvar "OSMODE"))
       (setvar "OSMODE" 0)
       (foreach pair '(("ZH_MOUNT" 5) ("ZH_NOSE" 8) ("ZH_NECK" 4) ("ZH_SHOULDER" 4)
-                     ("ZH_BODY" 9) ("ZH_CAP" 5) ("ZH_FITTINGS" 2) ("ZH_THREADED_INSERTS" 2) ("ZH_PROFILES" 4))
+                     ("ZH_BODY" 9) ("ZH_CAP" 5) ("ZH_CAP_FASTENER_HEADS" 8) ("ZH_FITTINGS" 2) ("ZH_THREADED_INSERTS" 2) ("ZH_PROFILES" 4))
         (zh-layer (car pair) (cadr pair)))
       (setq result (vl-catch-all-apply (if (= mode "MODEL") 'zh-model 'zh-sketch) (list v)))
       (setvar "DELOBJ" de) (setvar "CLAYER" layer) (setvar "OSMODE" snaps)
       (setq added (vl-remove-if '(lambda (e) (member e old)) (zh-ids (zh-selection)))
-            expected (if (= mode "MODEL") 12 5))
+            expected (if (= mode "MODEL") (if (= (nth 32 v) 2.0) 16 12) 5))
       (if (or (vl-catch-all-error-p result) (/= (length added) expected))
         (progn (foreach e added (entdel e))
                (prompt (strcat "\nZH_BUILD_FAILED new=" (itoa (length added))))
@@ -318,7 +347,7 @@
   (setq vals (zh-values) keys *zh-keys*)
   (if (zh-valid vals)
     (while keys
-      (prompt (strcat "\n" (car keys) " = " (rtos (car vals) 2 3) (cond ((= (car keys) "CapSeatMode") " (0/1)") ((= (car keys) "NeckBlend") " (0..1)") (T " mm"))))
+      (prompt (strcat "\n" (car keys) " = " (rtos (car vals) 2 3) (cond ((= (car keys) "CapSeatMode") " (0/1/2)") ((= (car keys) "NeckBlend") " (0..1)") (T " mm"))))
       (setq vals (cdr vals) keys (cdr keys)))
     (prompt "\nInvalid or unsupported parameter record.")) (princ))
 (defun zh-replace (vals i value)
@@ -329,7 +358,7 @@
   (if (and (zh-valid (zh-values)) (setq option (getkword "\nType one parameter name: ")))
     (progn (setq p (vl-position (strcase option) (mapcar 'strcase *zh-keys*)) v (zh-values))
            (if (not (member p '(27 30 32 33 34 35 36 38))) (initget 6) (initget 0))
-           (if (setq value (getreal (strcat "\nNew " option (cond ((= p 32) " (0=exterior, 1=legacy seats): ") ((= p 38) " (0..1): ") (T " in mm: ")))))
+           (if (setq value (getreal (strcat "\nNew " option (cond ((= p 32) " (0=exterior, 1=legacy seats, 2=diagnostic installed heads): ") ((= p 38) " (0..1): ") (T " in mm: ")))))
              (zh-rebuild (zh-replace v p value) (zh-mode)))))
   (princ))
 (defun c:ZHREBUILD () (zh-rebuild (zh-values) (zh-mode)) (princ))
