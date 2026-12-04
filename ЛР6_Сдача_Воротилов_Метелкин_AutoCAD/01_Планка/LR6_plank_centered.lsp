@@ -1,0 +1,20 @@
+;;; AutoCAD: use a new blank millimeter drawing for each configuration.
+;;; This is coordinate-driven geometry, NOT an associative constraint solver.
+(defun lr6plank-centered (L B d / R A C1 C2)
+  (if (and (numberp L) (numberp B) (numberp d) (> L B) (> B d) (> d 0.0))
+    (progn
+      (setq R (/ B 2.0) A (- L B) C1 (- (/ A 2.0)) C2 (/ A 2.0))
+      (entmake (list '(0 . "LINE") (cons 10 (list C1 R 0.0)) (cons 11 (list C2 R 0.0))))
+      (entmake (list '(0 . "LINE") (cons 10 (list C1 (- R) 0.0)) (cons 11 (list C2 (- R) 0.0))))
+      (entmake (list '(0 . "ARC") (cons 10 (list C1 0.0 0.0)) (cons 40 R) (cons 50 (/ pi 2.0)) (cons 51 (* 1.5 pi))))
+      (entmake (list '(0 . "ARC") (cons 10 (list C2 0.0 0.0)) (cons 40 R) (cons 50 (* 1.5 pi)) (cons 51 (/ pi 2.0))))
+      (entmake (list '(0 . "CIRCLE") (cons 10 (list C1 0.0 0.0)) (cons 40 (/ d 2.0))))
+      (entmake (list '(0 . "CIRCLE") (cons 10 (list C2 0.0 0.0)) (cons 40 (/ d 2.0)))))
+    (prompt "\nRequired: L > B > d > 0."))
+  (princ))
+(defun c:LR6PLANKCENTERED (/ L B d)
+  (setq L (getreal "\nLength L, mm: ") B (getreal "\nWidth B, mm: ") d (getreal "\nHole d, mm: "))
+  (if (and L B d) (lr6plank-centered L B d))
+  (princ))
+(princ "\nLR6PLANKCENTERED: run in a new drawing, INSUNITS=4.")
+(princ)
