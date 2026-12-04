@@ -1,0 +1,202 @@
+{
+  "source": "scan/lr6/base_nested_loop_analysis.json",
+  "source_blob_sha": "44938cdf5ec3ac07c3cd2f92cfa72947df241f16",
+  "method": "largest odd-depth loop per quadrant; equal-area radius; alternating depth holdout; constant, linear, continuous two-slope hinge (break grid 117.5..118.5); fit radius only, not wall geometry",
+  "groups": {
+    "NW": {
+      "train_y": [
+        116.25,
+        116.75,
+        117.25,
+        117.75,
+        118.25,
+        118.75
+      ],
+      "hold_y": [
+        116.5,
+        117,
+        117.5,
+        118,
+        118.5
+      ],
+      "models": {
+        "cylinder": {
+          "break_y": null,
+          "coeff": [
+            2.596365706015629
+          ],
+          "train_rms": 1.5920370912395627,
+          "hold_rms": 1.3776261926093607,
+          "hold_max": 1.998978073572364
+        },
+        "linear": {
+          "break_y": null,
+          "coeff": [
+            3.5193389285988523,
+            1.8459464451664465
+          ],
+          "train_rms": 0.22345772575445408,
+          "hold_rms": 0.1889567373651411,
+          "hold_max": 0.3495990392206134
+        },
+        "hinge": {
+          "break_y": 117.6,
+          "coeff": [
+            3.1619739529764708,
+            1.5541061269728764,
+            0.6505994354633684
+          ],
+          "train_rms": 0.17903862730789613,
+          "hold_rms": 0.14335643112127575,
+          "hold_max": 0.2734378689037853
+        }
+      },
+      "center_drift_mm": 1.8574695487989468
+    },
+    "NE": {
+      "train_y": [
+        116,
+        116.5,
+        117,
+        117.5,
+        118,
+        118.5
+      ],
+      "hold_y": [
+        116.25,
+        116.75,
+        117.25,
+        117.75,
+        118.25,
+        118.75
+      ],
+      "models": {
+        "cylinder": {
+          "break_y": null,
+          "coeff": [
+            2.323933633847347
+          ],
+          "train_rms": 1.4929611852740077,
+          "hold_rms": 1.618168846065966,
+          "hold_max": 2.6769223404546696
+        },
+        "linear": {
+          "break_y": null,
+          "coeff": [
+            3.574544273757572,
+            1.6674808532136338
+          ],
+          "train_rms": 0.4488771867364481,
+          "hold_rms": 0.48543398013292843,
+          "hold_max": 0.7250859789218849
+        },
+        "hinge": {
+          "break_y": 117.5,
+          "coeff": [
+            2.5399506166245627,
+            0.9404690941471948,
+            1.9573393513327204
+          ],
+          "train_rms": 0.1678557820271953,
+          "hold_rms": 0.3544745593566794,
+          "hold_max": 0.6911206520988431
+        }
+      },
+      "center_drift_mm": 1.5600906971425605
+    },
+    "SW": {
+      "train_y": [
+        117,
+        117.5,
+        118,
+        118.5
+      ],
+      "hold_y": [
+        117.25,
+        117.75,
+        118.25,
+        118.75
+      ],
+      "models": {
+        "cylinder": {
+          "break_y": null,
+          "coeff": [
+            1.664034137610488
+          ],
+          "train_rms": 1.2087265222550505,
+          "hold_rms": 1.477155768591552,
+          "hold_max": 2.753437415664916
+        },
+        "linear": {
+          "break_y": null,
+          "coeff": [
+            2.182012096102218,
+            2.0719118339669196
+          ],
+          "train_rms": 0.3457079376966744,
+          "hold_rms": 0.47581362532329385,
+          "hold_max": 0.6815255816979962
+        },
+        "hinge": {
+          "break_y": 118,
+          "coeff": [
+            1.6788394353598368,
+            1.3171528428533479,
+            2.515863303711906
+          ],
+          "train_rms": 0.028889014017601095,
+          "hold_rms": 0.2672828089408239,
+          "hold_max": 0.5138669170478241
+        }
+      },
+      "center_drift_mm": 1.4117904231316134
+    },
+    "SE": {
+      "train_y": [
+        117.25,
+        117.75,
+        118.25,
+        118.75
+      ],
+      "hold_y": [
+        117.5,
+        118,
+        118.5
+      ],
+      "models": {
+        "cylinder": {
+          "break_y": null,
+          "coeff": [
+            2.1109707737371664
+          ],
+          "train_rms": 1.5403649993110964,
+          "hold_rms": 1.0897844875061184,
+          "hold_max": 1.3925789452127533
+        },
+        "linear": {
+          "break_y": null,
+          "coeff": [
+            2.1109707737371664,
+            2.6245551084503838
+          ],
+          "train_rms": 0.4691842462707051,
+          "hold_rms": 0.27615979991744066,
+          "hold_max": 0.4554162439539311
+        },
+        "hinge": {
+          "break_y": 118.25,
+          "coeff": [
+            1.68266620792214,
+            1.5966241504943206,
+            3.426436526520211
+          ],
+          "train_rms": 0.00030924264170378266,
+          "hold_rms": 0.0993577819527557,
+          "hold_max": 0.16596230415056645
+        }
+      },
+      "center_drift_mm": 1.28747204237601
+    }
+  },
+  "warning": "model selection on same scan; no observed surface reference for exact depth; center drifts; hinge is diagnostic, not nominal CAD"
+}
