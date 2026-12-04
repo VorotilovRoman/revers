@@ -1,3 +1,6 @@
+;;; Optional CapSeatMode=3: separate upper cover, 8 angular heads, central head/socket and washer.
+;;; 40 parameters; old 39-value records read with conditional UpperCoverLength=10.
+;;; Geometry and native command sequences are candidates, not validated CAD.
 ;;; Fastener clarification: CapSeatMode=2 adds 4 separate diagnostic lower head envelopes.
 ;;; Mode 0/1 and migration defaults unchanged; upper heads and hidden fasteners not modeled.
 ;;; V5.3 CANDIDATE, AutoCAD 2025. Native LOFT not yet tested.
@@ -20,20 +23,21 @@
   (36.000000000 12.800000000 12.800010140 12.800040546 12.800091183 12.800161989 12.800252877 12.800363738 12.800494437 12.800644815 12.800814690 12.801003855 12.801212082 12.801439116 12.801684683 12.801948485 12.802230201 12.802529489 12.802845985 12.803179306 12.803529047 12.803894782 12.804276068 12.804672441 12.805083420 12.805508505 12.805947181 12.690182151 12.360679775 12.062179485 11.791784034 11.547005384 11.325700507 11.126019405 10.946362785 10.785347427 10.641777725 10.514622242 10.402994359 10.306136293 10.223405949 10.154266119 10.098275725 10.055082796 10.024418981 10.006095443 10.000000000 10.006095443 10.024418981 10.055082796 10.098275725 10.154266119 10.223405949 10.306136293 10.402994359 10.514622242 10.641777725 10.785347427 10.946362785 11.126019405 11.325700507 11.547005384 11.791784034 12.062179485 12.360679775 12.690182151 12.805947181 12.805508505 12.805083420 12.804672441 12.804276068 12.803894782 12.803529047 12.803179306 12.802845985 12.802529489 12.802230201 12.801948485 12.801684683 12.801439116 12.801212082 12.801003855 12.800814690 12.800644815 12.800494437 12.800363738 12.800252877 12.800161989 12.800091183 12.800040546 12.800010140 12.800000000 12.800010140 12.800040546 12.800091183 12.800161989 12.800252877 12.800363738 12.800494437 12.800644815 12.800814690 12.801003855 12.801212082 12.801439116 12.801684683 12.801948485 12.802230201 12.802529489 12.802845985 12.803179306 12.803529047 12.803894782 12.804276068 12.804672441 12.805083420 12.805508505 12.805947181 12.690182151 12.360679775 12.062179485 11.791784034 11.547005384 11.325700507 11.126019405 10.946362785 10.785347427 10.641777725 10.514622242 10.402994359 10.306136293 10.223405949 10.154266119 10.098275725 10.055082796 10.024418981 10.006095443 10.000000000 10.006095443 10.024418981 10.055082796 10.098275725 10.154266119 10.223405949 10.306136293 10.402994359 10.514622242 10.641777725 10.785347427 10.946362785 11.126019405 11.325700507 11.547005384 11.791784034 12.062179485 12.360679775 12.690182151 12.805947181 12.805508505 12.805083420 12.804672441 12.804276068 12.803894782 12.803529047 12.803179306 12.802845985 12.802529489 12.802230201 12.801948485 12.801684683 12.801439116 12.801212082 12.801003855 12.800814690 12.800644815 12.800494437 12.800363738 12.800252877 12.800161989 12.800091183 12.800040546 12.800010140)
   (45.000000000 12.800000000 12.800010140 12.800040546 12.800091183 12.800161989 12.800252877 12.800363738 12.800494437 12.800644815 12.800814690 12.801003855 12.801212082 12.801439116 12.801684683 12.801948485 12.802230201 12.802529489 12.802845985 12.803179306 12.803529047 12.803894782 12.804276068 12.804672441 12.805083420 12.805508505 12.805947181 12.690182151 12.360679775 12.062179485 11.791784034 11.547005384 11.325700507 11.126019405 10.946362785 10.785347427 10.641777725 10.514622242 10.402994359 10.306136293 10.223405949 10.154266119 10.098275725 10.055082796 10.024418981 10.006095443 10.000000000 10.006095443 10.024418981 10.055082796 10.098275725 10.154266119 10.223405949 10.306136293 10.402994359 10.514622242 10.641777725 10.785347427 10.946362785 11.126019405 11.325700507 11.547005384 11.791784034 12.062179485 12.360679775 12.690182151 12.805947181 12.805508505 12.805083420 12.804672441 12.804276068 12.803894782 12.803529047 12.803179306 12.802845985 12.802529489 12.802230201 12.801948485 12.801684683 12.801439116 12.801212082 12.801003855 12.800814690 12.800644815 12.800494437 12.800363738 12.800252877 12.800161989 12.800091183 12.800040546 12.800010140 12.800000000 12.800010140 12.800040546 12.800091183 12.800161989 12.800252877 12.800363738 12.800494437 12.800644815 12.800814690 12.801003855 12.801212082 12.801439116 12.801684683 12.801948485 12.802230201 12.802529489 12.802845985 12.803179306 12.803529047 12.803894782 12.804276068 12.804672441 12.805083420 12.805508505 12.805947181 12.690182151 12.360679775 12.062179485 11.791784034 11.547005384 11.325700507 11.126019405 10.946362785 10.785347427 10.641777725 10.514622242 10.402994359 10.306136293 10.223405949 10.154266119 10.098275725 10.055082796 10.024418981 10.006095443 10.000000000 10.006095443 10.024418981 10.055082796 10.098275725 10.154266119 10.223405949 10.306136293 10.402994359 10.514622242 10.641777725 10.785347427 10.946362785 11.126019405 11.325700507 11.547005384 11.791784034 12.062179485 12.360679775 12.690182151 12.805947181 12.805508505 12.805083420 12.804672441 12.804276068 12.803894782 12.803529047 12.803179306 12.802845985 12.802529489 12.802230201 12.801948485 12.801684683 12.801439116 12.801212082 12.801003855 12.800814690 12.800644815 12.800494437 12.800363738 12.800252877 12.800161989 12.800091183 12.800040546 12.800010140)
 ))
-(setq *zh-default* '(56.0 40.0 40.0 15.0 5.0 60.0 10.0 10.0 52.0 57.0 16.0 10.0 10.0 20.0 10.0 2.5 40.0 6.0 5.0 4.0 3.3 0.7 10.0 30.0 30.0 28.0 3.0 0.5 26.5 8.0 0.5 1.0 1.0 0.5 0.25 0.25 0.15 8.0 1.0))
+(setq *zh-default* '(56.0 40.0 40.0 15.0 5.0 60.0 10.0 10.0 52.0 57.0 16.0 10.0 10.0 20.0 10.0 2.5 40.0 6.0 5.0 4.0 3.3 0.7 10.0 30.0 30.0 28.0 3.0 0.5 26.5 8.0 0.5 1.0 1.0 0.5 0.25 0.25 0.15 8.0 1.0 10.0))
 (setq *zh-keys* '("BlockWidth" "BlockHeight" "BlockLength" "NeckLength" "ShoulderLength"
                   "BodyLength" "CapLength" "NoseLength" "BodyWidth" "BodyHeight"
                   "WaistHalfWidth" "FlangeThickness" "NoseDiameter" "NeckHeight"
                   "SeatDiameter" "SeatDepth" "SeatGrid" "InsertOD" "InsertDepth" "ThreadMajor" "ThreadMinor" "ThreadPitch" "BlockBackLength" "ShoulderDiameter" "CapNegativeZ" "CapPositiveZ"
                   "WaistSagitta" "WaistCenterX" "CapMainNegativeZ" "CapRailHalfWidth" "CapCenterX" "CapCornerChamfer" "CapSeatMode"
-                  "BodyCenterX" "BodySideAllowance" "NeckCenterX" "NeckCenterZ" "NeckFlatHalfWidth" "NeckBlend"))
+                  "BodyCenterX" "BodySideAllowance" "NeckCenterX" "NeckCenterZ" "NeckFlatHalfWidth" "NeckBlend" "UpperCoverLength"))
 (setq *zh-app* "LR6_ZAHVAT_V2")
 (defun zh-record () (dictsearch (namedobjdict) "LR6_ZAHVAT_PARAMETERS"))
 (defun zh-values (/ rec nums)
   (if (setq rec (zh-record))
     (progn (setq nums (read (cdr (assoc 1 rec))))
       (cond
-        ((= (length nums) 39) nums)
+        ((= (length nums) 40) nums)
+        ((= (length nums) 39) (append nums '(10.0)))
         (T nil)))
     *zh-default*))
 (defun nthcdr (i xs) (if (= i 0) xs (nthcdr (1- i) (cdr xs))))
@@ -57,7 +61,7 @@
   (if (not value) (progn (prompt (strcat "\nZH_ERROR " msg)) (exit)))
   value)
 (defun zh-valid (v)
-  (and (= (length v) 39)
+  (and (= (length v) 40)
        (vl-every 'numberp v)
        (<= 0.0 (nth 38 v) 1.0)
        (or (= (nth 38 v) 0.0)
@@ -72,9 +76,19 @@
        (> (nth 37 v) 0.1) (< (nth 37 v) (nth 13 v))
        (< (+ (nth 37 v) (* 0.24 (nth 13 v)) (abs (nth 35 v))) (/ (nth 23 v) 2.0))
        (< (+ (/ (nth 13 v) 2.0) (abs (nth 36 v))) (/ (nth 23 v) 2.0))
-       (member (nth 32 v) '(0.0 1.0 2.0))
+       (or (= (nth 32 v) 0.0) (= (nth 32 v) 1.0) (= (nth 32 v) 2.0) (= (nth 32 v) 3.0))
+       (> (nth 39 v) 0.5) (< (nth 39 v) (nth 5 v))
+       ;; Detailed diagnostic assembly uses the fixed measured frame and baseline envelope.
+       (or (/= (nth 32 v) 3.0)
+           (and (equal (nth 8 v) 52.0 1e-8) (equal (nth 9 v) 57.0 1e-8)
+                (equal (nth 33 v) 0.5 1e-8) (equal (nth 34 v) 0.25 1e-8)
+                (equal (nth 14 v) 10.0 1e-8) (equal (nth 16 v) 40.0 1e-8)
+                (equal (nth 12 v) 10.0 1e-8) (equal (nth 7 v) 10.0 1e-8)
+                (equal (nth 0 v) 56.0 1e-8) (equal (nth 1 v) 40.0 1e-8)
+                (> (nth 39 v) (+ (nth 15 v) 0.5))
+                (< (+ (nth 39 v) 5.77) (* 0.30 (nth 5 v)))))
        ;; Mode 2: diagnostic visible heads inside the legacy seat envelope.
-       (or (/= (nth 32 v) 2.0)
+       (or (< (nth 32 v) 2.0)
            (and (> (nth 14 v) 2.0) (> (nth 15 v) 0.5)))
        (vl-every '(lambda (i) (and (> (nth i v) 0.1) (< (nth i v) 1000)))
                   '(0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 28 29 31))
@@ -239,6 +253,41 @@
                    (- top depth) (+ top 0.02) "ZH_CAP_FASTENER_HEADS"))
       (zh-cut head tool)))
   (prompt "\nZH_CAP_FASTENER_HEADS=4 (diagnostic envelopes; dimensions unverified)"))
+(defun zh53-central-fastener (face v / cx cz washer head tool)
+  ;; Conditional visible geometry: measured head OD about 9.75 mm -> existing OD10.
+  ;; Washer OD16, thickness 1.5; hex AF5, depth3: photographic hypotheses only.
+  (setq cx 0.55 cz 0.12
+        washer (zh-pin cx cz (- face 1.5) face 8.0 "ZH_CENTRAL_WASHER")
+        tool (zh-pin cx cz (- face 1.52) (+ face 0.02) 5.0 "ZH_CENTRAL_WASHER"))
+  (zh-cut washer tool)
+  ;; Head includes a small central neck through the washer (union, no hidden shank).
+  (setq head (zh-pin cx cz (- face (nth 7 v)) face (/ (nth 12 v) 2.0) "ZH_NOSE")
+        tool (zh-prism (zh-hex cx cz (/ 5.0 (sqrt 3.0)))
+                      (- face (nth 7 v) 0.02) (+ (- face (nth 7 v)) 3.0) "ZH_NOSE"))
+  (zh-cut head tool)
+  (prompt "\nZH_CENTRAL_FASTENER=1 ZH_CENTRAL_WASHER=1 (conditional)"))
+(defun zh53-upper-cover (v y1 y2 / cover sx sz x z boss tool head face depth)
+  ;; Same base profile as body, local circular bosses only on upper cover.
+  ;; Boss OD11 and seat/head geometry are conditional, not measured.
+  (setq cover (zh-prism (zh-body (nth 8 v) (nth 9 v) (nth 33 v) (nth 34 v))
+                       y1 y2 "ZH_UPPER_COVER")
+        face y1 depth (nth 15 v))
+  (foreach sx '(-1 1)
+    (foreach sz '(-1 1)
+      (setq x (* sx (/ (nth 16 v) 2.0)) z (* sz (/ (nth 16 v) 2.0))
+            boss (zh-pin x z y1 y2 5.5 "ZH_UPPER_COVER"))
+      (command "_.UNION" cover boss "")
+      (zh-assert (and (entget cover) (not (entget boss))) "Upper boss union failed.")
+      (setq tool (zh-pin x z (- face 0.02) (+ face depth) (/ (nth 14 v) 2.0) "ZH_UPPER_COVER"))
+      (zh-cut cover tool)
+      (setq head (zh-pin x z (+ face (* 0.1 depth)) (+ face (* 0.9 depth))
+                        (* 0.475 (nth 14 v)) "ZH_UPPER_FASTENER_HEADS")
+            tool (zh-prism (zh-hex x z (/ (* 0.5 (nth 14 v)) (sqrt 3.0)))
+                           (+ face (* 0.1 depth) -0.02) (+ face (* 0.6 depth))
+                           "ZH_UPPER_FASTENER_HEADS"))
+      (zh-cut head tool)))
+  (prompt "\nZH_UPPER_COVER=1 ZH_UPPER_FASTENER_HEADS=4 (conditional)")
+  cover)
 (defun zh53-neck-solid (v y1 y2 / a r p i rad ang pts profiles e result before vars)
   (setq a (nth 38 v))
   (if (= a 0.0)
@@ -281,10 +330,16 @@
   (command "_.UNION" m b "")
   (zh-assert (and (entget m) (not (entget b))) "Mount union failed.")
   (zh-mount-inserts m z v)
-  (zh-pin 0.55 0.12 (- y0 t0) y0 (/ d 2.0) "ZH_NOSE")
+  (if (= (nth 32 v) 3.0)
+    (zh53-central-fastener y0 v)
+    (zh-pin 0.55 0.12 (- y0 t0) y0 (/ d 2.0) "ZH_NOSE"))
   (zh53-neck-solid v y1 y2)
   (zh-pin 0 0 y2 y3 (/ (nth 23 v) 2.0) "ZH_SHOULDER")
-  (zh-prism (zh-body e w (nth 33 v) (nth 34 v)) y3 y4 "ZH_BODY")
+  (if (= (nth 32 v) 3.0)
+    (progn
+      (zh53-upper-cover v y3 (+ y3 (nth 39 v)))
+      (zh-prism (zh-body e w (nth 33 v) (nth 34 v)) (+ y3 (nth 39 v)) y4 "ZH_BODY"))
+    (zh-prism (zh-body e w (nth 33 v) (nth 34 v)) y3 y4 "ZH_BODY"))
   (setq cap (zh-prism (zh-cap (+ e 4.0) (nth 24 v) (nth 25 v) (nth 28 v) (nth 29 v) (nth 30 v) (nth 31 v)) y4 y5 "ZH_CAP"))
   (cond
     ((= (nth 32 v) 0.0)
@@ -292,7 +347,7 @@
     (T
       (prompt "\nZH_WARNING: cap seat dimensions are conditional, not measured.")
       (zh-cap-seats cap y5 v)
-      (if (= (nth 32 v) 2.0) (zh-cap-heads y5 v))))
+      (if (>= (nth 32 v) 2.0) (zh-cap-heads y5 v))))
   ;; Two visible fitting envelopes, with no thread or hidden bores modeled.
   (setq rail (* w (/ -30.5 57.0)))
   (foreach fit '((0.26 0.30 5.77 13.2) (0.67 0.80 6.00 11.6))
@@ -329,12 +384,12 @@
       (setq old (zh-ids (zh-selection)) de (getvar "DELOBJ") layer (getvar "CLAYER") snaps (getvar "OSMODE"))
       (setvar "OSMODE" 0)
       (foreach pair '(("ZH_MOUNT" 5) ("ZH_NOSE" 8) ("ZH_NECK" 4) ("ZH_SHOULDER" 4)
-                     ("ZH_BODY" 9) ("ZH_CAP" 5) ("ZH_CAP_FASTENER_HEADS" 8) ("ZH_FITTINGS" 2) ("ZH_THREADED_INSERTS" 2) ("ZH_PROFILES" 4))
+                     ("ZH_BODY" 9) ("ZH_UPPER_COVER" 5) ("ZH_UPPER_FASTENER_HEADS" 8) ("ZH_CENTRAL_WASHER" 8) ("ZH_CAP" 5) ("ZH_CAP_FASTENER_HEADS" 8) ("ZH_FITTINGS" 2) ("ZH_THREADED_INSERTS" 2) ("ZH_PROFILES" 4))
         (zh-layer (car pair) (cadr pair)))
       (setq result (vl-catch-all-apply (if (= mode "MODEL") 'zh-model 'zh-sketch) (list v)))
       (setvar "DELOBJ" de) (setvar "CLAYER" layer) (setvar "OSMODE" snaps)
       (setq added (vl-remove-if '(lambda (e) (member e old)) (zh-ids (zh-selection)))
-            expected (if (= mode "MODEL") (if (= (nth 32 v) 2.0) 16 12) 5))
+            expected (if (= mode "MODEL") (cond ((= (nth 32 v) 3.0) 22) ((= (nth 32 v) 2.0) 16) (T 12)) 5))
       (if (or (vl-catch-all-error-p result) (/= (length added) expected))
         (progn (foreach e added (entdel e))
                (prompt (strcat "\nZH_BUILD_FAILED new=" (itoa (length added))))
@@ -347,7 +402,7 @@
   (setq vals (zh-values) keys *zh-keys*)
   (if (zh-valid vals)
     (while keys
-      (prompt (strcat "\n" (car keys) " = " (rtos (car vals) 2 3) (cond ((= (car keys) "CapSeatMode") " (0/1/2)") ((= (car keys) "NeckBlend") " (0..1)") (T " mm"))))
+      (prompt (strcat "\n" (car keys) " = " (rtos (car vals) 2 3) (cond ((= (car keys) "CapSeatMode") " (0/1/2/3)") ((= (car keys) "NeckBlend") " (0..1)") (T " mm"))))
       (setq vals (cdr vals) keys (cdr keys)))
     (prompt "\nInvalid or unsupported parameter record.")) (princ))
 (defun zh-replace (vals i value)
@@ -358,7 +413,7 @@
   (if (and (zh-valid (zh-values)) (setq option (getkword "\nType one parameter name: ")))
     (progn (setq p (vl-position (strcase option) (mapcar 'strcase *zh-keys*)) v (zh-values))
            (if (not (member p '(27 30 32 33 34 35 36 38))) (initget 6) (initget 0))
-           (if (setq value (getreal (strcat "\nNew " option (cond ((= p 32) " (0=exterior, 1=legacy seats, 2=diagnostic installed heads): ") ((= p 38) " (0..1): ") (T " in mm: ")))))
+           (if (setq value (getreal (strcat "\nNew " option (cond ((= p 32) " (0=exterior, 1=legacy seats, 2=lower heads, 3=detailed assembly): ") ((= p 38) " (0..1): ") (T " in mm: ")))))
              (zh-rebuild (zh-replace v p value) (zh-mode)))))
   (princ))
 (defun c:ZHREBUILD () (zh-rebuild (zh-values) (zh-mode)) (princ))
@@ -367,7 +422,7 @@
   (if (and rec (= (length raw) 38) (= (zh-mode) "MODEL")
            (= (length (zh-ids (zh-selection))) 12)
            (= (getvar "INSUNITS") 4) (= (getvar "TILEMODE") 1) (zh-wcs-p)
-           (zh-valid (setq v (append raw '(1.0)))))
+           (zh-valid (setq v (append raw '(1.0 10.0)))))
     (progn
       (initget "Yes No")
       (setq ans (getkword "\nSAVEAS copy of V5.2 only. Apply V5.3 candidate [Yes/No] <No>: "))
