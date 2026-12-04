@@ -1,0 +1,20 @@
+{
+  "source": "scan/lr6/neck_transverse_radial_check.json",
+  "range_y": [
+    30.5,
+    36
+  ],
+  "vertices": 1262,
+  "faces": 2520,
+  "edges": 3780,
+  "bad_edges": 0,
+  "euler": 2,
+  "min_triangle_area_mm2": 0.08905957917944579,
+  "signed_volume_mm3": 2876.336085995904,
+  "pooled_rms_mm": {
+    "baseline": 2.117351175664645,
+    "upper": 0.1551488267275799,
+    "full": 0.12292748190774949
+  },
+  "warning": "Diagnostic closed triangulated segment only; artificial caps, Y=30..30.5 excluded; not CAD, not full neck or assembly; no self-intersection test."
+}
