@@ -442,5 +442,44 @@
     "adjusted_files": 4,
     "links_to_archive": 48,
     "preexisting_unresolved": []
-  }
+  },
+  "generated_report_figures": [
+    {
+      "path": "figures_report/plank_configurations.svg",
+      "source": [
+        "Таблица 1 ЛР6",
+        "model/01_Планка/LR6_plank.lsp"
+      ],
+      "method": "Аналитические контуры: L, B, d; R=B/2, a=L−B"
+    },
+    {
+      "path": "figures_report/kd01_stl_views.svg",
+      "source": [
+        "export/STL/KD-01_AutoCAD.stl"
+      ],
+      "method": "Чтение binary STL (1540 треугольников, 77084 байта), ортографическое проецирование, сортировка по глубине"
+    },
+    {
+      "path": "figures_report/section_signed_deviation.svg",
+      "source": [
+        "Таблица 4 ЛР6",
+        "scan/lr6/mount_profile_check.json"
+      ],
+      "method": "Шесть ранее рассчитанных отклонений по контрольным координатам"
+    },
+    {
+      "path": "figures_report/within_thresholds.svg",
+      "source": [
+        "scan/lr6/v55_native/comparison_v55.json"
+      ],
+      "method": "Пять опубликованных накопленных долей; без интерполяции"
+    },
+    {
+      "path": "figures_report/zone_rms.svg",
+      "source": [
+        "scan/lr6/v55_native/deviation_maps/local_deviations.json"
+      ],
+      "method": "RMS в восьми координатных зонах из сохранённого JSON"
+    }
+  ]
 }

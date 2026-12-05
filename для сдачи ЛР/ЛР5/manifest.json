@@ -226,5 +226,43 @@
     "adjusted_files": 5,
     "links_to_archive": 60,
     "preexisting_unresolved": []
-  }
+  },
+  "generated_report_figures": [
+    {
+      "path": "figures_report/manual_scan_difference.svg",
+      "source": [
+        "Таблица 3 и первичные отсчёты приложения А ЛР5"
+      ],
+      "method": "Разность средних 5 цифровых и 9 ручных отсчётов"
+    },
+    {
+      "path": "figures_report/series_repeatability.svg",
+      "source": [
+        "Первичные отсчёты приложения А ЛР5"
+      ],
+      "method": "Выборочное стандартное отклонение n−1"
+    },
+    {
+      "path": "figures_report/scale_sensitivity.svg",
+      "source": [
+        "scan/lr5/scale_sensitivity_D1.json"
+      ],
+      "method": "Ранее рассчитанные интервалы D6_range и D6_manual_mean"
+    },
+    {
+      "path": "figures_report/budget_components.svg",
+      "source": [
+        "scan/lr5/budget_sensitivity_AB.json",
+        "Первичные отсчёты приложения А ЛР5"
+      ],
+      "method": "Паспортный ориентир, RMS A2, выборочное СКО полос"
+    },
+    {
+      "path": "figures_report/budget_ab.svg",
+      "source": [
+        "scan/lr5/budget_sensitivity_AB.json"
+      ],
+      "method": "Сохранённые значения rss A/B"
+    }
+  ]
 }
