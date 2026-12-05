@@ -1,0 +1,3284 @@
+{
+  "schema": 1,
+  "source_commit": "0ea14035c7112540cf128d7a18615c6a06dac264",
+  "description": "Exact paths; historical inputs pinned by git blob hash, current LR5 draft, plan and downloader resolved at selected checkout.",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "git_blob": "bf627ebfacaab75ac291c2a93f2811a66702d642",
+      "git_size": 420
+    },
+    {
+      "path": "3d_screenshots/README.md",
+      "git_blob": "18790d3b104480e09a63fa4415e42f5ef2ed6d0e",
+      "git_size": 7892
+    },
+    {
+      "path": "3d_screenshots/exports_msi2431/OBJ_2/01_iso_front.webp",
+      "git_blob": "143dda8ca1fbaae45a3a991db6bc67efef9a0cbe",
+      "git_size": 26424
+    },
+    {
+      "path": "3d_screenshots/exports_msi2431/OBJ_2/02_iso_reverse.webp",
+      "git_blob": "4cdcec491e7047ec62d37a327a7457237934979c",
+      "git_size": 27386
+    },
+    {
+      "path": "3d_screenshots/exports_msi2431/OBJ_2/03_front_z.webp",
+      "git_blob": "288f425b251c257cebcad01263a47c5c7e9a4101",
+      "git_size": 22202
+    },
+    {
+      "path": "3d_screenshots/exports_msi2431/OBJ_2/04_side_x.webp",
+      "git_blob": "12278e017dc3af2a05377cdd8223490f301efb16",
+      "git_size": 27226
+    },
+    {
+      "path": "3d_screenshots/exports_msi2431/OBJ_2/05_top_y.webp",
+      "git_blob": "55a7edd097212f362c11c6940cc8f0161eb0d87f",
+      "git_size": 28324
+    },
+    {
+      "path": "3d_screenshots/exports_msi2431/OBJ_2/06_wireframe_iso.webp",
+      "git_blob": "7b741386e0dfa652ac9cf8a571565173b3634042",
+      "git_size": 53204
+    },
+    {
+      "path": "3d_screenshots/exports_msi2431/README.md",
+      "git_blob": "5444f4329062ea874d7f5bd68af25bfd46fcacf9",
+      "git_size": 5666
+    },
+    {
+      "path": "3d_screenshots/exports_msi2431/STL_3/01_iso_front.webp",
+      "git_blob": "e2ec48618d9cdb7620c48a82f4a6d9901eda60a6",
+      "git_size": 24942
+    },
+    {
+      "path": "3d_screenshots/exports_msi2431/STL_3/02_iso_reverse.webp",
+      "git_blob": "b3bae93c1130969e55a744fcf46b26037d00ad82",
+      "git_size": 26668
+    },
+    {
+      "path": "3d_screenshots/exports_msi2431/STL_3/03_front_z.webp",
+      "git_blob": "212c767d63d3a08603bdbdd2927cc83bef1cd46c",
+      "git_size": 21484
+    },
+    {
+      "path": "3d_screenshots/exports_msi2431/STL_3/04_side_x.webp",
+      "git_blob": "aeff81e57be9651c7c1fcfd6bbe3d08a3ffd9e4b",
+      "git_size": 25678
+    },
+    {
+      "path": "3d_screenshots/exports_msi2431/STL_3/05_top_y.webp",
+      "git_blob": "317ff3e2eea450085d642476ca8c3e3879bea579",
+      "git_size": 26796
+    },
+    {
+      "path": "3d_screenshots/exports_msi2431/STL_3/06_wireframe_iso.webp",
+      "git_blob": "dc95c92f5337412115adc635b2317271e6ec30da",
+      "git_size": 61314
+    },
+    {
+      "path": "3d_screenshots/highres/README.md",
+      "git_blob": "32f46ce508a4ac8acf99d5d1fe6aaabff2bfec32",
+      "git_size": 10545
+    },
+    {
+      "path": "3d_screenshots/highres/crealityscan_final/01_iso.jpg",
+      "git_blob": "0dd358138aa860126464df5cfa5750661cf2ae2a",
+      "git_size": 81260
+    },
+    {
+      "path": "3d_screenshots/highres/crealityscan_final/02_plusZ.jpg",
+      "git_blob": "d6d47a23ee9d61f5ac149c6eb20db4ad4448e982",
+      "git_size": 63710
+    },
+    {
+      "path": "3d_screenshots/highres/crealityscan_final/03_plusX.jpg",
+      "git_blob": "eaadcd9a77902c41e5b1dd0c0d472925c41f9910",
+      "git_size": 90539
+    },
+    {
+      "path": "3d_screenshots/highres/crealityscan_final/04_plusY.jpg",
+      "git_blob": "abd574e25935347530e658c80e9da92d8021c9f4",
+      "git_size": 65788
+    },
+    {
+      "path": "3d_screenshots/highres/crealityscan_final/05_reverse.jpg",
+      "git_blob": "eb30aae038658650b294742b231b1c4c90a804c3",
+      "git_size": 80961
+    },
+    {
+      "path": "3d_screenshots/highres/crealityscan_final/06_edges.jpg",
+      "git_blob": "fd290dac7b9fe634def767a4ba93a77e1b284091",
+      "git_size": 132409
+    },
+    {
+      "path": "3d_screenshots/highres/obj_meshroom_306/01_iso.jpg",
+      "git_blob": "8ec4d58ab5ed7ddbae14a177a2fde6dc8a647c8e",
+      "git_size": 103020
+    },
+    {
+      "path": "3d_screenshots/highres/obj_meshroom_306/02_plusZ.jpg",
+      "git_blob": "91d926a51efaab6574c98cacba59193ff7246bad",
+      "git_size": 106228
+    },
+    {
+      "path": "3d_screenshots/highres/obj_meshroom_306/03_plusX.jpg",
+      "git_blob": "bcd7b4b46da8fca4c62c1bf3ba9c8224df3c9e50",
+      "git_size": 79521
+    },
+    {
+      "path": "3d_screenshots/highres/obj_meshroom_306/04_plusY.jpg",
+      "git_blob": "af0e28a9c35e47dc8745bfa4cd6c4131eedbcad5",
+      "git_size": 158426
+    },
+    {
+      "path": "3d_screenshots/highres/obj_meshroom_306/05_reverse.jpg",
+      "git_blob": "6623a4063524552260d802dafb7b97be3e7a459f",
+      "git_size": 105763
+    },
+    {
+      "path": "3d_screenshots/highres/obj_meshroom_306/06_edges.jpg",
+      "git_blob": "a764ebba47fa22fdf49580ee81e9fc8f1e2eaafe",
+      "git_size": 137853
+    },
+    {
+      "path": "3d_screenshots/highres/obj_meshroom_552/01_iso.jpg",
+      "git_blob": "3c2d143f9363a5f175e827dfca9f4f9c7c9f34d3",
+      "git_size": 111407
+    },
+    {
+      "path": "3d_screenshots/highres/obj_meshroom_552/02_plusZ.jpg",
+      "git_blob": "5ebbe9450b24e02fdbc7d2296dc6a16f9a9b485a",
+      "git_size": 125332
+    },
+    {
+      "path": "3d_screenshots/highres/obj_meshroom_552/03_plusX.jpg",
+      "git_blob": "002aef0dfed57506eca2577be6f437bddff71ee3",
+      "git_size": 92379
+    },
+    {
+      "path": "3d_screenshots/highres/obj_meshroom_552/04_plusY.jpg",
+      "git_blob": "dbee07dac342bbb69fa8cd480dbbb3fcc0d7efcd",
+      "git_size": 184766
+    },
+    {
+      "path": "3d_screenshots/highres/obj_meshroom_552/05_reverse.jpg",
+      "git_blob": "05804e85819d659b72e0c4a75923734500726476",
+      "git_size": 111507
+    },
+    {
+      "path": "3d_screenshots/highres/obj_meshroom_552/06_edges.jpg",
+      "git_blob": "c1ecf3d819e6f6389c55037f9f13d0af68ac95ff",
+      "git_size": 145872
+    },
+    {
+      "path": "3d_screenshots/highres/obj_meshroom_80/01_iso.jpg",
+      "git_blob": "00cf33707cfcf3e330d2f9b11ac8052796c17fda",
+      "git_size": 92179
+    },
+    {
+      "path": "3d_screenshots/highres/obj_meshroom_80/02_plusZ.jpg",
+      "git_blob": "4f249f244c7b54a5a3af763639b8efa18d1f152d",
+      "git_size": 77406
+    },
+    {
+      "path": "3d_screenshots/highres/obj_meshroom_80/03_plusX.jpg",
+      "git_blob": "747854e31f225e5b5820c87b29c52ac86f691907",
+      "git_size": 61312
+    },
+    {
+      "path": "3d_screenshots/highres/obj_meshroom_80/04_plusY.jpg",
+      "git_blob": "532bcb36fc706246d3089ec0a2a7ab46ff974550",
+      "git_size": 130412
+    },
+    {
+      "path": "3d_screenshots/highres/obj_meshroom_80/05_reverse.jpg",
+      "git_blob": "599d023ddccea9d4d3f164c8003f637390555995",
+      "git_size": 93675
+    },
+    {
+      "path": "3d_screenshots/highres/obj_meshroom_80/06_edges.jpg",
+      "git_blob": "cf7df88aa11cefd469f919493da4125eba360acb",
+      "git_size": 108373
+    },
+    {
+      "path": "3d_screenshots/highres/scan3_fused/01_iso.jpg",
+      "git_blob": "e4f56be117af5e419bf7d4b41e595509fc804db7",
+      "git_size": 52723
+    },
+    {
+      "path": "3d_screenshots/highres/scan3_fused/02_plusZ.jpg",
+      "git_blob": "062e72e3f47865103ccfc92358bce844ecd8c8a4",
+      "git_size": 63711
+    },
+    {
+      "path": "3d_screenshots/highres/scan3_fused/03_plusX.jpg",
+      "git_blob": "df26b93fc344e65ceef1ac72de84a8e1e235f1d5",
+      "git_size": 62592
+    },
+    {
+      "path": "3d_screenshots/highres/scan3_fused/04_plusY.jpg",
+      "git_blob": "2567c7e72faa02ffb0660e355172b43fff4c00b7",
+      "git_size": 54705
+    },
+    {
+      "path": "3d_screenshots/highres/scan3_fused/05_reverse.jpg",
+      "git_blob": "861805a996743aaf0b0421725ee57e17814a586d",
+      "git_size": 61859
+    },
+    {
+      "path": "3d_screenshots/highres/scan3_fused/06_edges.jpg",
+      "git_blob": "36fa6902bda0359d4cb0b58afce47d33c15d62f1",
+      "git_size": 81483
+    },
+    {
+      "path": "3d_screenshots/highres/scan3_points/01_iso.jpg",
+      "git_blob": "a9220a4b7036a40bffa0e014e66e28759a551b9b",
+      "git_size": 77546
+    },
+    {
+      "path": "3d_screenshots/highres/scan3_points/02_plusZ.jpg",
+      "git_blob": "561c0dbc7048dcb1dcfffb4073b86cf560d25b52",
+      "git_size": 74439
+    },
+    {
+      "path": "3d_screenshots/highres/scan3_points/03_plusX.jpg",
+      "git_blob": "d8c9de64e5912e5dc306f375a33b6ded7c7a4fc0",
+      "git_size": 83857
+    },
+    {
+      "path": "3d_screenshots/highres/scan3_points/04_plusY.jpg",
+      "git_blob": "867d1bf10615a23cf200aaf51eb41b44f22413df",
+      "git_size": 66313
+    },
+    {
+      "path": "3d_screenshots/highres/scan3_points/05_reverse.jpg",
+      "git_blob": "793397c707d4bbeebaf8844b928a958dec60aef6",
+      "git_size": 77998
+    },
+    {
+      "path": "3d_screenshots/highres/scan3_points/06_edges.jpg",
+      "git_blob": "076b601cfb5385bda2dff78db3f1b08ed66d47b1",
+      "git_size": 78300
+    },
+    {
+      "path": "3d_screenshots/highres/stl_final/01_iso.jpg",
+      "git_blob": "fa86f5c0d93066a000e758e8829fcf710d0c3593",
+      "git_size": 101221
+    },
+    {
+      "path": "3d_screenshots/highres/stl_final/02_plusZ.jpg",
+      "git_blob": "745dae3c22df1850b13cc223126c16b5d15779c9",
+      "git_size": 74934
+    },
+    {
+      "path": "3d_screenshots/highres/stl_final/03_plusX.jpg",
+      "git_blob": "bae18005795c6201fedc5c50ed263eefe8295fee",
+      "git_size": 104632
+    },
+    {
+      "path": "3d_screenshots/highres/stl_final/04_plusY.jpg",
+      "git_blob": "59c4a4996415a15793faaea8b37e916636fb93bc",
+      "git_size": 76519
+    },
+    {
+      "path": "3d_screenshots/highres/stl_final/05_reverse.jpg",
+      "git_blob": "6791035cf22c7621dc5c27ad372ad32eeb2e1f7e",
+      "git_size": 97485
+    },
+    {
+      "path": "3d_screenshots/highres/stl_final/06_edges.jpg",
+      "git_blob": "1401c84185195b2fd361e02d1a2caf3b18ecf8fd",
+      "git_size": 73717
+    },
+    {
+      "path": "3d_screenshots/meshlab/01_photogrammetry_mesh_view_a.jpg",
+      "git_blob": "447b4eae30459b3b8fe661ea7acfa41a9ada8cca",
+      "git_size": 309559
+    },
+    {
+      "path": "3d_screenshots/meshlab/02_photogrammetry_mesh_view_b.jpg",
+      "git_blob": "452841f806271917849087c4f23925366b6ab11c",
+      "git_size": 354164
+    },
+    {
+      "path": "3d_screenshots/meshlab/03_original_mesh_view.jpg",
+      "git_blob": "8e4411388d2733361eb6d7da692c88fb12645512",
+      "git_size": 263286
+    },
+    {
+      "path": "3d_screenshots/meshlab/04_processed_mesh_view.jpg",
+      "git_blob": "1452a2940b19d6771ccd9dfd2ceeaca0be066c66",
+      "git_size": 301124
+    },
+    {
+      "path": "3d_screenshots/meshlab/05_filter_and_mesh_view.jpg",
+      "git_blob": "6a5807ab009a294c714c131f76eb6e31d250079c",
+      "git_size": 316995
+    },
+    {
+      "path": "3d_screenshots/meshroom/01_SfM_552_frames.png",
+      "git_blob": "7df78745360b03a62c81b2cd207bc30805d9f510",
+      "git_size": 3168617
+    },
+    {
+      "path": "3d_screenshots/meshroom/02_SfM_306_frames.png",
+      "git_blob": "15f3dab92875210af48d1607d863388e3de5b2ce",
+      "git_size": 2511614
+    },
+    {
+      "path": "3d_screenshots/meshroom/03_SfM_80_photos.png",
+      "git_blob": "500d34bedebdab3f4bff9f1e7ec71d4991986a83",
+      "git_size": 1710771
+    },
+    {
+      "path": "3d_screenshots/meshroom/04_SfM_view_a.png",
+      "git_blob": "4c161ddc0a69c67dca34b2b06177f1ab41076eab",
+      "git_size": 1444818
+    },
+    {
+      "path": "3d_screenshots/meshroom/05_SfM_view_b.png",
+      "git_blob": "fe9b20637485acb0abd93f2e3746eb02d6c65d4e",
+      "git_size": 1213423
+    },
+    {
+      "path": "3d_screenshots/meshroom/06_80_photos_interface.png",
+      "git_blob": "31871065c6d3c5233cd61992f1425abe6305e9f2",
+      "git_size": 1013049
+    },
+    {
+      "path": "3d_screenshots/overview/README.md",
+      "git_blob": "05f25d5d9a53d533a4fa587f7e8494db40d7e85d",
+      "git_size": 259
+    },
+    {
+      "path": "3d_screenshots/rendered/01_scan_geometry_a.jpg",
+      "git_blob": "805be9d69633f95f9cc71b03f5fd2cf621983490",
+      "git_size": 117888
+    },
+    {
+      "path": "3d_screenshots/rendered/02_scan_geometry_regions.jpg",
+      "git_blob": "12f767240af8578436414fb373bef5a6a0df1389",
+      "git_size": 127417
+    },
+    {
+      "path": "3d_screenshots/rendered/03_STL_orthographic_projections.png",
+      "git_blob": "236e68ab8d3563cb48293781a63e393e4f4a23a7",
+      "git_size": 1248367
+    },
+    {
+      "path": "Zahvat_mehanicheskyi_creality_scan/project.obp",
+      "git_blob": "9609badc3810034890da86fe17cabda6f73a53c8",
+      "git_size": 190
+    },
+    {
+      "path": "Zahvat_mehanicheskyi_creality_scan/pyemN_IOeU_sCgn_loBB/resources.obproj",
+      "git_blob": "a925fb0a5e0bb00566a0230d7aa4bedb223789b7",
+      "git_size": 130
+    },
+    {
+      "path": "Zahvat_mehanicheskyi_creality_scan/pyemN_IOeU_sCgn_loBB/result/Mesh.ply",
+      "git_blob": "df561af0e98901b2d28f8fe1822aca0436c885d1",
+      "git_size": 133
+    },
+    {
+      "path": "Zahvat_mehanicheskyi_creality_scan/sNwYJMO_lN7NwM_MkpSIV_cTJ7Sl/resources.obscan",
+      "git_blob": "72359ccea2e28ca1e5bc867f13fe6f68abdc7cac",
+      "git_size": 133
+    },
+    {
+      "path": "Zahvat_mehanicheskyi_creality_scan/sNwYJMO_lN7NwM_MkpSIV_cTJ7Sl/result/model.ply",
+      "git_blob": "889af4779898ea299af683bd5dcb6ef857fab655",
+      "git_size": 132
+    },
+    {
+      "path": "Zahvat_mehanicheskyi_creality_scan/sNwYJMO_lN7NwM_MkpSIV_cTJ7Sl/temp/mainLOMCache.obmc",
+      "git_blob": "e2dab55249ef9b04a23d9e143225d3a025137dc6",
+      "git_size": 133
+    },
+    {
+      "path": "Zahvat_mehanicheskyi_creality_scan/sYzRRVa_798rof_dKQCoG_UehVm3/resources.obscan",
+      "git_blob": "7db891e72457a3dd8cbb2c5f11b3c710ca07cee4",
+      "git_size": 134
+    },
+    {
+      "path": "Zahvat_mehanicheskyi_creality_scan/sYzRRVa_798rof_dKQCoG_UehVm3/result/Fused.ply",
+      "git_blob": "10a7bc01c55503ac2f1dde8fc65503211ef37e17",
+      "git_size": 133
+    },
+    {
+      "path": "Zahvat_mehanicheskyi_creality_scan/sYzRRVa_798rof_dKQCoG_UehVm3/result/model.ply",
+      "git_blob": "ec704e63772940268a489dc065618cee75540d67",
+      "git_size": 132
+    },
+    {
+      "path": "Zahvat_mehanicheskyi_creality_scan/sYzRRVa_798rof_dKQCoG_UehVm3/temp/mainLOMCache.obmc",
+      "git_blob": "06df20232ed8b82d9128d761a5cd21e317f4d858",
+      "git_size": 133
+    },
+    {
+      "path": "Zahvat_mehanicheskyi_creality_scan/sbzjos5_kI8HAB_4M5BzS_oHFwJY/resources.obscan",
+      "git_blob": "7b072933809f331988a3638587409411ae09b9d9",
+      "git_size": 134
+    },
+    {
+      "path": "Zahvat_mehanicheskyi_creality_scan/sbzjos5_kI8HAB_4M5BzS_oHFwJY/result/Fused.ply",
+      "git_blob": "c826d4f4140b64c5a1bf2a52e9ecbc97e79e2154",
+      "git_size": 133
+    },
+    {
+      "path": "Zahvat_mehanicheskyi_creality_scan/sbzjos5_kI8HAB_4M5BzS_oHFwJY/result/model.ply",
+      "git_blob": "d661f3026a163240c468c4163ac3fc697d403faf",
+      "git_size": 132
+    },
+    {
+      "path": "Zahvat_mehanicheskyi_creality_scan/sbzjos5_kI8HAB_4M5BzS_oHFwJY/temp/mainLOMCache.obmc",
+      "git_blob": "666a168ed21b55f5b4f6589a536b2b0a98a0d70c",
+      "git_size": 133
+    },
+    {
+      "path": "Zahvat_mehanicheskyi_creality_scan/scanDataConfig.dat",
+      "git_blob": "604cf863d1927fb1eb3a1709667eded1df35d968",
+      "git_size": 986
+    },
+    {
+      "path": "Zahvat_mehanicheskyi_creality_scan/scanParamConfig.dat",
+      "git_blob": "eee423b11da1fcc3a13cc68d73b1baa589dcfd4b",
+      "git_size": 2461
+    },
+    {
+      "path": "Zahvat_mehanicheskyi_creality_scan/slU8j1N_zk3egL_Iowq0G_Piu9q4/resources.obscan",
+      "git_blob": "58d1f15c88c060e3ccf8b57a3a67c7cf7df5f99d",
+      "git_size": 134
+    },
+    {
+      "path": "Zahvat_mehanicheskyi_creality_scan/slU8j1N_zk3egL_Iowq0G_Piu9q4/result/Fused.ply",
+      "git_blob": "1929248ce71d43cbccbe3a9872929fd6bbd6d221",
+      "git_size": 133
+    },
+    {
+      "path": "Zahvat_mehanicheskyi_creality_scan/slU8j1N_zk3egL_Iowq0G_Piu9q4/result/model.ply",
+      "git_blob": "1afef74f3149fc54f3e61bb89715104ef1828b2a",
+      "git_size": 132
+    },
+    {
+      "path": "Zahvat_mehanicheskyi_creality_scan/slU8j1N_zk3egL_Iowq0G_Piu9q4/temp/mainLOMCache.obmc",
+      "git_blob": "146d74ba5c49fb638dea24ff0d3638ea38571635",
+      "git_size": 133
+    },
+    {
+      "path": "Zahvat_mehanicheskyi_creality_scan/thumbnail.png",
+      "git_blob": "3022384cb3fc6fd039a5b3adfd48bd1fa09bcf6c",
+      "git_size": 16019
+    },
+    {
+      "path": "audit/LR1-3_2026-12-02.md",
+      "git_blob": "64c10790d7eae003646a32ce2e1133076e56b1db",
+      "git_size": 7041
+    },
+    {
+      "path": "audit/LR1-3_final_review.md",
+      "git_blob": "529ed080740f2a065439df0238f504e999efe803",
+      "git_size": 8148
+    },
+    {
+      "path": "audit/LR1-3_report_completeness.md",
+      "git_blob": "ae0ad62535b28e0701d02f533a3c3bc4d2d4f285",
+      "git_size": 8902
+    },
+    {
+      "path": "audit/LR1-3_teacher_agreement.md",
+      "git_blob": "246921ae80d4b5dffc304dbc9be2ae54f6ff45c6",
+      "git_size": 3342
+    },
+    {
+      "path": "audit/LR4_acceptance_checklist.md",
+      "git_blob": "fc8fff904a24c6b5005e5e1a109daa5d0d0dd7e9",
+      "git_size": 5885
+    },
+    {
+      "path": "audit/LR4_completeness.md",
+      "git_blob": "34f95b6bb8cd98e668b313f3bf494e6c6f0169a2",
+      "git_size": 8592
+    },
+    {
+      "path": "audit/LR4_participant_confirmations.md",
+      "git_blob": "4b8bafdce99083258a556a66db1bae1f2611a59d",
+      "git_size": 2561
+    },
+    {
+      "path": "audit/LR4_teacher_agreement.md",
+      "git_blob": "901dca49402592bd4435512db8e82bf353c178ed",
+      "git_size": 2487
+    },
+    {
+      "path": "lr3_smooth_decimate.py",
+      "git_blob": "74d5f6c27652da8a8d9269c6c58bbb8fe28ecf13",
+      "git_size": 12843
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image1.jpg",
+      "git_blob": "4895dbf4f079bb306608286ffe7aa5604b1443d1",
+      "git_size": 174079
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image10.jpeg",
+      "git_blob": "a958a1570c25a2002bd8722aee86b975c9a5394b",
+      "git_size": 353982
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image11.jpeg",
+      "git_blob": "cf8e0d45e5e26f2d6ca3d0b551bafa7e6b139fd5",
+      "git_size": 348450
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image12.png",
+      "git_blob": "7a13f94841a04afba373a4d4f202c95f199a5a3d",
+      "git_size": 590420
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image13.png",
+      "git_blob": "236e68ab8d3563cb48293781a63e393e4f4a23a7",
+      "git_size": 1248367
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image14.png",
+      "git_blob": "80527a2e0124e716effe6b71631cda21e2d9234f",
+      "git_size": 668782
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image15.jpeg",
+      "git_blob": "63f51272154001bdac4853aa7673eafe8d342f46",
+      "git_size": 336299
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image16.jpeg",
+      "git_blob": "1b7cd61f30557abb5217e46ef2978561ec42f10c",
+      "git_size": 358558
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image17.jpeg",
+      "git_blob": "0e6e4e8b2b6d668937eb955f493e5f111b7b5323",
+      "git_size": 357833
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image18.jpeg",
+      "git_blob": "412187772b3e1a1e9d5b50d80b00231b8717c744",
+      "git_size": 325390
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image2.jpg",
+      "git_blob": "6336b26901671e1bff044130e2809bb035f460da",
+      "git_size": 675192
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image3.jpg",
+      "git_blob": "c495fb3540f7d6cb9e3eff82ee48a9d5ba745b14",
+      "git_size": 627146
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image4.jpg",
+      "git_blob": "7fc87e818494dec31849c5babc5b201f0ecaa148",
+      "git_size": 656820
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image5.jpg",
+      "git_blob": "477285bb7935a453404e67be4067514a25154284",
+      "git_size": 621484
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image6.jpg",
+      "git_blob": "bad1c8d611e7e07efb46a75dd601316f5c0cbf6c",
+      "git_size": 156992
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image7.jpeg",
+      "git_blob": "1254d7c2586d55999e3552efcec58b25c3b3f86e",
+      "git_size": 565227
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image8.jpeg",
+      "git_blob": "9694d970c87dc0e0ecd42929a6281c25cdcccdc7",
+      "git_size": 527661
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image9.jpeg",
+      "git_blob": "90cab9e0ffb5e13bd1f3f3f029d462d756f3631e",
+      "git_size": 371148
+    },
+    {
+      "path": "md_assets/ЛР2_Воротилов/media/image1.jpg",
+      "git_blob": "97bade27aafee68044d0ce2444064f11fb62028a",
+      "git_size": 814747
+    },
+    {
+      "path": "md_assets/ЛР2_Воротилов/media/image10.png",
+      "git_blob": "31871065c6d3c5233cd61992f1425abe6305e9f2",
+      "git_size": 1013049
+    },
+    {
+      "path": "md_assets/ЛР2_Воротилов/media/image11.png",
+      "git_blob": "ca331dcd5f271c9dae8d439a3a5adf847f7fb234",
+      "git_size": 339340
+    },
+    {
+      "path": "md_assets/ЛР2_Воротилов/media/image2.jpg",
+      "git_blob": "f0a6d6c05743aac8319191caa599afb779b5d8a0",
+      "git_size": 50873
+    },
+    {
+      "path": "md_assets/ЛР2_Воротилов/media/image3.jpg",
+      "git_blob": "bdd2c750c9129b491525725b83a5c5686a95a4cb",
+      "git_size": 137402
+    },
+    {
+      "path": "md_assets/ЛР2_Воротилов/media/image4.jpg",
+      "git_blob": "447b4eae30459b3b8fe661ea7acfa41a9ada8cca",
+      "git_size": 309559
+    },
+    {
+      "path": "md_assets/ЛР2_Воротилов/media/image5.jpg",
+      "git_blob": "452841f806271917849087c4f23925366b6ab11c",
+      "git_size": 354164
+    },
+    {
+      "path": "md_assets/ЛР2_Воротилов/media/image6.jpg",
+      "git_blob": "abb85c47a2edd5f603adb717710412619fcabe46",
+      "git_size": 660680
+    },
+    {
+      "path": "md_assets/ЛР2_Воротилов/media/image7.jpg",
+      "git_blob": "31eaae38aa275ba5afc3b5e39924480a07f5aa72",
+      "git_size": 155165
+    },
+    {
+      "path": "md_assets/ЛР2_Воротилов/media/image8.png",
+      "git_blob": "4c161ddc0a69c67dca34b2b06177f1ab41076eab",
+      "git_size": 1444818
+    },
+    {
+      "path": "md_assets/ЛР2_Воротилов/media/image9.png",
+      "git_blob": "fe9b20637485acb0abd93f2e3746eb02d6c65d4e",
+      "git_size": 1213423
+    },
+    {
+      "path": "md_assets/ЛР3_Воротилов/media/image1.jpg",
+      "git_blob": "8e4411388d2733361eb6d7da692c88fb12645512",
+      "git_size": 263286
+    },
+    {
+      "path": "md_assets/ЛР3_Воротилов/media/image10.jpg",
+      "git_blob": "e8293dda7f4a8b4d38a79d069b1b858badaa19a1",
+      "git_size": 166657
+    },
+    {
+      "path": "md_assets/ЛР3_Воротилов/media/image11.jpg",
+      "git_blob": "805be9d69633f95f9cc71b03f5fd2cf621983490",
+      "git_size": 117888
+    },
+    {
+      "path": "md_assets/ЛР3_Воротилов/media/image12.jpg",
+      "git_blob": "12f767240af8578436414fb373bef5a6a0df1389",
+      "git_size": 127417
+    },
+    {
+      "path": "md_assets/ЛР3_Воротилов/media/image13.jpg",
+      "git_blob": "911c4aa5ac3c3cf64e683fb224ba749c405810fd",
+      "git_size": 85958
+    },
+    {
+      "path": "md_assets/ЛР3_Воротилов/media/image14.jpg",
+      "git_blob": "b42feb5be22a30809464863218d1142e661b0d81",
+      "git_size": 222957
+    },
+    {
+      "path": "md_assets/ЛР3_Воротилов/media/image15.jpg",
+      "git_blob": "701b45a70f6562defa1dc50719e1fdabc5d9e940",
+      "git_size": 406435
+    },
+    {
+      "path": "md_assets/ЛР3_Воротилов/media/image16.jpg",
+      "git_blob": "0a6f21f08d837aba000c4f24cde877a69f97b1df",
+      "git_size": 406645
+    },
+    {
+      "path": "md_assets/ЛР3_Воротилов/media/image17.jpg",
+      "git_blob": "dd7f2fd2f1a5dbf8114c45978cfb10404401073d",
+      "git_size": 410171
+    },
+    {
+      "path": "md_assets/ЛР3_Воротилов/media/image2.png",
+      "git_blob": "6e0b9d97422fc1d388be3d6ab85035fc375c804b",
+      "git_size": 29105
+    },
+    {
+      "path": "md_assets/ЛР3_Воротилов/media/image3.jpg",
+      "git_blob": "1452a2940b19d6771ccd9dfd2ceeaca0be066c66",
+      "git_size": 301124
+    },
+    {
+      "path": "md_assets/ЛР3_Воротилов/media/image4.jpg",
+      "git_blob": "e0ee4f634d3c987cfef49cbaac1c5433984199c8",
+      "git_size": 66923
+    },
+    {
+      "path": "md_assets/ЛР3_Воротилов/media/image5.png",
+      "git_blob": "236e68ab8d3563cb48293781a63e393e4f4a23a7",
+      "git_size": 1248367
+    },
+    {
+      "path": "md_assets/ЛР3_Воротилов/media/image6.jpg",
+      "git_blob": "bafdee20fff2683118669071149d0ead783c66b1",
+      "git_size": 107634
+    },
+    {
+      "path": "md_assets/ЛР3_Воротилов/media/image7.jpg",
+      "git_blob": "6a5807ab009a294c714c131f76eb6e31d250079c",
+      "git_size": 316995
+    },
+    {
+      "path": "md_assets/ЛР3_Воротилов/media/image8.jpg",
+      "git_blob": "87929f9ba7c6735ec3d1a6513b6631a5736d6a42",
+      "git_size": 106172
+    },
+    {
+      "path": "md_assets/ЛР3_Воротилов/media/image9.png",
+      "git_blob": "6c16b90677768f2962241b1745a6312b73b015c9",
+      "git_size": 79232
+    },
+    {
+      "path": "md_assets/МУ_ЛР_01_Анализ_объекта/media/image1.png",
+      "git_blob": "c567719c6daa6b244da594e39757de983a4a257e",
+      "git_size": 69546
+    },
+    {
+      "path": "md_assets/МУ_ЛР_01_Анализ_объекта/media/image2.png",
+      "git_blob": "1fede34311061e6045e39d88bf308ebbf42462d7",
+      "git_size": 202380
+    },
+    {
+      "path": "md_assets/МУ_ЛР_02_Фотограмметрия/media/image1.jpg",
+      "git_blob": "1768a597412107c02cfd7d71a0016a2155794335",
+      "git_size": 590163
+    },
+    {
+      "path": "md_assets/МУ_ЛР_02_Фотограмметрия/media/image2.png",
+      "git_blob": "52195fee0fb3c37eb6c3af87027059175e54804c",
+      "git_size": 198692
+    },
+    {
+      "path": "md_assets/МУ_ЛР_03_Обработка_скана/media/image1.png",
+      "git_blob": "2df75b6558da8d59642b23e797049a58a1f99ee8",
+      "git_size": 418228
+    },
+    {
+      "path": "md_assets/МУ_ЛР_03_Обработка_скана/media/image2.png",
+      "git_blob": "67d2fdff3e46bb5e900a9084c961825e1952928c",
+      "git_size": 336470
+    },
+    {
+      "path": "md_assets/МУ_лабораторная_1/media/0a9150b6a8190deed26e79f75dfcda112d91febc.png",
+      "git_blob": "daaf423cc713b02ebab54b5e86203f78f5761560",
+      "git_size": 111370
+    },
+    {
+      "path": "md_assets/МУ_лабораторная_1/media/13b7b301f01b7c5a6f42ddb5b773d7ffc15ca10e.png",
+      "git_blob": "64cc2da0632e989acb71675c2c0528fd78240fb7",
+      "git_size": 51211
+    },
+    {
+      "path": "md_assets/МУ_лабораторная_2/media/689252bf35827ee30462c48b5af9dce7a8e14840.png",
+      "git_blob": "fca60053fb6e2d2f686bb3c6c03d04d82f3197c6",
+      "git_size": 108961
+    },
+    {
+      "path": "md_assets/МУ_лабораторная_2/media/8db7574fca82931534915d6fea9d646f4a6646f4.png",
+      "git_blob": "2f8b0ba79ac3ca4e12e83f8f749e565cc0d03a51",
+      "git_size": 96288
+    },
+    {
+      "path": "md_assets/МУ_лабораторная_2/media/e997c1088932419d9cbb1c0295e189977a5c6d2e.png",
+      "git_blob": "d64f00f146ad31069e954bbfcb752436f836e0d0",
+      "git_size": 96727
+    },
+    {
+      "path": "md_assets/МУ_лабораторная_3/media/0f7763da75d0fca333a10bb2f43fa1a66287aa8b.png",
+      "git_blob": "18f02317aecf26421abb748d992291e96226c0c5",
+      "git_size": 89827
+    },
+    {
+      "path": "md_assets/МУ_лабораторная_3/media/ff6781a6e10ea7a9ad93c61cdb825eeb71105f98.png",
+      "git_blob": "f7d02eb67c4ce5a372ce8a9ebaf92d0bf0ba8b5f",
+      "git_size": 136109
+    },
+    {
+      "path": "md_assets/МУ_лабораторная_4/media/1a2ba95aafb423ee0124301f737027b4b5f6b6f1.png",
+      "git_blob": "55bafc5a70a1f6a2f5b72a102b976af6224b1489",
+      "git_size": 98367
+    },
+    {
+      "path": "md_assets/МУ_лабораторная_4/media/a2f04211ed307da643b0b48b18db2c1a2d22426f.png",
+      "git_blob": "529e231b6d8e8af17a3f0913f171eff5abb72981",
+      "git_size": 67292
+    },
+    {
+      "path": "md_assets/МУ_лабораторная_5/media/01068c0996c663e98a82bb058d79ad33ba3cdee4.png",
+      "git_blob": "875d7de7c7896128888f2bbf21e6b5afbbaad2d1",
+      "git_size": 66758
+    },
+    {
+      "path": "md_assets/МУ_лабораторная_5/media/726e720588d86a2b535cd154e873bd9d4c7752a2.png",
+      "git_blob": "9f60623b18a539f165213efadd0fa41d86868d7c",
+      "git_size": 7731
+    },
+    {
+      "path": "md_assets/МУ_лабораторная_5/media/a0d4ff5a5e8d4ca14c12672f77a73e4f0c7054c2.png",
+      "git_blob": "cbe78a7d0fa9c3580d917337994d6c15a926a6fe",
+      "git_size": 88369
+    },
+    {
+      "path": "md_assets/МУ_лекция_1/media/04486116f26028811cea9b470fe8962c7727d9d9.png",
+      "git_blob": "daab46a3fce491b903f0bb2758be854d2c6f0ad6",
+      "git_size": 147118
+    },
+    {
+      "path": "md_assets/МУ_лекция_1/media/0e3311bf8ec56a6e1d758c9ea7ab5a9a575366ee.png",
+      "git_blob": "bdcc4e1cec981567525501d4f2a2473408f87df6",
+      "git_size": 16056
+    },
+    {
+      "path": "md_assets/МУ_лекция_1/media/14623fffe01f53d2a537ed85b46732e24a8a5c2e.png",
+      "git_blob": "2cb5a371a3c1dff28a7e999d59c5c1aa0baf306f",
+      "git_size": 71871
+    },
+    {
+      "path": "md_assets/МУ_лекция_1/media/1785d4a7b99188286a253a2e4a592ea73068a619.png",
+      "git_blob": "98362458f00745c03cad7d71be142cc571e14c3f",
+      "git_size": 8868
+    },
+    {
+      "path": "md_assets/МУ_лекция_1/media/508d496f787bf179035192e8e2773da39613992d.png",
+      "git_blob": "5b81f78e667b31c78fdb06227117f0886f3c918e",
+      "git_size": 89780
+    },
+    {
+      "path": "md_assets/МУ_лекция_1/media/69ec8077b1b0eca479818035226556fb833fe30f.png",
+      "git_blob": "eadca9a0764ae509050fb56175f196b0b191359f",
+      "git_size": 8448
+    },
+    {
+      "path": "md_assets/МУ_лекция_1/media/74d2d7e1e0fc0a5aeec96c2ec8d82da7fffbf6c9.png",
+      "git_blob": "c937c11461981aaf7d6c76b1b74a4a7fa2995c51",
+      "git_size": 155575
+    },
+    {
+      "path": "md_assets/МУ_лекция_1/media/7996f16885c244fea79a04663730c2725a0d4300.png",
+      "git_blob": "633fe3c12ae60a6c168107740a2f8c86561b3455",
+      "git_size": 105628
+    },
+    {
+      "path": "md_assets/МУ_лекция_1/media/7e9de67f3262a10abf3cff4dab0bc250912b4c6f.png",
+      "git_blob": "2dc3ccc91a6cf8529a4311ab84aa06c6a7e6c36b",
+      "git_size": 6539
+    },
+    {
+      "path": "md_assets/МУ_лекция_1/media/88511416aff9bbefcdb5c8201276f163ab874951.png",
+      "git_blob": "928cd9acad92b2f040ecb9c47a57cc7b0458a459",
+      "git_size": 8080
+    },
+    {
+      "path": "md_assets/МУ_лекция_1/media/8bcdeaf9687b0f9fbb5df8fcce1e08eb069d1df5.png",
+      "git_blob": "e3a883fbd8d37cb816d52f5acf88dfaed386cb31",
+      "git_size": 11243
+    },
+    {
+      "path": "md_assets/МУ_лекция_1/media/ad0c5cb91743a2931c65f9422e645780730796f2.png",
+      "git_blob": "a996a69d6088c046f7b302763758fd9f23da9f8f",
+      "git_size": 8267
+    },
+    {
+      "path": "md_assets/МУ_лекция_1/media/b5dbffd7263194c1aa603e00d6e0eef318983fd1.png",
+      "git_blob": "f8af85db58e02652c5e335876fd5aa3e7f0fcad2",
+      "git_size": 6185
+    },
+    {
+      "path": "md_assets/МУ_лекция_1/media/c7d0d2ee4e0288083f62e339d46797612025ad5c.png",
+      "git_blob": "81f60f2500cb9642c7860f8832d97dcaa7832367",
+      "git_size": 120452
+    },
+    {
+      "path": "md_assets/МУ_лекция_1/media/dac2a61763cd6f1d27f54bfce5dff118e4e766ef.png",
+      "git_blob": "16f84c77b5260efee4e794c63bbd4078f9f67128",
+      "git_size": 143531
+    },
+    {
+      "path": "md_assets/МУ_лекция_1/media/e3588dc93fa6ae824e42a5a1e5f3ff6aaa7f7d36.png",
+      "git_blob": "c64af7287cc7c2140fe8efaf653014da4fbd9dfd",
+      "git_size": 115722
+    },
+    {
+      "path": "md_assets/МУ_лекция_1/media/f5c856e42124925e7075a0adce6df51b4e56addc.png",
+      "git_blob": "ab1ed0636fccc867e2be68bd0304945284a40a8c",
+      "git_size": 7033
+    },
+    {
+      "path": "md_assets/МУ_лекция_1/media/f69a92e4826fb5c740a979a149e7bddb6b10c401.png",
+      "git_blob": "e7f42b40a36b5a4c13e28bc20038e8862be9ada4",
+      "git_size": 5770
+    },
+    {
+      "path": "md_assets/МУ_лекция_1/media/f702236614e5e17e20dd38d4242208b06bf29079.png",
+      "git_blob": "c5a598af6ae526421cbb18a8e508fb425547f1f3",
+      "git_size": 114259
+    },
+    {
+      "path": "md_assets/МУ_лекция_1/media/fdd28eaea184a8a635c694508166b11cc99cf48a.png",
+      "git_blob": "d22c32ff7f3ecf420c10bb6537f631e934fe5c8e",
+      "git_size": 8135
+    },
+    {
+      "path": "md_assets/МУ_лекция_2/media/0bb60659e7156099ae88e8712590021e205f92e5.png",
+      "git_blob": "57195c6c90b7403762701bcaef98d7d4dc241c32",
+      "git_size": 62292
+    },
+    {
+      "path": "md_assets/МУ_лекция_2/media/1380d5592b8053514f5a5430c49da664a7e719a7.png",
+      "git_blob": "8a0956d4acafbcf93f3c3e55fbc8595057c5b7f8",
+      "git_size": 17674
+    },
+    {
+      "path": "md_assets/МУ_лекция_2/media/1785d4a7b99188286a253a2e4a592ea73068a619.png",
+      "git_blob": "98362458f00745c03cad7d71be142cc571e14c3f",
+      "git_size": 8868
+    },
+    {
+      "path": "md_assets/МУ_лекция_2/media/18b2b24bfaa7e0941a63181355aeebedc17b8a96.png",
+      "git_blob": "a254b6ddef8d307c5c9012a48a51a43bfed592f8",
+      "git_size": 68927
+    },
+    {
+      "path": "md_assets/МУ_лекция_2/media/2a25352c4b29f534935259bff43f26f5553e4708.png",
+      "git_blob": "a9508b8773a7d217a79a43828e58b6497adce8a4",
+      "git_size": 9037
+    },
+    {
+      "path": "md_assets/МУ_лекция_2/media/3be41dba9b376151e5bf8117a5c6a0fa984a2af3.png",
+      "git_blob": "e6101b1a64e0a6248df7d09eba2874889cd3e443",
+      "git_size": 128214
+    },
+    {
+      "path": "md_assets/МУ_лекция_2/media/53b85db78d27a0536ed49bd48da573c0d59a6db8.png",
+      "git_blob": "07abcc0b5a0e34dda5a14ea82c81de6e54a282f1",
+      "git_size": 100854
+    },
+    {
+      "path": "md_assets/МУ_лекция_2/media/5b52b914dda8bcd284ddaaa2e7b92b2c3b5ab9c0.png",
+      "git_blob": "fce9594c317cb626cfc9f336db68bc2d1af18356",
+      "git_size": 6197
+    },
+    {
+      "path": "md_assets/МУ_лекция_2/media/913e2416ef2ea95f732c9bb12c0c7c30b578730c.png",
+      "git_blob": "5bb111c8d397f23c59b205ec27d62c1848bfe750",
+      "git_size": 137670
+    },
+    {
+      "path": "md_assets/МУ_лекция_2/media/97e9765b6b84f388f9925279b9b6b727b75d68ad.png",
+      "git_blob": "d666f837c59d0de50e0650848ccc6ed36c353560",
+      "git_size": 133554
+    },
+    {
+      "path": "md_assets/МУ_лекция_2/media/a2bc98774ac1ad3e4fa9bb4f6b250a7ad28faa79.png",
+      "git_blob": "a32523240ee36e9fd234f1dbec278d04ea3628c9",
+      "git_size": 19720
+    },
+    {
+      "path": "md_assets/МУ_лекция_2/media/a63ae14f37aece85143681c33e9e83c0db2ab0eb.png",
+      "git_blob": "8201ba2829166a89d275fc8f19433ae624df314a",
+      "git_size": 119209
+    },
+    {
+      "path": "md_assets/МУ_лекция_2/media/aedba5af0fca78ae74cabc6e5363a1dc9a7dc0c5.png",
+      "git_blob": "ad1cb85dd44bf745ad1ee5acd6710d9b053bc55d",
+      "git_size": 113639
+    },
+    {
+      "path": "md_assets/МУ_лекция_2/media/b78072ad2f4ac4b39d7c1d5cacba571acedd2e56.png",
+      "git_blob": "bf5d77f45508b0f979bd8a9ba0d5bb424d6ed2dc",
+      "git_size": 76011
+    },
+    {
+      "path": "md_assets/МУ_лекция_2/media/c580089e7a5ee75f0d462b62126227e354cd223f.png",
+      "git_blob": "1ed3e8724619f26897346333abc54d0c04549098",
+      "git_size": 9392
+    },
+    {
+      "path": "md_assets/МУ_лекция_2/media/dfbe9482f5a5fe0c044c3280c84a39a349325c92.png",
+      "git_blob": "d38c6eac31a117290c627dfd9ea0f93ee2a73b8f",
+      "git_size": 4907
+    },
+    {
+      "path": "md_assets/МУ_лекция_2/media/e1128960df77803d1b8f43d7ba51822be37893a8.png",
+      "git_blob": "73c4f5e2e2e58054a25f6dcaa542e66cdba75cec",
+      "git_size": 8111
+    },
+    {
+      "path": "md_assets/МУ_лекция_2/media/ed6ec259ef590b31f235832f983a82e489acf261.png",
+      "git_blob": "9d7eefe010759a8c269cfb7006e17d6077e5f345",
+      "git_size": 11191
+    },
+    {
+      "path": "md_assets/МУ_лекция_2/media/f5c856e42124925e7075a0adce6df51b4e56addc.png",
+      "git_blob": "ab1ed0636fccc867e2be68bd0304945284a40a8c",
+      "git_size": 7033
+    },
+    {
+      "path": "md_assets/МУ_лекция_3/media/0e15a92aeeb4ec971a65f53494493e9734e0d29f.png",
+      "git_blob": "8bdbcf332e5e422e8726f071c6b8f646082b2bd0",
+      "git_size": 81861
+    },
+    {
+      "path": "md_assets/МУ_лекция_3/media/19b33b83a03e6160fd572bedf31e6c294d4329bb.png",
+      "git_blob": "82c7c2201803d3154f07452658881735f3bf284f",
+      "git_size": 36675
+    },
+    {
+      "path": "md_assets/МУ_лекция_3/media/38293443c1173a15724c7cc41dd288637db30e2f.png",
+      "git_blob": "cfb39dac0ed8de8be1f3ab932d69abb39797bc4b",
+      "git_size": 124249
+    },
+    {
+      "path": "md_assets/МУ_лекция_3/media/4060e213580cfa680cf9e33a82c31ec3e20d7f94.png",
+      "git_blob": "10a465287c2f20e33d647fdbe2ade81cd05cfebb",
+      "git_size": 137852
+    },
+    {
+      "path": "md_assets/МУ_лекция_3/media/42ce90d4df4d4b26ce3ec00100343240e0eed8c4.png",
+      "git_blob": "8e01dc7a528be9e9928ff6e95f3ffd49e89e68c6",
+      "git_size": 102438
+    },
+    {
+      "path": "md_assets/МУ_лекция_3/media/5b48d07a2cef885f30a98c9128eecc27f7b35db4.png",
+      "git_blob": "cbc71c23ad82a299caa8f02a4de155f54d3d503a",
+      "git_size": 162783
+    },
+    {
+      "path": "md_assets/МУ_лекция_3/media/6ea31563af2cd50056a7ec70bd967242d6fe3745.png",
+      "git_blob": "1076810c35f9452e295a700890ae8d0a2e0eabe1",
+      "git_size": 91043
+    },
+    {
+      "path": "md_assets/МУ_лекция_3/media/8262f182093a6e56622a1dfbfb4434c27daa2d97.png",
+      "git_blob": "0f7c7e9d736d4fef75b90b70f39c0d06c9fbdb57",
+      "git_size": 152208
+    },
+    {
+      "path": "md_assets/МУ_лекция_3/media/94d8c913ef675f8f45b383c73227ce93c4044e2c.png",
+      "git_blob": "e76cc61a383e97cdeba55ec2a246ae2d15a599d9",
+      "git_size": 137660
+    },
+    {
+      "path": "md_assets/МУ_лекция_3/media/a4088383cd40d5f7633b3ee87ba7f5356f512f3d.png",
+      "git_blob": "6a0b268d7cde516bc174d247822ff2d2f9fd136a",
+      "git_size": 138634
+    },
+    {
+      "path": "md_assets/МУ_лекция_3/media/b9226b06c3e65f2db94658d40fc738124761d113.png",
+      "git_blob": "7d87913ada1d340665a757c2df4e0236e8962a24",
+      "git_size": 5864
+    },
+    {
+      "path": "md_assets/МУ_лекция_3/media/e37aec2de82dde41bac1ab295f92c17be37a6177.png",
+      "git_blob": "7a05b6d2e6c246248225bff4bbb4ed40967a72d5",
+      "git_size": 10035
+    },
+    {
+      "path": "md_assets/МУ_лекция_3/media/e9bcc5970b37e4cc97410fc4a38c85c11ae543db.png",
+      "git_blob": "15eff4c742919d0e9e7873fcef5e186d4bb265c4",
+      "git_size": 10373
+    },
+    {
+      "path": "md_assets/МУ_лекция_3/media/f2af3aa2e033966398d6085eff06d40f56e541f1.png",
+      "git_blob": "6cda67cfc18058c4630efedde0f0b69be9c8183f",
+      "git_size": 10825
+    },
+    {
+      "path": "photogrammetry/README.md",
+      "git_blob": "dc134c131ebdd3033536f3382656b49322ccce84",
+      "git_size": 38469
+    },
+    {
+      "path": "photogrammetry/lr3_visual_comparison/README.md",
+      "git_blob": "b7cfb696dd5d3cbe82eaf362f1852a15c3200830",
+      "git_size": 5171
+    },
+    {
+      "path": "photogrammetry/lr3_visual_comparison/comparison_metrics.json",
+      "git_blob": "bf2189b6ae18e40a41161c209b2715263b279dbe",
+      "git_size": 4201
+    },
+    {
+      "path": "photogrammetry/lr3_visual_comparison/model_2_lower.png",
+      "git_blob": "a01412bfbdaf87301aaf54c339cf5538e17b0e75",
+      "git_size": 1182678
+    },
+    {
+      "path": "photogrammetry/lr3_visual_comparison/model_2_overview.png",
+      "git_blob": "011a8b0089855611ba07e20000fb1758534bf39a",
+      "git_size": 1043358
+    },
+    {
+      "path": "photogrammetry/lr3_visual_comparison/model_2_upper.png",
+      "git_blob": "103fdaeeb15f08b0a43014aa5164a48c71de47ce",
+      "git_size": 1175290
+    },
+    {
+      "path": "photogrammetry/lr3_visual_comparison/model_2_wire.png",
+      "git_blob": "15e252a1af3d8995d7b3f3ab7a5b01d4f5389894",
+      "git_size": 1713251
+    },
+    {
+      "path": "photogrammetry/lr3_visual_comparison/model_3_lower.png",
+      "git_blob": "c2ecb240dfc2148d2d506e9de02577cd50f1e6c7",
+      "git_size": 1068461
+    },
+    {
+      "path": "photogrammetry/lr3_visual_comparison/model_3_overview.png",
+      "git_blob": "807160dbd88da795d4348c4faec5df2fa15243ee",
+      "git_size": 863422
+    },
+    {
+      "path": "photogrammetry/lr3_visual_comparison/model_3_upper.png",
+      "git_blob": "958c3bf062010988030f2289c93dab947e3c7c09",
+      "git_size": 907403
+    },
+    {
+      "path": "photogrammetry/lr3_visual_comparison/model_3_wire.png",
+      "git_blob": "573e3966507f8ced3b49d22c1a4b20f1d3d2eee3",
+      "git_size": 1373091
+    },
+    {
+      "path": "photogrammetry/lr3_visual_comparison/vertex_fraction.svg",
+      "git_blob": "7fd884c8b68ce8382041cbb7573ee35ef1602697",
+      "git_size": 2983
+    },
+    {
+      "path": "photogrammetry/lr3_visual_comparison/vertex_max.svg",
+      "git_blob": "daa1fd6ee8dd0d7591939583e360fad67776f4e3",
+      "git_size": 2575
+    },
+    {
+      "path": "photogrammetry/lr3_visual_comparison/vertex_rms_p95.svg",
+      "git_blob": "6717d04417f08c0c322c45c9dbcf6ded99ad0d51",
+      "git_size": 3666
+    },
+    {
+      "path": "photogrammetry/Анализ_SfM_трёх_моделей.md",
+      "git_blob": "6149761657bc2c88139cfa7ec5d35ba93f6e1cfb",
+      "git_size": 14736
+    },
+    {
+      "path": "photogrammetry/ИСТОРИЯ_ОБРАБОТКИ_ДАТАСЕТОВ.md",
+      "git_blob": "b1b8c92e315596f7d84efe7b04f7444a2a836f55",
+      "git_size": 69459
+    },
+    {
+      "path": "photogrammetry/модель 1/fc48b706f223541cfea646812fdc4c1060a83e33/fc48b706f223541cfea646812fdc4c1060a83e33/bundle_adjustment.csv",
+      "git_blob": "b335b03ed1188b9fa5332e940c30cfd1a30a821c",
+      "git_size": 6893
+    },
+    {
+      "path": "photogrammetry/модель 1/fc48b706f223541cfea646812fdc4c1060a83e33/fc48b706f223541cfea646812fdc4c1060a83e33/cameras.sfm",
+      "git_blob": "d1d1451a298f24cfaa07597fb1d9a182cecfd865",
+      "git_size": 765389
+    },
+    {
+      "path": "photogrammetry/модель 1/fc48b706f223541cfea646812fdc4c1060a83e33/fc48b706f223541cfea646812fdc4c1060a83e33/cloud_and_poses.abc",
+      "git_blob": "0cd87fad792b5216f88d52d5408e7945af7a221e",
+      "git_size": 7401073
+    },
+    {
+      "path": "photogrammetry/модель 1/fc48b706f223541cfea646812fdc4c1060a83e33/fc48b706f223541cfea646812fdc4c1060a83e33/intrinsics_history.csv",
+      "git_blob": "eff6b9855fa9909d2e758e54063aec17a415057d",
+      "git_size": 1206
+    },
+    {
+      "path": "photogrammetry/модель 1/fc48b706f223541cfea646812fdc4c1060a83e33/fc48b706f223541cfea646812fdc4c1060a83e33/log",
+      "git_blob": "069ce18d0a1404bf899c82354efcddcd48cefef8",
+      "git_size": 212065
+    },
+    {
+      "path": "photogrammetry/модель 1/fc48b706f223541cfea646812fdc4c1060a83e33/fc48b706f223541cfea646812fdc4c1060a83e33/residuals_histogram.svg",
+      "git_blob": "1428bffa38505a0ba963ce0b6997325beeea96a1",
+      "git_size": 14938
+    },
+    {
+      "path": "photogrammetry/модель 1/fc48b706f223541cfea646812fdc4c1060a83e33/fc48b706f223541cfea646812fdc4c1060a83e33/sfm.abc",
+      "git_blob": "48c9b15ca6eee54dd4e428c537f952899c2bd0f9",
+      "git_size": 20995231
+    },
+    {
+      "path": "photogrammetry/модель 1/fc48b706f223541cfea646812fdc4c1060a83e33/fc48b706f223541cfea646812fdc4c1060a83e33/sfm_log.html",
+      "git_blob": "09224a3822f6e679027a0f86ac2e697f298a9967",
+      "git_size": 166774
+    },
+    {
+      "path": "photogrammetry/модель 1/fc48b706f223541cfea646812fdc4c1060a83e33/fc48b706f223541cfea646812fdc4c1060a83e33/sfm_report.html",
+      "git_blob": "cfd38e7c8c9c16714bfc54d97c449700be99fddd",
+      "git_size": 68025
+    },
+    {
+      "path": "photogrammetry/модель 1/fc48b706f223541cfea646812fdc4c1060a83e33/fc48b706f223541cfea646812fdc4c1060a83e33/statistics",
+      "git_blob": "1758108bf956bcb13e4e7f54ab5db8e5f5e3fd78",
+      "git_size": 86595
+    },
+    {
+      "path": "photogrammetry/модель 1/fc48b706f223541cfea646812fdc4c1060a83e33/fc48b706f223541cfea646812fdc4c1060a83e33/stats.json",
+      "git_blob": "693c24f198309ac5ebd8ae6612f786a381bb6e63",
+      "git_size": 8745
+    },
+    {
+      "path": "photogrammetry/модель 1/fc48b706f223541cfea646812fdc4c1060a83e33/fc48b706f223541cfea646812fdc4c1060a83e33/status",
+      "git_blob": "41b5000f68964f0eefe2b1bfd3a129485b39eb6e",
+      "git_size": 2522
+    },
+    {
+      "path": "photogrammetry/модель 1/Модель 1 до чистки.png",
+      "git_blob": "c883a4569e5478d8a7b5e4077b298fe80d961e82",
+      "git_size": 2221029
+    },
+    {
+      "path": "photogrammetry/модель 1/Модель 1.mg",
+      "git_blob": "7d1f0d20bc748f19bd9749600252113c85b8915f",
+      "git_size": 298606
+    },
+    {
+      "path": "photogrammetry/модель 1/Модель 1.obj",
+      "git_blob": "4e7087afcfc0c0bfe0500bcbe3031c81a135807c",
+      "git_size": 133
+    },
+    {
+      "path": "photogrammetry/модель 1/модель 1.png",
+      "git_blob": "7df78745360b03a62c81b2cd207bc30805d9f510",
+      "git_size": 3168617
+    },
+    {
+      "path": "photogrammetry/модель 2/0edaff890c22505dfd2b766b82794cbaac0b7ad1/0edaff890c22505dfd2b766b82794cbaac0b7ad1/bundle_adjustment.csv",
+      "git_blob": "cbeef5577aaf4a5f2709d6b391bcb5263d685f62",
+      "git_size": 5265
+    },
+    {
+      "path": "photogrammetry/модель 2/0edaff890c22505dfd2b766b82794cbaac0b7ad1/0edaff890c22505dfd2b766b82794cbaac0b7ad1/cameras.sfm",
+      "git_blob": "f63d5142c161ead70b2d8accf3f11668beda1595",
+      "git_size": 413943
+    },
+    {
+      "path": "photogrammetry/модель 2/0edaff890c22505dfd2b766b82794cbaac0b7ad1/0edaff890c22505dfd2b766b82794cbaac0b7ad1/cloud_and_poses.abc",
+      "git_blob": "37df0b5ffec9c717371f202cb4732f1686d1cdde",
+      "git_size": 3818690
+    },
+    {
+      "path": "photogrammetry/модель 2/0edaff890c22505dfd2b766b82794cbaac0b7ad1/0edaff890c22505dfd2b766b82794cbaac0b7ad1/intrinsics_history.csv",
+      "git_blob": "40af77368ef0e9df61a1bd01291cf9f0527dfa2d",
+      "git_size": 931
+    },
+    {
+      "path": "photogrammetry/модель 2/0edaff890c22505dfd2b766b82794cbaac0b7ad1/0edaff890c22505dfd2b766b82794cbaac0b7ad1/log",
+      "git_blob": "0443a57c0f736bef4260ff375f871b1961dadf0d",
+      "git_size": 147480
+    },
+    {
+      "path": "photogrammetry/модель 2/0edaff890c22505dfd2b766b82794cbaac0b7ad1/0edaff890c22505dfd2b766b82794cbaac0b7ad1/residuals_histogram.svg",
+      "git_blob": "d0991160713ed1d0464060db3fc61ea19b9fdef9",
+      "git_size": 14873
+    },
+    {
+      "path": "photogrammetry/модель 2/0edaff890c22505dfd2b766b82794cbaac0b7ad1/0edaff890c22505dfd2b766b82794cbaac0b7ad1/sfm.abc",
+      "git_blob": "9a79e91cdfaada8143a8895129b65fff8baf789d",
+      "git_size": 9878476
+    },
+    {
+      "path": "photogrammetry/модель 2/0edaff890c22505dfd2b766b82794cbaac0b7ad1/0edaff890c22505dfd2b766b82794cbaac0b7ad1/sfm_log.html",
+      "git_blob": "a8348fbbf08a9e68e6f328a4525e0b70bc0f51c9",
+      "git_size": 110917
+    },
+    {
+      "path": "photogrammetry/модель 2/0edaff890c22505dfd2b766b82794cbaac0b7ad1/0edaff890c22505dfd2b766b82794cbaac0b7ad1/sfm_report.html",
+      "git_blob": "47e09fd230626c690c49dc0270e25aa5fd5140d3",
+      "git_size": 37184
+    },
+    {
+      "path": "photogrammetry/модель 2/0edaff890c22505dfd2b766b82794cbaac0b7ad1/0edaff890c22505dfd2b766b82794cbaac0b7ad1/statistics",
+      "git_blob": "bdfa43a5f0a8380f6a352228f1bbab6eba69451f",
+      "git_size": 54874
+    },
+    {
+      "path": "photogrammetry/модель 2/0edaff890c22505dfd2b766b82794cbaac0b7ad1/0edaff890c22505dfd2b766b82794cbaac0b7ad1/stats.json",
+      "git_blob": "446d5a1f058e3b6854bfce2888611ad6268b88a2",
+      "git_size": 5180
+    },
+    {
+      "path": "photogrammetry/модель 2/0edaff890c22505dfd2b766b82794cbaac0b7ad1/0edaff890c22505dfd2b766b82794cbaac0b7ad1/status",
+      "git_blob": "0faa18f186062bc5f6c5c1f0421893b2a5fb15a6",
+      "git_size": 2498
+    },
+    {
+      "path": "photogrammetry/модель 2/LR3_smoothing_decimation/decimation_error.png",
+      "git_blob": "2bb4278222bfa25207b643929fa482e7210fcc26",
+      "git_size": 47726
+    },
+    {
+      "path": "photogrammetry/модель 2/LR3_smoothing_decimation/metrics.json",
+      "git_blob": "060581d6b2f6c962ee060ec6913ac2c17131c719",
+      "git_size": 5538
+    },
+    {
+      "path": "photogrammetry/модель 2/LR3_smoothing_decimation/metrics.md",
+      "git_blob": "51353bb5eb6e1c25f59b0554cef3f8333a5541bb",
+      "git_size": 1336
+    },
+    {
+      "path": "photogrammetry/модель 2/LR3_smoothing_decimation/Модель 2 SCALE DECIMATE 10.obj",
+      "git_blob": "e1f5aabffcb23a85407f0a41a5e72089a873d291",
+      "git_size": 132
+    },
+    {
+      "path": "photogrammetry/модель 2/LR3_smoothing_decimation/Модель 2 SCALE DECIMATE 20.obj",
+      "git_blob": "2e799c237394355f8d8d2ddb1a6c953f4a66a475",
+      "git_size": 132
+    },
+    {
+      "path": "photogrammetry/модель 2/LR3_smoothing_decimation/Модель 2 SCALE DECIMATE 50.obj",
+      "git_blob": "1d7ee3f2d43bd3400db33b7297b9d902ae393c88",
+      "git_size": 133
+    },
+    {
+      "path": "photogrammetry/модель 2/LR3_smoothing_decimation/Модель 2 SCALE SMOOTH 10.obj",
+      "git_blob": "0e7d77d4ff67c69047c037eedf2a110d923eda51",
+      "git_size": 133
+    },
+    {
+      "path": "photogrammetry/модель 2/LR3_smoothing_decimation/Модель 2 SCALE SMOOTH 3.obj",
+      "git_blob": "73d6af5b89ae23249e754eaee99408f2ada0baa4",
+      "git_size": 133
+    },
+    {
+      "path": "photogrammetry/модель 2/dummy.png",
+      "git_blob": "03c4c8d2c98bc9106a55c4a4eae4f24b23e04869",
+      "git_size": 5804
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2 грубое удаление фона.mlp",
+      "git_blob": "a81aafcc88ce1533aad3eeb982d8614ae8f16ec4",
+      "git_size": 689
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2 грубое удаление фона.png",
+      "git_blob": "83b607532f41824022f60936f5226c52420ac1a1",
+      "git_size": 1451041
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2 объект и линейка Remove Duplicate Faces.obj",
+      "git_blob": "ece066177a4a336f2901d6b3f1ff7a8e2905961c",
+      "git_size": 133
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2 объект и линейка Remove Duplicate Faces.obj.mtl",
+      "git_blob": "c2b9359e22d9db33c1ac23c6e92eade4ab5197cc",
+      "git_size": 218
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2 объект и линейка Remove Duplicate Faces.png",
+      "git_blob": "d3d5c90b37deb02aa6508692b44c0e7c710f24e7",
+      "git_size": 1076378
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2 объект и линейка Remove Duplicate Vertices SCALE.obj",
+      "git_blob": "d195b2a4da57b60e0467bb388c3ff85b82680a6c",
+      "git_size": 133
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2 объект и линейка Remove Duplicate Vertices SCALE.obj.mtl",
+      "git_blob": "c2b9359e22d9db33c1ac23c6e92eade4ab5197cc",
+      "git_size": 218
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2 объект и линейка Remove Duplicate Vertices.obj",
+      "git_blob": "1a541eca503e01e50f1d4e7adb8772325d082530",
+      "git_size": 133
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2 объект и линейка Remove Duplicate Vertices.obj.mtl",
+      "git_blob": "c2b9359e22d9db33c1ac23c6e92eade4ab5197cc",
+      "git_size": 218
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2 объект и линейка Remove Isolated.obj",
+      "git_blob": "1d3c73fdb1a6d434b75c93603c14ee99e4df531f",
+      "git_size": 133
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2 объект и линейка Remove Isolated.obj.mtl",
+      "git_blob": "c2b9359e22d9db33c1ac23c6e92eade4ab5197cc",
+      "git_size": 218
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2 объект и линейка Remove Zero Area Faces.obj",
+      "git_blob": "e8285e47e36a9a55fc0f7c7a63f8607d66748fe2",
+      "git_size": 133
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2 объект и линейка Remove Zero Area Faces.obj.mtl",
+      "git_blob": "c2b9359e22d9db33c1ac23c6e92eade4ab5197cc",
+      "git_size": 218
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2 объект и линейка — копия удалены un vert — копия — попытка 2.txt",
+      "git_blob": "66940023b9ebe9bcd062f984838ac3b0b02c0018",
+      "git_size": 1337
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2 объект и линейка — копия удалены un vert — копия.mlp",
+      "git_blob": "1f93e134d45447267c1dc3b416a0bb500cd2f618",
+      "git_size": 690
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2 объект и линейка — копия удалены un vert — копия.obj",
+      "git_blob": "68be7f34a5cf413350546bdeca2614233b3697a1",
+      "git_size": 133
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2 объект и линейка — копия удалены un vert — копия.txt",
+      "git_blob": "bf6c4da2e6a2a762c33862a72516128355d51ed9",
+      "git_size": 1468
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2 объект и линейка — копия удалены un vert.obj",
+      "git_blob": "68be7f34a5cf413350546bdeca2614233b3697a1",
+      "git_size": 133
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2 объект и линейка — копия удалены un vert.obj.mtl",
+      "git_blob": "c2b9359e22d9db33c1ac23c6e92eade4ab5197cc",
+      "git_size": 218
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2 объект и линейка — копия.mlp",
+      "git_blob": "83fa26da49dc1ce489534f321a904e7c6695d086",
+      "git_size": 614
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2 объект и линейка — копия.obj",
+      "git_blob": "5afcbf8a2834f0b4a64a8432aef065f6873b31fc",
+      "git_size": 133
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2 объект и линейка — копия.txt",
+      "git_blob": "7779b7986ad84dfe4680b98b19c82f0141d74eea",
+      "git_size": 1416
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2 объект и линейка.obj",
+      "git_blob": "5afcbf8a2834f0b4a64a8432aef065f6873b31fc",
+      "git_size": 133
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2 объект и линейка.obj.mtl",
+      "git_blob": "c2b9359e22d9db33c1ac23c6e92eade4ab5197cc",
+      "git_size": 218
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2 точное удаление фона.mlp",
+      "git_blob": "70dac25b89e06a441dd2ddf844ca227e2086def1",
+      "git_size": 551
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2.mg",
+      "git_blob": "9d63fac2214b896c26cebdc79480312bd20aea7d",
+      "git_size": 176468
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2.obj",
+      "git_blob": "85a1db7160ce61cb75564541ce45f11cb38ee425",
+      "git_size": 133
+    },
+    {
+      "path": "photogrammetry/модель 2/журнал модель 2 Remove Duplicate Faces.txt",
+      "git_blob": "a2dbedcb7d1ba83db4ba66bf69590fbacbbc1577",
+      "git_size": 1130
+    },
+    {
+      "path": "photogrammetry/модель 2/журнал модель 2 Remove Duplicate Vertices — копия.txt",
+      "git_blob": "dd6fadcbf1f4226b752ee288de496e6d0c88e992",
+      "git_size": 1128
+    },
+    {
+      "path": "photogrammetry/модель 2/журнал модель 2 Remove Duplicate Vertices.txt",
+      "git_blob": "dd6fadcbf1f4226b752ee288de496e6d0c88e992",
+      "git_size": 1128
+    },
+    {
+      "path": "photogrammetry/модель 2/журнал модель 2 Remove Zero Area Faces.txt",
+      "git_blob": "19cd8f22ea6306094417364f1ceebfdd122ff1e0",
+      "git_size": 1039
+    },
+    {
+      "path": "photogrammetry/модель 2/журнал очистки 2.txt",
+      "git_blob": "ee5ca51aa3126bafdff900a79b1c03f5b451bbd2",
+      "git_size": 4512
+    },
+    {
+      "path": "photogrammetry/модель 2/модель 2 до чистки.png",
+      "git_blob": "029a52db3f901995d6339b731368678af1ae93c6",
+      "git_size": 2456585
+    },
+    {
+      "path": "photogrammetry/модель 2/модель 2 объект и линейка грубо.png",
+      "git_blob": "bbbd03d62c03c8c811f552939bfb37bd6253a7f3",
+      "git_size": 1226927
+    },
+    {
+      "path": "photogrammetry/модель 2/модель 2 ребра.png",
+      "git_blob": "b5219a71b73c64fb2feea8d9a4406c78fb3ea67d",
+      "git_size": 2027357
+    },
+    {
+      "path": "photogrammetry/модель 2/модель 2.png",
+      "git_blob": "15f3dab92875210af48d1607d863388e3de5b2ce",
+      "git_size": 2511614
+    },
+    {
+      "path": "photogrammetry/модель 3/67a315d6514fc19336793656f9ef7b377d37250d/67a315d6514fc19336793656f9ef7b377d37250d/bundle_adjustment.csv",
+      "git_blob": "6be1929046303c12e82101054bdbc2e50b19ca7f",
+      "git_size": 3076
+    },
+    {
+      "path": "photogrammetry/модель 3/67a315d6514fc19336793656f9ef7b377d37250d/67a315d6514fc19336793656f9ef7b377d37250d/cameras.sfm",
+      "git_blob": "a024f64ecf6ef25ef52840e53a10490e4903f220",
+      "git_size": 426453
+    },
+    {
+      "path": "photogrammetry/модель 3/67a315d6514fc19336793656f9ef7b377d37250d/67a315d6514fc19336793656f9ef7b377d37250d/cloud_and_poses.abc",
+      "git_blob": "93d7cbd4ff446bba32c79a08d8cbd189051e491b",
+      "git_size": 703564
+    },
+    {
+      "path": "photogrammetry/модель 3/67a315d6514fc19336793656f9ef7b377d37250d/67a315d6514fc19336793656f9ef7b377d37250d/intrinsics_history.csv",
+      "git_blob": "85757668480b7b0cd82c060b007a395933fff599",
+      "git_size": 545
+    },
+    {
+      "path": "photogrammetry/модель 3/67a315d6514fc19336793656f9ef7b377d37250d/67a315d6514fc19336793656f9ef7b377d37250d/log",
+      "git_blob": "23cec0935f755d5fb34b90234671ba84fe6d5a4f",
+      "git_size": 71004
+    },
+    {
+      "path": "photogrammetry/модель 3/67a315d6514fc19336793656f9ef7b377d37250d/67a315d6514fc19336793656f9ef7b377d37250d/residuals_histogram.svg",
+      "git_blob": "5a23ac1981db5a76f6f2acdce56ce8c4b4e47de1",
+      "git_size": 14927
+    },
+    {
+      "path": "photogrammetry/модель 3/67a315d6514fc19336793656f9ef7b377d37250d/67a315d6514fc19336793656f9ef7b377d37250d/sfm.abc",
+      "git_blob": "8c11bab538d481557d4d8ccbc301abfe393ff09d",
+      "git_size": 1990810
+    },
+    {
+      "path": "photogrammetry/модель 3/67a315d6514fc19336793656f9ef7b377d37250d/67a315d6514fc19336793656f9ef7b377d37250d/sfm_log.html",
+      "git_blob": "385c81a4406cb808a25202d829dcb1b721a99adf",
+      "git_size": 36051
+    },
+    {
+      "path": "photogrammetry/модель 3/67a315d6514fc19336793656f9ef7b377d37250d/67a315d6514fc19336793656f9ef7b377d37250d/sfm_report.html",
+      "git_blob": "46ccb60b14d9f21a8129bcaf7b0054d6d8e032c9",
+      "git_size": 11060
+    },
+    {
+      "path": "photogrammetry/модель 3/67a315d6514fc19336793656f9ef7b377d37250d/67a315d6514fc19336793656f9ef7b377d37250d/statistics",
+      "git_blob": "cf6807bb773e462869453f77a74abc55314c380b",
+      "git_size": 27885
+    },
+    {
+      "path": "photogrammetry/модель 3/67a315d6514fc19336793656f9ef7b377d37250d/67a315d6514fc19336793656f9ef7b377d37250d/stats.json",
+      "git_blob": "35a8269a983c7c922dd1fd14e486770e1527f8af",
+      "git_size": 1875
+    },
+    {
+      "path": "photogrammetry/модель 3/67a315d6514fc19336793656f9ef7b377d37250d/67a315d6514fc19336793656f9ef7b377d37250d/status",
+      "git_blob": "5cbe811e692275c6dac4de9d76a0bfba2fe5e489",
+      "git_size": 2498
+    },
+    {
+      "path": "photogrammetry/модель 3/LR3_smoothing_decimation/decimation_error.png",
+      "git_blob": "a541a4494ccd267ea0c5a2f70231f9901459191e",
+      "git_size": 49146
+    },
+    {
+      "path": "photogrammetry/модель 3/LR3_smoothing_decimation/metrics.json",
+      "git_blob": "42ed595d63471b62d5092d8f0acf915c05359d63",
+      "git_size": 5536
+    },
+    {
+      "path": "photogrammetry/модель 3/LR3_smoothing_decimation/metrics.md",
+      "git_blob": "45e2809661dca16ee6b29125810cde17a9132b6c",
+      "git_size": 1331
+    },
+    {
+      "path": "photogrammetry/модель 3/LR3_smoothing_decimation/Модель 3 SCALE DECIMATE 10.obj",
+      "git_blob": "d97048b0d8238e69c9d864e447e927c86237efc2",
+      "git_size": 132
+    },
+    {
+      "path": "photogrammetry/модель 3/LR3_smoothing_decimation/Модель 3 SCALE DECIMATE 20.obj",
+      "git_blob": "a1b19465db8d83127618ecc31ee0d6d727601c5a",
+      "git_size": 132
+    },
+    {
+      "path": "photogrammetry/модель 3/LR3_smoothing_decimation/Модель 3 SCALE DECIMATE 50.obj",
+      "git_blob": "bcee17cd8dea1c6af3a560be34d0d7545efc260d",
+      "git_size": 132
+    },
+    {
+      "path": "photogrammetry/модель 3/LR3_smoothing_decimation/Модель 3 SCALE SMOOTH 10.obj",
+      "git_blob": "b53cc481e03ed44df408be04eef78b273db9d5a2",
+      "git_size": 133
+    },
+    {
+      "path": "photogrammetry/модель 3/LR3_smoothing_decimation/Модель 3 SCALE SMOOTH 3.obj",
+      "git_blob": "bc0f281496f553eb6fd4b8d1aa04a485bf1fe41e",
+      "git_size": 133
+    },
+    {
+      "path": "photogrammetry/модель 3/dummy.png",
+      "git_blob": "03c4c8d2c98bc9106a55c4a4eae4f24b23e04869",
+      "git_size": 5804
+    },
+    {
+      "path": "photogrammetry/модель 3/Модель 3 грубое удаление фона.mlp",
+      "git_blob": "55ec379a3d596ffea69cc6bdbc20300a8dd9b9e2",
+      "git_size": 689
+    },
+    {
+      "path": "photogrammetry/модель 3/Модель 3 объект и линейка Remove Duplicate Faces.obj",
+      "git_blob": "e8a28ad4021c80ab407bd705cbe82bebc947e268",
+      "git_size": 133
+    },
+    {
+      "path": "photogrammetry/модель 3/Модель 3 объект и линейка Remove Duplicate Faces.obj.mtl",
+      "git_blob": "c2b9359e22d9db33c1ac23c6e92eade4ab5197cc",
+      "git_size": 218
+    },
+    {
+      "path": "photogrammetry/модель 3/Модель 3 объект и линейка Remove Duplicate Faces.png",
+      "git_blob": "0542295a8925b0518e85b9bf4a903847dc4a8c23",
+      "git_size": 1047927
+    },
+    {
+      "path": "photogrammetry/модель 3/Модель 3 объект и линейка Remove Duplicate Vertices SCALE.obj",
+      "git_blob": "60d41949bf4bfa6993079e302e561a4851c74827",
+      "git_size": 133
+    },
+    {
+      "path": "photogrammetry/модель 3/Модель 3 объект и линейка Remove Duplicate Vertices SCALE.obj.mtl",
+      "git_blob": "c2b9359e22d9db33c1ac23c6e92eade4ab5197cc",
+      "git_size": 218
+    },
+    {
+      "path": "photogrammetry/модель 3/Модель 3 объект и линейка Remove Duplicate Vertices.obj",
+      "git_blob": "6da5a0cc088c4385b8e0683cebed4a517bcb5659",
+      "git_size": 133
+    },
+    {
+      "path": "photogrammetry/модель 3/Модель 3 объект и линейка Remove Duplicate Vertices.obj.mtl",
+      "git_blob": "c2b9359e22d9db33c1ac23c6e92eade4ab5197cc",
+      "git_size": 218
+    },
+    {
+      "path": "photogrammetry/модель 3/Модель 3 объект и линейка Remove Isolated (3).obj",
+      "git_blob": "4dc336d5d279f4e22172ef4ffdb2053bb04deeec",
+      "git_size": 133
+    },
+    {
+      "path": "photogrammetry/модель 3/Модель 3 объект и линейка Remove Isolated (3).obj.mtl",
+      "git_blob": "c2b9359e22d9db33c1ac23c6e92eade4ab5197cc",
+      "git_size": 218
+    },
+    {
+      "path": "photogrammetry/модель 3/Модель 3 объект и линейка Remove Zero Area Faces.obj",
+      "git_blob": "279c1758d19d11e0e2d3d68d7367166d73a9dede",
+      "git_size": 133
+    },
+    {
+      "path": "photogrammetry/модель 3/Модель 3 объект и линейка Remove Zero Area Faces.obj.mtl",
+      "git_blob": "c2b9359e22d9db33c1ac23c6e92eade4ab5197cc",
+      "git_size": 218
+    },
+    {
+      "path": "photogrammetry/модель 3/Модель 3 объект и линейка — копия удалены un vert — копия — попытка 2.txt",
+      "git_blob": "f00de35ce9ab6746cdf9dc4dac7eb915cdbf56a0",
+      "git_size": 1324
+    },
+    {
+      "path": "photogrammetry/модель 3/Модель 3 объект и линейка — копия удалены un vert — копия.mlp",
+      "git_blob": "5f6747584c558f476e5d63ee11ac778ad2b28c63",
+      "git_size": 690
+    },
+    {
+      "path": "photogrammetry/модель 3/Модель 3 объект и линейка — копия удалены un vert — копия.obj",
+      "git_blob": "490b572441d08fdd2bb2daebfd56d1fbd848b769",
+      "git_size": 133
+    },
+    {
+      "path": "photogrammetry/модель 3/Модель 3 объект и линейка — копия удалены un vert — копия.txt",
+      "git_blob": "131d9f2b127db432ae80c91298579227014500a4",
+      "git_size": 1350
+    },
+    {
+      "path": "photogrammetry/модель 3/Модель 3 объект и линейка — копия удалены un vert.obj",
+      "git_blob": "490b572441d08fdd2bb2daebfd56d1fbd848b769",
+      "git_size": 133
+    },
+    {
+      "path": "photogrammetry/модель 3/Модель 3 объект и линейка — копия удалены un vert.obj.mtl",
+      "git_blob": "c2b9359e22d9db33c1ac23c6e92eade4ab5197cc",
+      "git_size": 218
+    },
+    {
+      "path": "photogrammetry/модель 3/Модель 3 объект и линейка — копия.mlp",
+      "git_blob": "8f549afc825609906d29feb522f976e8e20a5b61",
+      "git_size": 614
+    },
+    {
+      "path": "photogrammetry/модель 3/Модель 3 объект и линейка — копия.obj",
+      "git_blob": "1933103fc1a83347ded4a3dcf655beaef9ed8f30",
+      "git_size": 133
+    },
+    {
+      "path": "photogrammetry/модель 3/Модель 3 объект и линейка — копия.txt",
+      "git_blob": "c2f4770e47813990d0002c74afd67be4045f6db0",
+      "git_size": 1384
+    },
+    {
+      "path": "photogrammetry/модель 3/Модель 3 объект и линейка.obj",
+      "git_blob": "1933103fc1a83347ded4a3dcf655beaef9ed8f30",
+      "git_size": 133
+    },
+    {
+      "path": "photogrammetry/модель 3/Модель 3 объект и линейка.obj.mtl",
+      "git_blob": "c2b9359e22d9db33c1ac23c6e92eade4ab5197cc",
+      "git_size": 218
+    },
+    {
+      "path": "photogrammetry/модель 3/Модель 3 точное удаление фона.mlp",
+      "git_blob": "5dbded07516c90db9ce5501bf17ddd33e3e7861b",
+      "git_size": 551
+    },
+    {
+      "path": "photogrammetry/модель 3/Модель 3.obj",
+      "git_blob": "1d956a67fa3e6156ce61a0eabcc805c70cc3b6da",
+      "git_size": 133
+    },
+    {
+      "path": "photogrammetry/модель 3/журнал модель 3 Remove Duplicate Faces.txt",
+      "git_blob": "de05c203175aa40775e013dcc9fb0b968d1872e9",
+      "git_size": 1123
+    },
+    {
+      "path": "photogrammetry/модель 3/журнал модель 3 Remove Duplicate Vertices.txt",
+      "git_blob": "82fcce9f1f36b52389391debd8c47dfee97ba353",
+      "git_size": 1119
+    },
+    {
+      "path": "photogrammetry/модель 3/журнал модель 3 Remove Zero Area Faces.txt",
+      "git_blob": "fece709eec18759c72ee2914a5af1f4f004c1a07",
+      "git_size": 1029
+    },
+    {
+      "path": "photogrammetry/модель 3/журнал очистки 3.txt",
+      "git_blob": "09c95d10f8beee587a9c988f3897eeccb5a26b2f",
+      "git_size": 8066
+    },
+    {
+      "path": "photogrammetry/модель 3/модель 3 грубое удаление фона.png",
+      "git_blob": "c69d345492c26289656e494915eb699abe99b179",
+      "git_size": 1289986
+    },
+    {
+      "path": "photogrammetry/модель 3/модель 3 до чистки.png",
+      "git_blob": "7c659e748a14574052481b1414a27c0f7dc00e42",
+      "git_size": 2151885
+    },
+    {
+      "path": "photogrammetry/модель 3/модель 3 ребра.png",
+      "git_blob": "5dcfc4494b5dad55d97e776a92ca5a260ac24e1d",
+      "git_size": 1003880
+    },
+    {
+      "path": "photogrammetry/модель 3/модель 3 с линейкой и штангенциркулем грубо.png",
+      "git_blob": "91f9f4f455d9e4e7630d40f1d4f8b0185deb0386",
+      "git_size": 1503276
+    },
+    {
+      "path": "photogrammetry/модель 3/модель 3.mg",
+      "git_blob": "da59a5e7e8e49cd27bce64ea8b7796444b826ac2",
+      "git_size": 315839
+    },
+    {
+      "path": "photogrammetry/модель 3/модель 3.png",
+      "git_blob": "500d34bedebdab3f4bff9f1e7ec71d4991986a83",
+      "git_size": 1710771
+    },
+    {
+      "path": "requirements_lr3.txt",
+      "git_blob": "43fd63e3691f993e6457418918584e1f04dd18f5",
+      "git_size": 27
+    },
+    {
+      "path": "run_lr3_smooth_decimate.cmd",
+      "git_blob": "7f4d3d9b6beb0f6840285c8b01103ac15c602b9e",
+      "git_size": 1005
+    },
+    {
+      "path": "scan/README.md",
+      "git_blob": "7f3fcf322331031b9a1ef341a4fb9ef207f2a382",
+      "git_size": 17840
+    },
+    {
+      "path": "scan/alignment_v2/A1.xyz",
+      "git_blob": "8128c8a7866e7642ed2bbe2e051d453df1453190",
+      "git_size": 139114
+    },
+    {
+      "path": "scan/alignment_v2/A2.xyz",
+      "git_blob": "6dda8245de8cb18fc515111adaf0b778f89b371f",
+      "git_size": 144972
+    },
+    {
+      "path": "scan/alignment_v2/H1_0.20.xyz",
+      "git_blob": "aaf785a4249267c7b75c73f74e76d8ce02612fa1",
+      "git_size": 5436
+    },
+    {
+      "path": "scan/alignment_v2/H1_0.30.xyz",
+      "git_blob": "11fe4cc1109a9d69cf5c4b8338afd713991a8989",
+      "git_size": 5616
+    },
+    {
+      "path": "scan/alignment_v2/H1_0.40.xyz",
+      "git_blob": "04b3d867071b133bc42b8bfd729a4dcf202ff0b2",
+      "git_size": 5256
+    },
+    {
+      "path": "scan/alignment_v2/H1_0.50.xyz",
+      "git_blob": "71676f2cf2135f37a3f8dd5a8f9de4830e715eca",
+      "git_size": 5040
+    },
+    {
+      "path": "scan/alignment_v2/H1_0.60.xyz",
+      "git_blob": "b4865bc17e35dd2f61565a24e56f36437656df12",
+      "git_size": 5040
+    },
+    {
+      "path": "scan/alignment_v2/H1_0.70.xyz",
+      "git_blob": "cd2bb4ce5b4888ffaf3b33302b6f9653919b0def",
+      "git_size": 4716
+    },
+    {
+      "path": "scan/alignment_v2/H1_0.80.xyz",
+      "git_blob": "5eea027f24b0a9bb027d00c9424a7520f751b997",
+      "git_size": 4248
+    },
+    {
+      "path": "scan/alignment_v2/H1_0.90.xyz",
+      "git_blob": "5ea35cb54105826a7c380e66662e956d09652fb5",
+      "git_size": 3600
+    },
+    {
+      "path": "scan/alignment_v2/H1_1.00.xyz",
+      "git_blob": "e18c643425acb935290a34ac018190958f95f755",
+      "git_size": 3132
+    },
+    {
+      "path": "scan/alignment_v2/H1_1.10.xyz",
+      "git_blob": "8212c2c7d9ae5fe761f011fda1174ef3e3095203",
+      "git_size": 2808
+    },
+    {
+      "path": "scan/alignment_v2/H1_1.20.xyz",
+      "git_blob": "0e535c52de98ebd9dbf419c16d937a0acafc4e9c",
+      "git_size": 2664
+    },
+    {
+      "path": "scan/alignment_v2/H2_0.20.xyz",
+      "git_blob": "db63f0d1578bbf63a053b8a645fa9848568def71",
+      "git_size": 6335
+    },
+    {
+      "path": "scan/alignment_v2/H2_0.30.xyz",
+      "git_blob": "5704b2f98b56b7ed99efc3b19fa91cd30759b776",
+      "git_size": 5495
+    },
+    {
+      "path": "scan/alignment_v2/H2_0.40.xyz",
+      "git_blob": "e945aff01be74d9924809504bb9d466fd670fb1b",
+      "git_size": 4865
+    },
+    {
+      "path": "scan/alignment_v2/H2_0.50.xyz",
+      "git_blob": "0322e5ab31f056ad6875be835a19183a81518fbc",
+      "git_size": 4515
+    },
+    {
+      "path": "scan/alignment_v2/H2_0.60.xyz",
+      "git_blob": "569949e4da0f974b89faa28add859127ba2606e5",
+      "git_size": 4060
+    },
+    {
+      "path": "scan/alignment_v2/H2_0.70.xyz",
+      "git_blob": "ae9201bda9dd606ed5033185e73c314c4e214528",
+      "git_size": 3745
+    },
+    {
+      "path": "scan/alignment_v2/H2_0.80.xyz",
+      "git_blob": "7d81db01d3e89154a8d399580017270e84a83d5f",
+      "git_size": 3570
+    },
+    {
+      "path": "scan/alignment_v2/H2_0.90.xyz",
+      "git_blob": "19a5cf045178adb9b2816f6ca363755e5adc7043",
+      "git_size": 3535
+    },
+    {
+      "path": "scan/alignment_v2/H2_1.00.xyz",
+      "git_blob": "0dddf7d3dc64e675fd73cd0b0086d681dbc01433",
+      "git_size": 3290
+    },
+    {
+      "path": "scan/alignment_v2/H2_1.10.xyz",
+      "git_blob": "dd43a8ca3d84d8f9299fd8b9f64bea6e88f80cc9",
+      "git_size": 3115
+    },
+    {
+      "path": "scan/alignment_v2/H2_1.20.xyz",
+      "git_blob": "5f6974d199e5b2b9fb20b725fa31b6d389d2beb2",
+      "git_size": 2905
+    },
+    {
+      "path": "scan/alignment_v2/H3_0.20.xyz",
+      "git_blob": "c3a04ff0be55a13b930953b19dfab330f6b0df6c",
+      "git_size": 6156
+    },
+    {
+      "path": "scan/alignment_v2/H3_0.30.xyz",
+      "git_blob": "2d663f312b5ac960b88002af396f52d2ea62ce40",
+      "git_size": 5652
+    },
+    {
+      "path": "scan/alignment_v2/H3_0.40.xyz",
+      "git_blob": "de4c5457d43e2001250da7f649eca07dc8aa1df8",
+      "git_size": 5184
+    },
+    {
+      "path": "scan/alignment_v2/H3_0.50.xyz",
+      "git_blob": "e642be8b58844f1b0522d4f67d46f35e2b77d823",
+      "git_size": 4428
+    },
+    {
+      "path": "scan/alignment_v2/H4_0.50.xyz",
+      "git_blob": "6e6c8c0b26999c250c7e1a47bf74c884f3d32544",
+      "git_size": 8995
+    },
+    {
+      "path": "scan/alignment_v2/H4_0.70.xyz",
+      "git_blob": "c80a6e7bfffdc251d5e99b6f623c4941b9e92134",
+      "git_size": 7315
+    },
+    {
+      "path": "scan/alignment_v2/H4_0.80.xyz",
+      "git_blob": "d57d79de6552f82f6751444b73797d9d70d138fa",
+      "git_size": 6825
+    },
+    {
+      "path": "scan/alignment_v2/H4_0.90.xyz",
+      "git_blob": "9f712302fc04f6d4bc0a7068bf86469c775edebc",
+      "git_size": 6335
+    },
+    {
+      "path": "scan/alignment_v2/H4_1.00.xyz",
+      "git_blob": "379394ca9919bba5e1530e5893156b0fda7d3b79",
+      "git_size": 5600
+    },
+    {
+      "path": "scan/alignment_v2/H4_1.10.xyz",
+      "git_blob": "533af629b2e8a0cb7e7b90f16967c0725082629b",
+      "git_size": 5425
+    },
+    {
+      "path": "scan/alignment_v2/H4_1.20.xyz",
+      "git_blob": "ef88f046d800d8ece24125cd0d530ebe0be82904",
+      "git_size": 5180
+    },
+    {
+      "path": "scan/alignment_v2/centers_source.xyz",
+      "git_blob": "9735935bc872a0374c867a87632a7f7e876d5c00",
+      "git_size": 166
+    },
+    {
+      "path": "scan/alignment_v2/cloud_aligned_v2.ply",
+      "git_blob": "7becedbd41e1f9a98f3744e7c25156b6b51fc8eb",
+      "git_size": 133
+    },
+    {
+      "path": "scan/alignment_v2/matrix_v2.txt",
+      "git_blob": "a47288b9558c0d9e3cf5b74b14c2f747f5f0916a",
+      "git_size": 248
+    },
+    {
+      "path": "scan/alignment_v2/metrics.json",
+      "git_blob": "59956eabb45fc2ad2ca87c17e9e2a76de3712220",
+      "git_size": 20586
+    },
+    {
+      "path": "scan/alignment_v2/scan_aligned_full_v2.ply",
+      "git_blob": "f539fd80d54a00b86cd861218873286dc3996751",
+      "git_size": 133
+    },
+    {
+      "path": "scan/alignment_v2/scan_aligned_full_v2.stl",
+      "git_blob": "2a369efccf469559150f064cdaabe1a42af1f127",
+      "git_size": 134
+    },
+    {
+      "path": "scan/alignment_v2/summary_metrics.json",
+      "git_blob": "6a5880e1257304b1eab6b831296a4057b50d3381",
+      "git_size": 3909
+    },
+    {
+      "path": "scan/figures/bilateral_alignment.png",
+      "git_blob": "f164d14fa34056530c4198510c856a71049fa3c7",
+      "git_size": 1033414
+    },
+    {
+      "path": "scan/figures/bilateral_centers.svg",
+      "git_blob": "ad671f99c29ac7ef84b8a8039793a567afd63c1e",
+      "git_size": 2650
+    },
+    {
+      "path": "scan/figures/bilateral_depth_grid.svg",
+      "git_blob": "67b9e23466afa167dd902c29d51fbe70cfc3f378",
+      "git_size": 130017
+    },
+    {
+      "path": "scan/figures/bilateral_mount_depth.png",
+      "git_blob": "f0ef13de0786c0aab03d20298792a709bd90a966",
+      "git_size": 330075
+    },
+    {
+      "path": "scan/figures/datum_alignment_v1.png",
+      "git_blob": "57ec1960af57e1cafeabb38a112fa9f190dbf226",
+      "git_size": 1576149
+    },
+    {
+      "path": "scan/figures/mount_face_depth.png",
+      "git_blob": "ff5f6af7ac7589f5b3814e9d8480dd65344e9652",
+      "git_size": 228848
+    },
+    {
+      "path": "scan/figures/scan_day1_views.png",
+      "git_blob": "3df4b809ccca96c9c4d57d153e38c66cd1bd2881",
+      "git_size": 1107128
+    },
+    {
+      "path": "scan/figures/scan_day2_views.png",
+      "git_blob": "e784c41763591fe90eb295edf7f286c27ef51433",
+      "git_size": 918259
+    },
+    {
+      "path": "scan/figures/section_quality.png",
+      "git_blob": "1ca6202b935ba8fc7c261d8ed0a10ebf86948422",
+      "git_size": 113597
+    },
+    {
+      "path": "scan/figures/section_quality.svg",
+      "git_blob": "362791143d7184a7ba5d9d6cfa80b3f8456e39d5",
+      "git_size": 9476
+    },
+    {
+      "path": "scan/final/README.md",
+      "git_blob": "e5a4eb48374472671e5678b3602db60727dbcdc8",
+      "git_size": 6801
+    },
+    {
+      "path": "scan/final/local_repair.png",
+      "git_blob": "c345a1222335cdcf45cd71db072438cedf8552c5",
+      "git_size": 184552
+    },
+    {
+      "path": "scan/final/local_repair.svg",
+      "git_blob": "fe1331d30ccfb6d1a7e651c10480ba6b2e3b30e0",
+      "git_size": 4482
+    },
+    {
+      "path": "scan/final/postcheck.json",
+      "git_blob": "6befb872a0d6d5fdcd29391f56ca2a7b4367e517",
+      "git_size": 133740
+    },
+    {
+      "path": "scan/final/reconstructed_regions.json",
+      "git_blob": "8e22d6a41377b6d65184185179c91b95a2ce8ae6",
+      "git_size": 1625
+    },
+    {
+      "path": "scan/final/repair_metrics.json",
+      "git_blob": "cdf9db4f53e73786309e96aefd6b27eb910cfaa2",
+      "git_size": 9327
+    },
+    {
+      "path": "scan/final/repair_selection.npz",
+      "git_blob": "0bbb7334f04ad69009f16093abb92504353bcb3b",
+      "git_size": 1760736
+    },
+    {
+      "path": "scan/final/repair_summary.json",
+      "git_blob": "cd556d0114832235ed1d22d6232a73644bf105d4",
+      "git_size": 2827
+    },
+    {
+      "path": "scan/final/scan_final.ply",
+      "git_blob": "389201dec854bdfd86feaaadccb414d3efa8e761",
+      "git_size": 133
+    },
+    {
+      "path": "scan/final/scan_final.stl",
+      "git_blob": "bdec799b56af4ad2c5e2e4f5c1a73e741d61a9cc",
+      "git_size": 134
+    },
+    {
+      "path": "scan/inter_scan/README.md",
+      "git_blob": "278c284cc82395aa3f72bc6cb1389a4c331df90f",
+      "git_size": 7692
+    },
+    {
+      "path": "scan/inter_scan/center_offsets.svg",
+      "git_blob": "927b3ff8b8cffaee59d3b7db4abe716da713059c",
+      "git_size": 2375
+    },
+    {
+      "path": "scan/inter_scan/common_depths.json",
+      "git_blob": "35f69d8070246212fbfef19bc1bccc5f7df84d4c",
+      "git_size": 1242
+    },
+    {
+      "path": "scan/inter_scan/common_depths.svg",
+      "git_blob": "296e6451e8cbc5fb5319b286da14991a6c03c46d",
+      "git_size": 4411
+    },
+    {
+      "path": "scan/inter_scan/coverage_xy.svg",
+      "git_blob": "664c272c8ce1d768a7654b32d8b4c8acff4af9f0",
+      "git_size": 62544
+    },
+    {
+      "path": "scan/inter_scan/day2_to_v2.txt",
+      "git_blob": "4be8b9d6411e8d0b08f59ee21821342b08f009ab",
+      "git_size": 252
+    },
+    {
+      "path": "scan/inter_scan/distance_maps.png",
+      "git_blob": "316c17246b9ed3857668a1652578056aac39628c",
+      "git_size": 999034
+    },
+    {
+      "path": "scan/inter_scan/insert_comparison.png",
+      "git_blob": "9c0a0e7882aa2fcf76e3aff5f05abdbbfa5acdef",
+      "git_size": 1691183
+    },
+    {
+      "path": "scan/inter_scan/metrics.json",
+      "git_blob": "cd898d112667748bc4b4fd47f6510de5ff4663bb",
+      "git_size": 23170
+    },
+    {
+      "path": "scan/inter_scan/summary.json",
+      "git_blob": "00abd38aee463094fcb65a534e230d3640c7d658",
+      "git_size": 5223
+    },
+    {
+      "path": "scan/lr4/CLOSEOUT_IMPORT_MANIFEST.md",
+      "git_blob": "c76c92ad513f9470950b9e5213566f04a06d6bb1",
+      "git_size": 927
+    },
+    {
+      "path": "scan/lr4/README.md",
+      "git_blob": "41db6680b9af9bba02f6657b1426ca93b8a3eae6",
+      "git_size": 3080
+    },
+    {
+      "path": "scan/lr4/axial_heights.json",
+      "git_blob": "ce3a4e4920b5018e849148a7fa230268c8c08630",
+      "git_size": 5337
+    },
+    {
+      "path": "scan/lr4/axial_heights.md",
+      "git_blob": "8481ba7e31362002903453e06e4be20ecb51b04e",
+      "git_size": 4033
+    },
+    {
+      "path": "scan/lr4/catalog_extents.svg",
+      "git_blob": "4a56881d441641ea62d52d019c13bb4c787a3bf3",
+      "git_size": 4198
+    },
+    {
+      "path": "scan/lr4/catalog_followup.json",
+      "git_blob": "691428341c26b8e015c3a9072be1e535a57f10ea",
+      "git_size": 2320
+    },
+    {
+      "path": "scan/lr4/chamfer_diagnostics.md",
+      "git_blob": "7e3c8d1b8202e5e1dca6d7e741f57358222c841d",
+      "git_size": 2215
+    },
+    {
+      "path": "scan/lr4/chamfer_metrics.json",
+      "git_blob": "24f948c406f9702eeb18dbbde5c341ebba0378c0",
+      "git_size": 886
+    },
+    {
+      "path": "scan/lr4/closeout_geometry.json",
+      "git_blob": "489df6cd21b02c7f099c476d93b96adfde27d535",
+      "git_size": 1924
+    },
+    {
+      "path": "scan/lr4/closeout_geometry.md",
+      "git_blob": "4e5333aa22537020ae746133c6a1f84a4ad019fb",
+      "git_size": 6667
+    },
+    {
+      "path": "scan/lr4/corner_radii.svg",
+      "git_blob": "1a411e21313d20c7c49f248c421d672b81a93991",
+      "git_size": 3929
+    },
+    {
+      "path": "scan/lr4/cylinder_identification.md",
+      "git_blob": "9f072ba3f4801876814bad4f3e3b25fe2d0b7e57",
+      "git_size": 8161
+    },
+    {
+      "path": "scan/lr4/d4_width.svg",
+      "git_blob": "084b70304c738804d21a51ab497726e55b7d9007",
+      "git_size": 4562
+    },
+    {
+      "path": "scan/lr4/dimensions_followup.json",
+      "git_blob": "8ea9ae9e86a12dcbf47f7e4efceb8e471d2b36ed",
+      "git_size": 4847
+    },
+    {
+      "path": "scan/lr4/figures/D4_profile_drawing.png",
+      "git_blob": "6b5cfbd457c2c989d18a4f3ac8a4a4f945a6b7c9",
+      "git_size": 840602
+    },
+    {
+      "path": "scan/lr4/figures/FINAL_IMPORT_MANIFEST.md",
+      "git_blob": "f55be74aa7351d5cad07d50ee6212fd591cf6fa4",
+      "git_size": 419
+    },
+    {
+      "path": "scan/lr4/figures/FITTING_IMPORT_MANIFEST.md",
+      "git_blob": "99b80527aa2154c991f249af020ab389aba6aa1e",
+      "git_size": 589
+    },
+    {
+      "path": "scan/lr4/figures/HEIGHT_IMPORT_MANIFEST.md",
+      "git_blob": "cedf27474913760d963cddcdb10e5f8477694a4c",
+      "git_size": 228
+    },
+    {
+      "path": "scan/lr4/figures/IMPORT_MANIFEST.md",
+      "git_blob": "4e0950c3001fbaa0d9a003bcd1769844b124229e",
+      "git_size": 2088
+    },
+    {
+      "path": "scan/lr4/figures/MOUNTING_IMPORT_MANIFEST.md",
+      "git_blob": "c01d24280dc0a976da471cc69edd0468c683b398",
+      "git_size": 329
+    },
+    {
+      "path": "scan/lr4/figures/axial_transition.png",
+      "git_blob": "bd10f9614919f5437f397919ca0242adc08deeca",
+      "git_size": 2319550
+    },
+    {
+      "path": "scan/lr4/figures/body_sections.png",
+      "git_blob": "b910937f48cec16a4c7d5d700f5560fb5b004e4d",
+      "git_size": 131964
+    },
+    {
+      "path": "scan/lr4/figures/central_sections.svg",
+      "git_blob": "765b1bd1db3456f75d7389118aaae4ea310d69bc",
+      "git_size": 2073372
+    },
+    {
+      "path": "scan/lr4/figures/cylinder_residuals.png",
+      "git_blob": "f5df37975207a3fa31a2233f14f23bc471f6f8a7",
+      "git_size": 467633
+    },
+    {
+      "path": "scan/lr4/figures/fitting_axial.png",
+      "git_blob": "8492b45273cf317eaf59a98091df082084d90a61",
+      "git_size": 87138
+    },
+    {
+      "path": "scan/lr4/figures/hex_sections.png",
+      "git_blob": "371e1af886c9e5bd5c9d913ec67527999bd81e2c",
+      "git_size": 193712
+    },
+    {
+      "path": "scan/lr4/figures/history/D4_candidate.png",
+      "git_blob": "c00d016ebba312e3328116e9bf41aa7d7274a67e",
+      "git_size": 476573
+    },
+    {
+      "path": "scan/lr4/figures/lr4_assembly_dimensions.png",
+      "git_blob": "5af4a09298f8830f01816188b81baf5b34ac9a80",
+      "git_size": 307471
+    },
+    {
+      "path": "scan/lr4/figures/lr4_assembly_dimensions.svg",
+      "git_blob": "6ea11ec7a365b64f93a18fa6517658c97a81a718",
+      "git_size": 2702265
+    },
+    {
+      "path": "scan/lr4/figures/lr4_chamfer_sections.png",
+      "git_blob": "a6bdc7187d77d8533e10abcee6903b7b37b57fcf",
+      "git_size": 104570
+    },
+    {
+      "path": "scan/lr4/figures/lr4_d4.png",
+      "git_blob": "c68f9e1ed9fe4df0505fb235a8b3fd41ed95616a",
+      "git_size": 211778
+    },
+    {
+      "path": "scan/lr4/figures/lr4_height_sections.png",
+      "git_blob": "3a45877f7c119a87847cc61d4be4a3dab4a79fa5",
+      "git_size": 175862
+    },
+    {
+      "path": "scan/lr4/figures/lr4_mounting_diagnostic.png",
+      "git_blob": "fd72e3c770a202d69a20655a5a4eb65f98381534",
+      "git_size": 386218
+    },
+    {
+      "path": "scan/lr4/figures/lr4_mounting_slices.png",
+      "git_blob": "de40ecf28539bb216c982c3f4a24a8f1d14d8940",
+      "git_size": 247499
+    },
+    {
+      "path": "scan/lr4/figures/lr4_nominal_chain.svg",
+      "git_blob": "6ca3e5f94e9257726f817b4b7d980e27bc6f8683",
+      "git_size": 3639
+    },
+    {
+      "path": "scan/lr4/figures/lr4_projections.png",
+      "git_blob": "bcef562f25ba307d5649f260034ea56246427634",
+      "git_size": 2325032
+    },
+    {
+      "path": "scan/lr4/figures/lr4_sections.png",
+      "git_blob": "d5ab7d4df4b5ef5e25c9b8ca6fd88e42cd59635e",
+      "git_size": 106677
+    },
+    {
+      "path": "scan/lr4/figures/refined_regions.png",
+      "git_blob": "beb8fbe6bca70d98cdb7c30e6a878c5cea6556c8",
+      "git_size": 203980
+    },
+    {
+      "path": "scan/lr4/figures/section_review.png",
+      "git_blob": "91ee6e3eb56b514fac16dfac55c03b37aca079c4",
+      "git_size": 99529
+    },
+    {
+      "path": "scan/lr4/figures/source/cq2b_catalog_drawing.png",
+      "git_blob": "2c6157ff183f0052986d1b4c79e476a042adb9bf",
+      "git_size": 470189
+    },
+    {
+      "path": "scan/lr4/figures/source/cylinder_photo.jpeg",
+      "git_blob": "e57f0799e2213f762630698437f1081cc1ee9930",
+      "git_size": 515871
+    },
+    {
+      "path": "scan/lr4/figures/source/pc04_01_drawing.png",
+      "git_blob": "02bf4e404ae8e8bdaeedf353f7e9a1ae15888e23",
+      "git_size": 48658
+    },
+    {
+      "path": "scan/lr4/figures/source/pc04_01_photo.png",
+      "git_blob": "76bceaab642dc9130fc657fc748a3e11fb5ce5ce",
+      "git_size": 95787
+    },
+    {
+      "path": "scan/lr4/final_series.json",
+      "git_blob": "9c049196d695709db7e46cdca9267da95cfa202b",
+      "git_size": 7915
+    },
+    {
+      "path": "scan/lr4/final_series.md",
+      "git_blob": "8b7a7567052bd3d5aa8f6631772e0c18d6ed5fc5",
+      "git_size": 5789
+    },
+    {
+      "path": "scan/lr4/final_series_recomputed.json",
+      "git_blob": "011a50827d2c361db92361c19ba7f7f407d7c5d8",
+      "git_size": 8236
+    },
+    {
+      "path": "scan/lr4/fitting_hex.svg",
+      "git_blob": "99f56109af4e747999811842eb334fc4ce6bd8a3",
+      "git_size": 4531
+    },
+    {
+      "path": "scan/lr4/fitting_hex_check.md",
+      "git_blob": "34021eeff707bae8312eb1643a70a0e6cf4286b4",
+      "git_size": 4461
+    },
+    {
+      "path": "scan/lr4/fitting_hex_metrics.json",
+      "git_blob": "b397277f2b63a48d646d43e8134108a64a388cd7",
+      "git_size": 2591
+    },
+    {
+      "path": "scan/lr4/geometry_checks.md",
+      "git_blob": "445c6dbf7cd8a878f75c04826ef543bafbbf2799",
+      "git_size": 5202
+    },
+    {
+      "path": "scan/lr4/geometry_metrics.json",
+      "git_blob": "896612bf295c4c02d2654f1fc7a628bffda1b436",
+      "git_size": 7573
+    },
+    {
+      "path": "scan/lr4/hex_metrics_full.json",
+      "git_blob": "7b338a109f1c87e9623d4b580409c1307129ab78",
+      "git_size": 9315
+    },
+    {
+      "path": "scan/lr4/individual_protocols.md",
+      "git_blob": "b1839c415531777981d8014723554417d49c7ed2",
+      "git_size": 4620
+    },
+    {
+      "path": "scan/lr4/insert_diameters.svg",
+      "git_blob": "b6a32deaa2126a7e1c87e8abccda66bf3ddd4f07",
+      "git_size": 3868
+    },
+    {
+      "path": "scan/lr4/insert_sections.json",
+      "git_blob": "f5c55e4993ec514a116d5479cc3fd11c9adaaea4",
+      "git_size": 4829
+    },
+    {
+      "path": "scan/lr4/linear_series.json",
+      "git_blob": "fdee36ef12e64584bd83fd42b553e39e1696b559",
+      "git_size": 2014
+    },
+    {
+      "path": "scan/lr4/linear_series.svg",
+      "git_blob": "70728962087834be769341138886b703ed390a0f",
+      "git_size": 4782
+    },
+    {
+      "path": "scan/lr4/mounting_diagnostics.json",
+      "git_blob": "2144393c1540d28f598f445ad113e8266f015f59",
+      "git_size": 2526
+    },
+    {
+      "path": "scan/lr4/mounting_diagnostics.md",
+      "git_blob": "ba0c42446a6e7ee9266080f08774a8f6534488fa",
+      "git_size": 2730
+    },
+    {
+      "path": "scan/lr4/primitive_quality.svg",
+      "git_blob": "2e14eb36a748bff36faa1bd790f1782aaaeb1333",
+      "git_size": 3300
+    },
+    {
+      "path": "scan/lr4/protocol_A.md",
+      "git_blob": "a4f48f9eaa6d38b281a8ce6a5b6fe599640d6bd0",
+      "git_size": 23415
+    },
+    {
+      "path": "scan/lr4/radius_axis_checks.md",
+      "git_blob": "f9b04afcc59f6153bb8746f8ff01e63c2a412e32",
+      "git_size": 3227
+    },
+    {
+      "path": "scan/lr4/refined_metrics.json",
+      "git_blob": "f5dfd812dc4742ec293f417ed6bdf6e6530bc135",
+      "git_size": 2378
+    },
+    {
+      "path": "scan/lr4/refined_primitives.md",
+      "git_blob": "379ad103f3ac542635e32738af97c8751ad259ea",
+      "git_size": 3699
+    },
+    {
+      "path": "scan/lr4/section_bands.npz",
+      "git_blob": "b104e1166c27a08989188b40c9b4a325df83f1ee",
+      "git_size": 10713239
+    },
+    {
+      "path": "scan/lr4/section_bands_manifest.json",
+      "git_blob": "db779394f52df73bf774b254d7fae3f4fd295779",
+      "git_size": 40512
+    },
+    {
+      "path": "scan/lr4/section_bands_validation.json",
+      "git_blob": "2ae27693ae0b847e8e0041aa0bc33d566a941e88",
+      "git_size": 867
+    },
+    {
+      "path": "scan/lr4/section_export.md",
+      "git_blob": "f50d0d73c78d15c73f23b68973f50afdda32fcb4",
+      "git_size": 2985
+    },
+    {
+      "path": "scan/lr4/sections.npz",
+      "git_blob": "297bae869b0d90fac35abb6c2cbb019ee81db1e5",
+      "git_size": 1335345
+    },
+    {
+      "path": "scan/source/Mesh_day1_uploaded.ply",
+      "git_blob": "7e8d0d9d2233c82ed3478531d806ff1ac1d5d6ed",
+      "git_size": 133
+    },
+    {
+      "path": "scan/v2_quality/README.md",
+      "git_blob": "f67e225451b0a2e8e830c4ea6b7c5c6ff72064c9",
+      "git_size": 10590
+    },
+    {
+      "path": "scan/v2_quality/datum_axonometric.png",
+      "git_blob": "3900b55196edc7150e2b3947135b2aebe4a2b987",
+      "git_size": 1463960
+    },
+    {
+      "path": "scan/v2_quality/datum_orthographic.png",
+      "git_blob": "357d3a295b0f9d17ca5e243be3f94160027761a2",
+      "git_size": 1680127
+    },
+    {
+      "path": "scan/v2_quality/datum_outline.svg",
+      "git_blob": "c4ad74605c7b2e92871bf443771123348cd1dbc9",
+      "git_size": 4989
+    },
+    {
+      "path": "scan/v2_quality/exclusion_regions_preliminary.json",
+      "git_blob": "b866adb3e16881486362b915a2e016baeade119b",
+      "git_size": 1457
+    },
+    {
+      "path": "scan/v2_quality/hole_location.png",
+      "git_blob": "7b3fff919a21b09f19be4dc5e48f6e612bcdc28a",
+      "git_size": 342815
+    },
+    {
+      "path": "scan/v2_quality/local_check.json",
+      "git_blob": "fd9104fbb3d69726167ed8b2dac725f200fcfd6d",
+      "git_size": 1372
+    },
+    {
+      "path": "scan/v2_quality/small_component.png",
+      "git_blob": "03a1ed4c869d266899f296cb1d1e2fef7e94d1a8",
+      "git_size": 1152724
+    },
+    {
+      "path": "scan/v2_quality/topology.json",
+      "git_blob": "59aaeaa075c7b3d645e9dad98e23fe89a9277e3d",
+      "git_size": 2895
+    },
+    {
+      "path": "scan_analysis/Анализ_Detal_MSI2431_2_3.md",
+      "git_blob": "e1deaed59679cc4989b8375fd59a3f361e573dee",
+      "git_size": 25159
+    },
+    {
+      "path": "scripts/lr3_align_bilateral.py",
+      "git_blob": "44fde14b184ab7200383b3cbbc5b9f24ab160c80",
+      "git_size": 8791
+    },
+    {
+      "path": "scripts/lr3_align_mount.py",
+      "git_blob": "6bd16f8af7f5e4d16c8f8edce397ca974aa7c74f",
+      "git_size": 10301
+    },
+    {
+      "path": "scripts/lr3_attach_figures.py",
+      "git_blob": "faf72313af1142df7271d8b65742ebc6a6c85a54",
+      "git_size": 2528
+    },
+    {
+      "path": "scripts/lr3_attach_final_figures.py",
+      "git_blob": "ae848d01f7a9d2764853119664d29f9ee5d1d13b",
+      "git_size": 676
+    },
+    {
+      "path": "scripts/lr3_attach_quality_figures.py",
+      "git_blob": "2a4dcc5d997b2e9c795a692c95f8eee0b0b2421b",
+      "git_size": 1131
+    },
+    {
+      "path": "scripts/lr3_check_and_patch_v2.py",
+      "git_blob": "eef8018c0be74773b6dd7b9c91ae2748a4a08c30",
+      "git_size": 6685
+    },
+    {
+      "path": "scripts/lr3_check_final_mesh.py",
+      "git_blob": "bf43ade4074c6557ea4d718a5c0ace897604c677",
+      "git_size": 2345
+    },
+    {
+      "path": "scripts/lr3_check_height.py",
+      "git_blob": "83e3a64cddc5763a43e375475bb0cedc87b72f1c",
+      "git_size": 4556
+    },
+    {
+      "path": "scripts/lr3_compare_scans.py",
+      "git_blob": "422e86eaddffb03ab25ecd5c94a3bffb57e1a7d9",
+      "git_size": 6991
+    },
+    {
+      "path": "scripts/lr3_finalize_mesh.py",
+      "git_blob": "ac9127ec0fc38843723c489ea17e84a94d771a88",
+      "git_size": 10239
+    },
+    {
+      "path": "scripts/lr3_quick_pipeline.py",
+      "git_blob": "1cf33fcce678b2d4f51ccbeba403310945600f5a",
+      "git_size": 11652
+    },
+    {
+      "path": "scripts/lr4_axial_heights.py",
+      "git_blob": "13946cca7f683d76542dbd7aa7e0742c531c8ea1",
+      "git_size": 1795
+    },
+    {
+      "path": "scripts/lr4_catalog_followup.py",
+      "git_blob": "95b04628f5d4fbf13c20bd49edd7dc82b3427f76",
+      "git_size": 2758
+    },
+    {
+      "path": "scripts/lr4_chamfer_check.py",
+      "git_blob": "5cf68ed666e684d7f195b41028c35816ea6b7026",
+      "git_size": 1561
+    },
+    {
+      "path": "scripts/lr4_closeout_geometry.py",
+      "git_blob": "99aea1e8ee790a9945303e581435aaceda30cead",
+      "git_size": 2126
+    },
+    {
+      "path": "scripts/lr4_finalize.py",
+      "git_blob": "3987d0a1e2d3e66b75b56cbe454b1ac0e26d4d17",
+      "git_size": 6709
+    },
+    {
+      "path": "scripts/lr4_fitting_check.py",
+      "git_blob": "5f6ce6bf32b40a974247b80f37edfc481bcc8fd2",
+      "git_size": 2912
+    },
+    {
+      "path": "scripts/lr4_geometry_checks.py",
+      "git_blob": "431da3f36a1c59768dd567c8dc324df889949cf2",
+      "git_size": 5302
+    },
+    {
+      "path": "scripts/lr4_mounting_check.py",
+      "git_blob": "a0554570f65e015b3de192aa796fe222b94343ef",
+      "git_size": 1810
+    },
+    {
+      "path": "scripts/lr4_radius_sensitivity.py",
+      "git_blob": "316b486b98549693d317f7cc67c266aff8f98944",
+      "git_size": 1142
+    },
+    {
+      "path": "scripts/ЛР3_быстрое_завершение.md",
+      "git_blob": "5f2d35ab8d0985dd3548e0555b71fddf5af4eb86",
+      "git_size": 10276
+    },
+    {
+      "path": "sketches/lr1/README.md",
+      "git_blob": "e6dfa4347bb1258cab80995959d18fed3d39d2a4",
+      "git_size": 4863
+    },
+    {
+      "path": "sketches/lr1/assembly_dimensions.svg",
+      "git_blob": "8e486170e633733e5f465623a52c18f3bad42c1c",
+      "git_size": 13754
+    },
+    {
+      "path": "sketches/lr1/details_and_traces.svg",
+      "git_blob": "292e9dda8ba5b7c04585e40d4355a403c5636a21",
+      "git_size": 5591
+    },
+    {
+      "path": "summery.md",
+      "git_blob": "e6f5bc1be2657092e3e48412c4c79feb086ac44f",
+      "git_size": 14404
+    },
+    {
+      "path": "tables/lr4_nominals_v14.md",
+      "git_blob": "67c4946246d14364795629c07e51b0a2a8996a2c",
+      "git_size": 12863
+    },
+    {
+      "path": "visual_reference/README.md",
+      "git_blob": "e1a57f1728493dc805ded4bc204079196e4d9a8e",
+      "git_size": 2305
+    },
+    {
+      "path": "visual_reference/documents.md",
+      "git_blob": "9f0bfaf795505703e89698983893606004d087b4",
+      "git_size": 38523
+    },
+    {
+      "path": "visual_reference/models_scans.md",
+      "git_blob": "a17c80988a3d3247d5e0fc07e267799a5fc4307a",
+      "git_size": 13643
+    },
+    {
+      "path": "visual_reference/photographs.md",
+      "git_blob": "af38733b64cf2c9e9f8c3e27d16d1a50448afe0f",
+      "git_size": 7779
+    },
+    {
+      "path": "visual_reference/source_inventory.json",
+      "git_blob": "466e9f50e0b9b65add3af4ee07e9cf4b196bb2c9",
+      "git_size": 58493
+    },
+    {
+      "path": "Еще проект CrealityScan/Detal_MSI2431_2.m3d",
+      "git_blob": "af425579924f0f4ef0350f99e3000c83c4665370",
+      "git_size": 30814735
+    },
+    {
+      "path": "Еще проект CrealityScan/Detal_MSI2431_2.obj",
+      "git_blob": "e9981fbdb5ce9ad57ee796c6b57db0a60183a6a5",
+      "git_size": 133
+    },
+    {
+      "path": "Еще проект CrealityScan/Detal_MSI2431_3.m3d",
+      "git_blob": "98c2e8748bf87303008f4d8a7e06dde39da33027",
+      "git_size": 32620901
+    },
+    {
+      "path": "Еще проект CrealityScan/Detal_MSI2431_3.stl",
+      "git_blob": "ff25b524130b7d35d7a13be29fe78003f3357bee",
+      "git_size": 63150284
+    },
+    {
+      "path": "ЛР1-6_Состав_бригады_и_статус.md",
+      "git_blob": "5f50c0620c512a61756c03d28e41caa05753eb51",
+      "git_size": 24644
+    },
+    {
+      "path": "ЛР1_Воротилов.md",
+      "git_blob": "415eaca1287f9ffaf9f3a6040d41c882b688f3c4",
+      "git_size": 38882
+    },
+    {
+      "path": "ЛР2_Воротилов.md",
+      "git_blob": "70919cd9e8ec79af55da40ada55fc100db232d09",
+      "git_size": 35766
+    },
+    {
+      "path": "ЛР3_Воротилов.md",
+      "git_blob": "5c221a2362427359622bd733491fb0a9d91af544",
+      "git_size": 45448
+    },
+    {
+      "path": "ЛР3_локальный_запуск.md",
+      "git_blob": "1a4b7ac18ea8989c69e81ad30f03e4cfb96da3fb",
+      "git_size": 2341
+    },
+    {
+      "path": "ЛР4_Воротилов_Метелкин.md",
+      "git_blob": "486ff0b543ae3da239bc724db8ffe890adc63de6",
+      "git_size": 19477
+    },
+    {
+      "path": "МУ_ЛР_01_Анализ_объекта.docx",
+      "git_blob": "d80fdd2eebdc9a76f0a4559e674c7cf676aaa92f",
+      "git_size": 291256
+    },
+    {
+      "path": "МУ_ЛР_01_Анализ_объекта.md",
+      "git_blob": "b135830be06c4afd80ee906baf08b6a308450f41",
+      "git_size": 33388
+    },
+    {
+      "path": "МУ_ЛР_02_Фотограмметрия.docx",
+      "git_blob": "5c441c41ab94ca0478b61a04a8417ad5b2611fe2",
+      "git_size": 809913
+    },
+    {
+      "path": "МУ_ЛР_02_Фотограмметрия.md",
+      "git_blob": "552642fe2c8d864f92e2dfed29b7f69e6fd2268d",
+      "git_size": 25681
+    },
+    {
+      "path": "МУ_ЛР_03_Обработка_скана.docx",
+      "git_blob": "6e2ec4bc8d7a550fae8e9c7f5680cf40b32a48f8",
+      "git_size": 783033
+    },
+    {
+      "path": "МУ_ЛР_03_Обработка_скана.md",
+      "git_blob": "96757a8abb395ca9d5a0792a2ffcbb63e0aec23a",
+      "git_size": 33928
+    },
+    {
+      "path": "МУ_лабораторная_1.docx",
+      "git_blob": "d0756761989ec966520f4176cb801205dc789614",
+      "git_size": 175024
+    },
+    {
+      "path": "МУ_лабораторная_1.md",
+      "git_blob": "6b51e38bdabbcb771bc8186ccde6d672111713f1",
+      "git_size": 38319
+    },
+    {
+      "path": "МУ_лабораторная_2.docx",
+      "git_blob": "a15eccdd97a9b1b0c3689d4272612aa383313b76",
+      "git_size": 307493
+    },
+    {
+      "path": "МУ_лабораторная_2.md",
+      "git_blob": "592f1c501b145a12f0e8bdc0c875180fc8d17278",
+      "git_size": 34828
+    },
+    {
+      "path": "МУ_лабораторная_3.docx",
+      "git_blob": "2899ebd11e34130f34438a7112beddf65d5ea0e5",
+      "git_size": 236292
+    },
+    {
+      "path": "МУ_лабораторная_3.md",
+      "git_blob": "596a5a0e8189b181fa566639b56e8760744b4e97",
+      "git_size": 39360
+    },
+    {
+      "path": "МУ_лабораторная_4.docx",
+      "git_blob": "70623abe07af3f633ac37ed4693a70e175834bc3",
+      "git_size": 181281
+    },
+    {
+      "path": "МУ_лабораторная_4.md",
+      "git_blob": "284e08ce2f6329bdc98dd169fb7291ab9c327bbb",
+      "git_size": 33038
+    },
+    {
+      "path": "МУ_лабораторная_5.docx",
+      "git_blob": "dda291cde0872e8f0abede56b7fceee57d173b44",
+      "git_size": 174026
+    },
+    {
+      "path": "МУ_лабораторная_5.md",
+      "git_blob": "32d8f55100b8696cc1b79799082c9fedccc26a93",
+      "git_size": 36532
+    },
+    {
+      "path": "МУ_лекция_1.docx",
+      "git_blob": "7ef1e3f853c8bd45efc555c9bcc30a8cca2d67ea",
+      "git_size": 1111060
+    },
+    {
+      "path": "МУ_лекция_1.md",
+      "git_blob": "0d5148d6301f6dae063d62ec776e3476c3f8ea76",
+      "git_size": 80827
+    },
+    {
+      "path": "МУ_лекция_2.docx",
+      "git_blob": "3f93a885a3740966b4cf04fd94651d62b98bc3b4",
+      "git_size": 998209
+    },
+    {
+      "path": "МУ_лекция_2.md",
+      "git_blob": "136183afcd5f9be3664316e2165a844b22d1019b",
+      "git_size": 65540
+    },
+    {
+      "path": "МУ_лекция_3.docx",
+      "git_blob": "ee980d318a6b3abc6e3f5fd217854fabec8bf25c",
+      "git_size": 1147972
+    },
+    {
+      "path": "МУ_лекция_3.md",
+      "git_blob": "674b341e3160fdc00caa296397a69dd811b048eb",
+      "git_size": 60216
+    },
+    {
+      "path": "Протокол_ЛР_01.xlsx",
+      "git_blob": "ab42d0c8f17faa366c5d76bee67b7b36e21d561c",
+      "git_size": 17967
+    },
+    {
+      "path": "Протокол_ЛР_02.xlsx",
+      "git_blob": "b1f0a2a9951416612788a4277af57640c7319e37",
+      "git_size": 13625
+    },
+    {
+      "path": "Протокол_ЛР_03.xlsx",
+      "git_blob": "1c857fa9c92e47dcf11742d1a731b858a79cafab",
+      "git_size": 13770
+    },
+    {
+      "path": "Сканы отчетов/IMG_4707.jpeg",
+      "git_blob": "22ff774094d51d8bf8e042464ff8c8644250e09b",
+      "git_size": 325025
+    },
+    {
+      "path": "Сканы отчетов/IMG_4708.jpeg",
+      "git_blob": "e7c95d1108294879676d8a00e9b1d6934896511f",
+      "git_size": 348713
+    },
+    {
+      "path": "Сканы отчетов/IMG_4709.jpeg",
+      "git_blob": "5795b021fb68f0ea93d440e8a7686af7883d69f8",
+      "git_size": 338659
+    },
+    {
+      "path": "Сканы отчетов/IMG_4710.jpeg",
+      "git_blob": "de9d93c6fb679a53f3d3057c30f41709d7a098e0",
+      "git_size": 371075
+    },
+    {
+      "path": "Сканы отчетов/IMG_4711.jpeg",
+      "git_blob": "66d3ce8951d6056902130e6dffd73f6a267c49e0",
+      "git_size": 344803
+    },
+    {
+      "path": "Сканы отчетов/IMG_4712.jpeg",
+      "git_blob": "7df7656d194da8568ea32f0449a58efaa6358194",
+      "git_size": 332955
+    },
+    {
+      "path": "Сканы отчетов/IMG_4713.jpeg",
+      "git_blob": "85f67138bdca6a6a8ff4eafcfef03853d80e9638",
+      "git_size": 362385
+    },
+    {
+      "path": "Сканы отчетов/IMG_4714.jpeg",
+      "git_blob": "abc0690b35788275734423523479967408266de9",
+      "git_size": 314679
+    },
+    {
+      "path": "Сканы отчетов/IMG_4715.jpeg",
+      "git_blob": "acfaab0e6b015f8803569075df11b766d3a1a911",
+      "git_size": 381908
+    },
+    {
+      "path": "Сканы отчетов/IMG_4716.jpeg",
+      "git_blob": "2cda044395c69b3d4bf82750828ad7613a7065ee",
+      "git_size": 333249
+    },
+    {
+      "path": "Сканы отчетов/README.md",
+      "git_blob": "f3451c442df7528e4d946fbcd0e89aef1a040850",
+      "git_size": 2985
+    },
+    {
+      "path": "набор фото/IMG_4512 (2).jpeg",
+      "git_blob": "0652927767e6eea0a3882c8622491afb3f759235",
+      "git_size": 2887231
+    },
+    {
+      "path": "набор фото/IMG_4513 (3).jpeg",
+      "git_blob": "0e865123ee299af03443fb149c2adaef0b1e0284",
+      "git_size": 3014886
+    },
+    {
+      "path": "набор фото/IMG_4514 (3).jpeg",
+      "git_blob": "e525f7160d07981471b19a8ee0002ca266ded6ae",
+      "git_size": 2929323
+    },
+    {
+      "path": "набор фото/IMG_4515 (3).jpeg",
+      "git_blob": "2ad6e434b24da08d0fffea792aeaf1f0d9367c0d",
+      "git_size": 3056809
+    },
+    {
+      "path": "набор фото/IMG_4516 (2).jpeg",
+      "git_blob": "dd6af346d4b0340671c86ed10e6232ee2d26810e",
+      "git_size": 2986508
+    },
+    {
+      "path": "набор фото/IMG_4517 (3).jpeg",
+      "git_blob": "1224ea6d562ea9bd2d26554fb254fd89863054ec",
+      "git_size": 2909772
+    },
+    {
+      "path": "набор фото/IMG_4518 (2).jpeg",
+      "git_blob": "3f47fd739b3e822b755721470738c58835a79a2a",
+      "git_size": 2852884
+    },
+    {
+      "path": "набор фото/IMG_4519 (2).jpeg",
+      "git_blob": "b00770bde96b81703e6b806958a346b2736e885c",
+      "git_size": 2847841
+    },
+    {
+      "path": "набор фото/IMG_4520 (2).jpeg",
+      "git_blob": "e2527993f1d2f06d7da970b2f5cb9a375912fdf1",
+      "git_size": 2885136
+    },
+    {
+      "path": "набор фото/IMG_4521 (2).jpeg",
+      "git_blob": "1041c1ff125420c5070e249c53918b2ead9f6a14",
+      "git_size": 2723353
+    },
+    {
+      "path": "набор фото/IMG_4522.jpeg",
+      "git_blob": "89c9b58bd581033af6baedaefac7b4a2c10c115e",
+      "git_size": 2714533
+    },
+    {
+      "path": "набор фото/IMG_4523.jpeg",
+      "git_blob": "8898030c389d0d870cd68105992e7060a9db9c82",
+      "git_size": 2711452
+    },
+    {
+      "path": "набор фото/IMG_4524 (1).jpeg",
+      "git_blob": "3926b61eaa4b11e6b09e1aa299af541536b72330",
+      "git_size": 2723049
+    },
+    {
+      "path": "набор фото/IMG_4525 (1).jpeg",
+      "git_blob": "86678f5988a7f0ce5b3c5fb6d3cc542a985f1f1c",
+      "git_size": 2931074
+    },
+    {
+      "path": "набор фото/IMG_4526 (1).jpeg",
+      "git_blob": "d57f60533cb6d708283ca0be989cc440c55c62cd",
+      "git_size": 2735635
+    },
+    {
+      "path": "набор фото/IMG_4527 (2).jpeg",
+      "git_blob": "410c8f04de293decf2652bc274a8be0a8d4a2d63",
+      "git_size": 2795883
+    },
+    {
+      "path": "набор фото/IMG_4528 (2).jpeg",
+      "git_blob": "c0e11f88ef1869ccf76c2dc16d51076031fd5350",
+      "git_size": 2903180
+    },
+    {
+      "path": "набор фото/IMG_4529.jpeg",
+      "git_blob": "15228fb60588fa770f850489fa2666c1ae90e5c1",
+      "git_size": 2585674
+    },
+    {
+      "path": "набор фото/IMG_4530 (2).jpeg",
+      "git_blob": "c9936a8e763e81036aeb07a45d10316b4fe5d2fb",
+      "git_size": 2718190
+    },
+    {
+      "path": "набор фото/IMG_4531 (2).jpeg",
+      "git_blob": "2f46656a3812f57910e34ec91d57642e915ac0c3",
+      "git_size": 2818741
+    },
+    {
+      "path": "набор фото/IMG_4532 (2).jpeg",
+      "git_blob": "0f91c76bd60bc395d30abd7953df2c40cd0f5ced",
+      "git_size": 2591017
+    },
+    {
+      "path": "набор фото/IMG_4533 (1).jpeg",
+      "git_blob": "769479c2aedff21862dbd41850dda6fc842e4c44",
+      "git_size": 2536135
+    },
+    {
+      "path": "набор фото/IMG_4534 (2).jpeg",
+      "git_blob": "9cfa650c1b05984cf58cbb703c0eab4ef0fffec5",
+      "git_size": 2621744
+    },
+    {
+      "path": "набор фото/IMG_4535 (1).jpeg",
+      "git_blob": "5962d50fec4e97ab484a850a61248f6618496462",
+      "git_size": 2660959
+    },
+    {
+      "path": "набор фото/IMG_4536.jpeg",
+      "git_blob": "fd860394aa1d815daaa22058f8f3e99f7c41269e",
+      "git_size": 2611464
+    },
+    {
+      "path": "набор фото/IMG_4537 (2).jpeg",
+      "git_blob": "b8b7dd19311e38e13d4b11ff9c9f79feb7a4331c",
+      "git_size": 2471104
+    },
+    {
+      "path": "набор фото/IMG_4538.jpeg",
+      "git_blob": "739c9e900fa8e6412a3fcfb62c4f38971da87892",
+      "git_size": 2894570
+    },
+    {
+      "path": "набор фото/IMG_4539.jpeg",
+      "git_blob": "d24325c9d2b10eed41da3f2bd55a7540dcb12e02",
+      "git_size": 2960136
+    },
+    {
+      "path": "набор фото/IMG_4540.jpeg",
+      "git_blob": "532a3836995fc6c8139645fb82880b9a55996274",
+      "git_size": 2770996
+    },
+    {
+      "path": "набор фото/IMG_4541.jpeg",
+      "git_blob": "caecb3bcc343c9d1dca9e066d7dbd6b42f23bfeb",
+      "git_size": 2716931
+    },
+    {
+      "path": "набор фото/IMG_4542.jpeg",
+      "git_blob": "a2b3087f1e80a79c28283c541ef122088cd78817",
+      "git_size": 2709293
+    },
+    {
+      "path": "набор фото/IMG_4543.jpeg",
+      "git_blob": "e5c9532d7a283304892a881eae68aee07ae92062",
+      "git_size": 2799781
+    },
+    {
+      "path": "набор фото/IMG_4544.jpeg",
+      "git_blob": "215e8232622c883c57998a4fae4b71bacc1972f4",
+      "git_size": 2889043
+    },
+    {
+      "path": "набор фото/IMG_4545.jpeg",
+      "git_blob": "d55c440580e26dde92f7c72b9f2dd136564d2f4f",
+      "git_size": 2824180
+    },
+    {
+      "path": "набор фото/IMG_4546.jpeg",
+      "git_blob": "6af4e579ff152ab7cbd8989971127a8cd418ebc3",
+      "git_size": 2634948
+    },
+    {
+      "path": "набор фото/IMG_4547.jpeg",
+      "git_blob": "b52c70c4d7295c4e976b9f9b17bc474d2d380c9f",
+      "git_size": 2700657
+    },
+    {
+      "path": "набор фото/IMG_4548.jpeg",
+      "git_blob": "e786313c1e6303f5cd7dbfbd6cc2ef4cb20df536",
+      "git_size": 2692652
+    },
+    {
+      "path": "набор фото/IMG_4549.jpeg",
+      "git_blob": "f0a5aa16dc30baad8fee36e0c2476e6b72f76796",
+      "git_size": 3051652
+    },
+    {
+      "path": "набор фото/IMG_4550.jpeg",
+      "git_blob": "784f652292df392142821625eaa70c06f8d47537",
+      "git_size": 2984227
+    },
+    {
+      "path": "набор фото/IMG_4551.jpeg",
+      "git_blob": "b00a5b2951e2ff8596f646939e3e8514afd7d271",
+      "git_size": 2874625
+    },
+    {
+      "path": "набор фото/IMG_4552.jpeg",
+      "git_blob": "46a5e60c6138cc0bc19996c62caf268cc26d9308",
+      "git_size": 2923694
+    },
+    {
+      "path": "фото к 1ой ЛР/IMG_4696.jpeg",
+      "git_blob": "006795c3f1defd1f2a06041d65835f7332aae632",
+      "git_size": 355526
+    },
+    {
+      "path": "фото к 1ой ЛР/IMG_4698.jpeg",
+      "git_blob": "cf8e0d45e5e26f2d6ca3d0b551bafa7e6b139fd5",
+      "git_size": 348450
+    },
+    {
+      "path": "фото к 1ой ЛР/замеры дно.jpeg",
+      "git_blob": "63f51272154001bdac4853aa7673eafe8d342f46",
+      "git_size": 336299
+    },
+    {
+      "path": "фото к 1ой ЛР/замеры пластиковая деталь сбоку.jpeg",
+      "git_blob": "1b7cd61f30557abb5217e46ef2978561ec42f10c",
+      "git_size": 358558
+    },
+    {
+      "path": "фото к 1ой ЛР/замеры пластиковая деталь спереди.jpeg",
+      "git_blob": "0e6e4e8b2b6d668937eb955f493e5f111b7b5323",
+      "git_size": 357833
+    },
+    {
+      "path": "фото к 1ой ЛР/фото детали спереди.jpeg",
+      "git_blob": "01852256cc3f30286e21eba61145ff7148967488",
+      "git_size": 301539
+    },
+    {
+      "path": "фото к 1ой ЛР/фото дно.jpeg",
+      "git_blob": "364caa2115ab9a7cdb4592c62a6b8c1bf204d800",
+      "git_size": 243382
+    },
+    {
+      "path": "фото к 1ой ЛР/фото пластиковая деталь сбоку.jpeg",
+      "git_blob": "f76323e6f116c968765715da05cdddc71a330373",
+      "git_size": 260240
+    },
+    {
+      "path": "фото к 1ой ЛР/ширина профиля замеры.jpeg",
+      "git_blob": "412187772b3e1a1e9d5b50d80b00231b8717c744",
+      "git_size": 325390
+    },
+    {
+      "path": "фото к 1ой ЛР/эскиз вид сбоку.jpeg",
+      "git_blob": "a958a1570c25a2002bd8722aee86b975c9a5394b",
+      "git_size": 353982
+    },
+    {
+      "path": "фото к 1ой ЛР/эскиз вид сверху.jpeg",
+      "git_blob": "cf8e0d45e5e26f2d6ca3d0b551bafa7e6b139fd5",
+      "git_size": 348450
+    },
+    {
+      "path": "фото к 1ой ЛР/эскиз вид спереди.jpeg",
+      "git_blob": "90cab9e0ffb5e13bd1f3f3f029d462d756f3631e",
+      "git_size": 371148
+    },
+    {
+      "path": "фото первой съемки на подставке/IMG_20260919_114047.jpg",
+      "git_blob": "845cc751b9566aee9344c388eade169782ff0199",
+      "git_size": 4957378
+    },
+    {
+      "path": "фото первой съемки на подставке/IMG_20260919_114110.jpg",
+      "git_blob": "ec1431414fc9c848d887d00aaff3bff2459b6aed",
+      "git_size": 5019595
+    },
+    {
+      "path": "фото первой съемки на подставке/IMG_20260919_114222.jpg",
+      "git_blob": "7ff399ee75a22e76b2715c619bef58c6388ab036",
+      "git_size": 5042499
+    },
+    {
+      "path": "фото первой съемки на подставке/IMG_20260919_114240.jpg",
+      "git_blob": "6a7b2766836964f13b6b82fa71334929e765ef3b",
+      "git_size": 3413796
+    }
+  ],
+  "support_files": [
+    "ЛР5_План_выполнения.md",
+    "scan/lr5/INPUTS.md",
+    "scan/lr5/input_manifest.json",
+    "scripts/download_lr5_inputs.py",
+    "ЛР5_Воротилов_Метелкин.md"
+  ]
+}

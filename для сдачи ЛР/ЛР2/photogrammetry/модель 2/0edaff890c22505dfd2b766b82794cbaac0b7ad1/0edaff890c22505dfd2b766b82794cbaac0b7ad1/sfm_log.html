@@ -1,0 +1,722 @@
+<html><head>
+<link rel="stylesheet" type="text/css" href="http://jsxgraph.uni-bayreuth.de/distrib/jsxgraph.css" />
+<link rel="stylesheet" type="text/css" href="http://imagine.enpc.fr/~moulonp/style.css" /><script type="text/javascript" src="http://cdnjs.cloudflare.com/ajax/libs/jsxgraph/0.93/jsxgraphcore.js"></script>
+<title>[log] Sequential SfM reconstruction</title>
+</head>
+<h1>[log] Sequential SfM reconstruction</h1>
+<hr>Dataset info:Views count: 306<br><h3>Essential Matrix.</h3>
+
+<b>Robust Essential matrix:</b><br>-> View I:<br>id: 330542349<br>image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0027.jpg<br>-> View J:<br>id: 1876520656<br>image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0060.jpg<br><br>- Threshold: 64.9549<br>- Resection status: OK<br>- # points used for robust Essential matrix estimation: 308<br>- # points validated by robust estimation: 138<br>- % points validated: 0.448052<br><h3>Initial triangulation - Residual of the robust estimation.<br>Thresholded at: 64.9549</h3>
+<h3>Histogram of residuals</h3>
+
+<div id="InitialPairTriangulationKeptInfo" class="jxgbox" style="width:600px; height:300px;"></div>
+<script type="text/javascript">
+var board = JXG.JSXGraph.initBoard('InitialPairTriangulationKeptInfo', {boundingbox: [-10, 10, 10, -10], axis:true,showCopyright:false});
+board.suspendUpdate();
+var data0= [0.00000,0.20588,0.41176,0.61765,0.82353,1.02941,1.23529,1.44118,1.64706,1.85294,2.05882,2.26471,2.47059,2.67647,2.88235,3.08824,3.29412,3.50000,3.70588,3.91176,4.11765,4.32353,4.52941,4.73529,4.94118,5.14706,5.35294,5.55882,5.76471,5.97059,6.17647,6.38235,6.58824,6.79412,7.00000,];
+var data1= [39.00000,21.00000,38.00000,32.00000,17.00000,22.00000,10.00000,11.00000,9.00000,16.00000,10.00000,4.00000,8.00000,5.00000,3.00000,2.00000,9.00000,5.00000,1.00000,3.00000,2.00000,0.00000,2.00000,1.00000,2.00000,0.00000,1.00000,1.00000,1.00000,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,];
+board.createElement('chart', [ data0,data1], {chartStyle:'line,point',labels:[ data0,data1],strokeColor:'#0000ff',highlightStrokeColor:'#0000ff'});
+var p2 = board.create('point',[64.95492,0.00000], {fixed:true});
+var p3 = board.create('point',[64.95492,39.00000], {fixed:true});
+var li = board.create('line',[p2,p3], {strokeColor:'00ff00',strokeWidth:2});
+board.unsuspendUpdate();
+board.setBoundingBox([-1.40000,46.80000,8.40000,-7.80000]);
+</script>
+<hr><h4>Robust resection of view 329409221: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0025.jpg<br>- Threshold (error max): 31.4651<br>- Resection status: OK<br>- # points used for Resection: 91<br>- # points validated by robust estimation: 81<br>- % points validated: 0.89011<br><h4>Robust resection of view 1560239079: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0393.jpg<br>- Threshold (error max): 36.3577<br>- Resection status: OK<br>- # points used for Resection: 187<br>- # points validated by robust estimation: 155<br>- % points validated: 0.828877<br><h4>Robust resection of view 1597181342: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0391.jpg<br>- Threshold (error max): 23.216<br>- Resection status: OK<br>- # points used for Resection: 248<br>- # points validated by robust estimation: 203<br>- % points validated: 0.818548<br><h4>Robust resection of view 1498634905: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0392.jpg<br>- Threshold (error max): 8.82275<br>- Resection status: OK<br>- # points used for Resection: 566<br>- # points validated by robust estimation: 460<br>- % points validated: 0.812721<br><h4>Robust resection of view 1544541966: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0394.jpg<br>- Threshold (error max): 13.1808<br>- Resection status: OK<br>- # points used for Resection: 427<br>- # points validated by robust estimation: 355<br>- % points validated: 0.831382<br><h4>Robust resection of view 1548515414: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0395.jpg<br>- Threshold (error max): 23.8369<br>- Resection status: OK<br>- # points used for Resection: 320<br>- # points validated by robust estimation: 276<br>- % points validated: 0.8625<br><h4>Robust resection of view 1195607974: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0055.jpg<br>- Threshold (error max): 21.8487<br>- Resection status: OK<br>- # points used for Resection: 445<br>- # points validated by robust estimation: 378<br>- % points validated: 0.849438<br><h4>Robust resection of view 1880371197: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0407.jpg<br>- Threshold (error max): 30.6934<br>- Resection status: OK<br>- # points used for Resection: 441<br>- # points validated by robust estimation: 355<br>- % points validated: 0.804989<br><h4>Robust resection of view 2142513240: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0404.jpg<br>- Threshold (error max): 31.0702<br>- Resection status: OK<br>- # points used for Resection: 509<br>- # points validated by robust estimation: 419<br>- % points validated: 0.823183<br><h4>Robust resection of view 38658678: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0397.jpg<br>- Threshold (error max): 22.921<br>- Resection status: OK<br>- # points used for Resection: 554<br>- # points validated by robust estimation: 466<br>- % points validated: 0.841155<br><h4>Robust resection of view 1915102783: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0403.jpg<br>- Threshold (error max): 17.2001<br>- Resection status: OK<br>- # points used for Resection: 619<br>- # points validated by robust estimation: 494<br>- % points validated: 0.798061<br><h4>Robust resection of view 1915963769: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0402.jpg<br>- Threshold (error max): 21.0225<br>- Resection status: OK<br>- # points used for Resection: 621<br>- # points validated by robust estimation: 499<br>- % points validated: 0.803543<br><h4>Robust resection of view 1597917909: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0396.jpg<br>- Threshold (error max): 23.4475<br>- Resection status: OK<br>- # points used for Resection: 468<br>- # points validated by robust estimation: 371<br>- % points validated: 0.792735<br><h4>Robust resection of view 61272734: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0399.jpg<br>- Threshold (error max): 21.4255<br>- Resection status: OK<br>- # points used for Resection: 632<br>- # points validated by robust estimation: 531<br>- % points validated: 0.84019<br><h4>Robust resection of view 1883895175: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0400.jpg<br>- Threshold (error max): 20.3719<br>- Resection status: OK<br>- # points used for Resection: 649<br>- # points validated by robust estimation: 544<br>- % points validated: 0.838213<br><h4>Robust resection of view 1885761644: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0401.jpg<br>- Threshold (error max): 15.3171<br>- Resection status: OK<br>- # points used for Resection: 692<br>- # points validated by robust estimation: 540<br>- % points validated: 0.780347<br><h4>Robust resection of view 66396461: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0398.jpg<br>- Threshold (error max): 19.0236<br>- Resection status: OK<br>- # points used for Resection: 625<br>- # points validated by robust estimation: 524<br>- % points validated: 0.8384<br><h4>Robust resection of view 1204865399: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0053.jpg<br>- Threshold (error max): 18.2868<br>- Resection status: OK<br>- # points used for Resection: 695<br>- # points validated by robust estimation: 576<br>- % points validated: 0.828777<br><h4>Robust resection of view 1203412446: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0054.jpg<br>- Threshold (error max): 16.6272<br>- Resection status: OK<br>- # points used for Resection: 851<br>- # points validated by robust estimation: 717<br>- % points validated: 0.842538<br><h4>Robust resection of view 2131451430: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0408.jpg<br>- Threshold (error max): 14.9359<br>- Resection status: OK<br>- # points used for Resection: 1086<br>- # points validated by robust estimation: 923<br>- % points validated: 0.849908<br><h4>Robust resection of view 1142497646: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0052.jpg<br>- Threshold (error max): 16.3866<br>- Resection status: OK<br>- # points used for Resection: 763<br>- # points validated by robust estimation: 620<br>- % points validated: 0.812582<br><h4>Robust resection of view 896892380: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0030.jpg<br>- Threshold (error max): 20.4498<br>- Resection status: OK<br>- # points used for Resection: 793<br>- # points validated by robust estimation: 677<br>- % points validated: 0.85372<br><h4>Robust resection of view 1200452342: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0056.jpg<br>- Threshold (error max): 16.6609<br>- Resection status: OK<br>- # points used for Resection: 745<br>- # points validated by robust estimation: 617<br>- % points validated: 0.828188<br><h4>Robust resection of view 1202598421: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0057.jpg<br>- Threshold (error max): 15.8889<br>- Resection status: OK<br>- # points used for Resection: 905<br>- # points validated by robust estimation: 741<br>- % points validated: 0.818785<br><h4>Robust resection of view 1190472540: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0058.jpg<br>- Threshold (error max): 17.6586<br>- Resection status: OK<br>- # points used for Resection: 841<br>- # points validated by robust estimation: 675<br>- % points validated: 0.802616<br><h4>Robust resection of view 1020807552: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0033.jpg<br>- Threshold (error max): 17.2184<br>- Resection status: OK<br>- # points used for Resection: 755<br>- # points validated by robust estimation: 596<br>- % points validated: 0.789404<br><h4>Robust resection of view 892809033: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0031.jpg<br>- Threshold (error max): 16.2279<br>- Resection status: OK<br>- # points used for Resection: 933<br>- # points validated by robust estimation: 781<br>- % points validated: 0.837085<br><h4>Robust resection of view 1020191228: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0032.jpg<br>- Threshold (error max): 12.2932<br>- Resection status: OK<br>- # points used for Resection: 1027<br>- # points validated by robust estimation: 837<br>- % points validated: 0.814995<br><h4>Robust resection of view 653293516: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0012.jpg<br>- Threshold (error max): 57.9038<br>- Resection status: OK<br>- # points used for Resection: 194<br>- # points validated by robust estimation: 165<br>- % points validated: 0.850515<br><h4>Robust resection of view 644345965: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0017.jpg<br>- Threshold (error max): 30.8591<br>- Resection status: OK<br>- # points used for Resection: 217<br>- # points validated by robust estimation: 167<br>- % points validated: 0.769585<br><h4>Robust resection of view 342421603: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0386.jpg<br>- Threshold (error max): 46.228<br>- Resection status: OK<br>- # points used for Resection: 219<br>- # points validated by robust estimation: 178<br>- % points validated: 0.812785<br><h4>Robust resection of view 366207360: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0385.jpg<br>- Threshold (error max): 26.336<br>- Resection status: OK<br>- # points used for Resection: 211<br>- # points validated by robust estimation: 133<br>- % points validated: 0.630332<br><h4>Robust resection of view 339010121: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0383.jpg<br>- Threshold (error max): 23.7193<br>- Resection status: OK<br>- # points used for Resection: 192<br>- # points validated by robust estimation: 131<br>- % points validated: 0.682292<br><h4>Robust resection of view 454658732: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0007.jpg<br>- Threshold (error max): 53.4781<br>- Resection status: OK<br>- # points used for Resection: 198<br>- # points validated by robust estimation: 168<br>- % points validated: 0.848485<br><h4>Robust resection of view 1867112780: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0064.jpg<br>- Threshold (error max): 45.8805<br>- Resection status: OK<br>- # points used for Resection: 205<br>- # points validated by robust estimation: 158<br>- % points validated: 0.770732<br><h4>Robust resection of view 514505069: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0005.jpg<br>- Threshold (error max): 44.6904<br>- Resection status: OK<br>- # points used for Resection: 231<br>- # points validated by robust estimation: 183<br>- % points validated: 0.792208<br><h4>Robust resection of view 485916628: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0006.jpg<br>- Threshold (error max): 45.5695<br>- Resection status: OK<br>- # points used for Resection: 227<br>- # points validated by robust estimation: 188<br>- % points validated: 0.828194<br><h4>Robust resection of view 364275400: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0387.jpg<br>- Threshold (error max): 37.24<br>- Resection status: OK<br>- # points used for Resection: 230<br>- # points validated by robust estimation: 175<br>- % points validated: 0.76087<br><h4>Robust resection of view 648976886: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0015.jpg<br>- Threshold (error max): 47.6266<br>- Resection status: OK<br>- # points used for Resection: 223<br>- # points validated by robust estimation: 177<br>- % points validated: 0.793722<br><h4>Robust resection of view 927622958: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0040.jpg<br>- Threshold (error max): 22.429<br>- Resection status: OK<br>- # points used for Resection: 274<br>- # points validated by robust estimation: 186<br>- % points validated: 0.678832<br><h4>Robust resection of view 507845180: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0002.jpg<br>- Threshold (error max): 49.413<br>- Resection status: OK<br>- # points used for Resection: 243<br>- # points validated by robust estimation: 195<br>- % points validated: 0.802469<br><h4>Robust resection of view 506757873: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0001.jpg<br>- Threshold (error max): 56.6561<br>- Resection status: OK<br>- # points used for Resection: 261<br>- # points validated by robust estimation: 216<br>- % points validated: 0.827586<br><h4>Robust resection of view 1828710600: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0062.jpg<br>- Threshold (error max): 42.4206<br>- Resection status: OK<br>- # points used for Resection: 297<br>- # points validated by robust estimation: 245<br>- % points validated: 0.824916<br><h4>Robust resection of view 1013384679: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0038.jpg<br>- Threshold (error max): 24.5431<br>- Resection status: OK<br>- # points used for Resection: 395<br>- # points validated by robust estimation: 301<br>- % points validated: 0.762025<br><h4>Robust resection of view 1007222759: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0039.jpg<br>- Threshold (error max): 20.5702<br>- Resection status: OK<br>- # points used for Resection: 353<br>- # points validated by robust estimation: 248<br>- % points validated: 0.70255<br><h4>Robust resection of view 1820466216: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0061.jpg<br>- Threshold (error max): 22.4441<br>- Resection status: OK<br>- # points used for Resection: 446<br>- # points validated by robust estimation: 321<br>- % points validated: 0.719731<br><h4>Robust resection of view 1557284909: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0390.jpg<br>- Threshold (error max): 24.2115<br>- Resection status: OK<br>- # points used for Resection: 461<br>- # points validated by robust estimation: 336<br>- % points validated: 0.72885<br><h4>Robust resection of view 319072483: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0024.jpg<br>- Threshold (error max): 31.8296<br>- Resection status: OK<br>- # points used for Resection: 487<br>- # points validated by robust estimation: 409<br>- % points validated: 0.839836<br><h4>Robust resection of view 1016196322: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0036.jpg<br>- Threshold (error max): 26.6516<br>- Resection status: OK<br>- # points used for Resection: 593<br>- # points validated by robust estimation: 487<br>- % points validated: 0.821248<br><h4>Robust resection of view 319912864: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0026.jpg<br>- Threshold (error max): 27.4499<br>- Resection status: OK<br>- # points used for Resection: 574<br>- # points validated by robust estimation: 475<br>- % points validated: 0.827526<br><h4>Robust resection of view 393408966: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0388.jpg<br>- Threshold (error max): 29.2703<br>- Resection status: OK<br>- # points used for Resection: 417<br>- # points validated by robust estimation: 332<br>- % points validated: 0.796163<br><h4>Robust resection of view 377721127: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0028.jpg<br>- Threshold (error max): 16.9447<br>- Resection status: OK<br>- # points used for Resection: 904<br>- # points validated by robust estimation: 746<br>- % points validated: 0.825221<br><h4>Robust resection of view 1021566334: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0034.jpg<br>- Threshold (error max): 11.8134<br>- Resection status: OK<br>- # points used for Resection: 901<br>- # points validated by robust estimation: 709<br>- % points validated: 0.786903<br><h4>Robust resection of view 345390906: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0389.jpg<br>- Threshold (error max): 28.4529<br>- Resection status: OK<br>- # points used for Resection: 406<br>- # points validated by robust estimation: 301<br>- % points validated: 0.741379<br><h4>Robust resection of view 2146997950: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0405.jpg<br>- Threshold (error max): 18.7683<br>- Resection status: OK<br>- # points used for Resection: 700<br>- # points validated by robust estimation: 591<br>- % points validated: 0.844286<br><h4>Robust resection of view 1191329184: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0059.jpg<br>- Threshold (error max): 23.0636<br>- Resection status: OK<br>- # points used for Resection: 638<br>- # points validated by robust estimation: 509<br>- % points validated: 0.797806<br><h4>Robust resection of view 1886458019: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0406.jpg<br>- Threshold (error max): 14.7043<br>- Resection status: OK<br>- # points used for Resection: 726<br>- # points validated by robust estimation: 584<br>- % points validated: 0.804408<br><h4>Robust resection of view 378826281: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0029.jpg<br>- Threshold (error max): 13.6923<br>- Resection status: OK<br>- # points used for Resection: 984<br>- # points validated by robust estimation: 814<br>- % points validated: 0.827236<br><h4>Robust resection of view 1560256588: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0356.jpg<br>- Threshold (error max): 75.6246<br>- Resection status: OK<br>- # points used for Resection: 142<br>- # points validated by robust estimation: 123<br>- % points validated: 0.866197<br><h4>Robust resection of view 1553725116: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0357.jpg<br>- Threshold (error max): 73.6282<br>- Resection status: OK<br>- # points used for Resection: 142<br>- # points validated by robust estimation: 116<br>- % points validated: 0.816901<br><h4>Robust resection of view 62188633: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0362.jpg<br>- Threshold (error max): 44.0606<br>- Resection status: OK<br>- # points used for Resection: 165<br>- # points validated by robust estimation: 131<br>- % points validated: 0.793939<br><h4>Robust resection of view 1092411986: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0072.jpg<br>- Threshold (error max): 46.4016<br>- Resection status: OK<br>- # points used for Resection: 170<br>- # points validated by robust estimation: 110<br>- % points validated: 0.647059<br><h4>Robust resection of view 577897107: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0358.jpg<br>- Threshold (error max): 62.3387<br>- Resection status: OK<br>- # points used for Resection: 143<br>- # points validated by robust estimation: 121<br>- % points validated: 0.846154<br><h4>Robust resection of view 1599669439: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0355.jpg<br>- Threshold (error max): 63.9862<br>- Resection status: OK<br>- # points used for Resection: 139<br>- # points validated by robust estimation: 112<br>- % points validated: 0.805755<br><h4>Robust resection of view 1325016805: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0069.jpg<br>- Threshold (error max): 45.9959<br>- Resection status: OK<br>- # points used for Resection: 172<br>- # points validated by robust estimation: 127<br>- % points validated: 0.738372<br><h4>Robust resection of view 571467752: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0359.jpg<br>- Threshold (error max): 51.2936<br>- Resection status: OK<br>- # points used for Resection: 143<br>- # points validated by robust estimation: 109<br>- % points validated: 0.762238<br><h4>Robust resection of view 56786277: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0360.jpg<br>- Threshold (error max): 57.6195<br>- Resection status: OK<br>- # points used for Resection: 155<br>- # points validated by robust estimation: 126<br>- % points validated: 0.812903<br><h4>Robust resection of view 598682079: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0363.jpg<br>- Threshold (error max): 47.8695<br>- Resection status: OK<br>- # points used for Resection: 155<br>- # points validated by robust estimation: 129<br>- % points validated: 0.832258<br><h4>Robust resection of view 597490179: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0366.jpg<br>- Threshold (error max): 27.0009<br>- Resection status: OK<br>- # points used for Resection: 173<br>- # points validated by robust estimation: 129<br>- % points validated: 0.745665<br><h4>Robust resection of view 1711912063: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0066.jpg<br>- Threshold (error max): 40.6658<br>- Resection status: OK<br>- # points used for Resection: 213<br>- # points validated by robust estimation: 159<br>- % points validated: 0.746479<br><h4>Robust resection of view 60169356: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0361.jpg<br>- Threshold (error max): 48.4311<br>- Resection status: OK<br>- # points used for Resection: 181<br>- # points validated by robust estimation: 142<br>- % points validated: 0.78453<br><h4>Robust resection of view 595841675: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0364.jpg<br>- Threshold (error max): 57.2611<br>- Resection status: OK<br>- # points used for Resection: 162<br>- # points validated by robust estimation: 139<br>- % points validated: 0.858025<br><h4>Robust resection of view 577880029: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0367.jpg<br>- Threshold (error max): 49.5984<br>- Resection status: OK<br>- # points used for Resection: 192<br>- # points validated by robust estimation: 153<br>- % points validated: 0.796875<br><h4>Robust resection of view 1101162403: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0070.jpg<br>- Threshold (error max): 56.5089<br>- Resection status: OK<br>- # points used for Resection: 189<br>- # points validated by robust estimation: 135<br>- % points validated: 0.714286<br><h4>Robust resection of view 1867398704: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0065.jpg<br>- Threshold (error max): 32.8828<br>- Resection status: OK<br>- # points used for Resection: 198<br>- # points validated by robust estimation: 165<br>- % points validated: 0.833333<br><h4>Robust resection of view 591243803: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0373.jpg<br>- Threshold (error max): 31.6435<br>- Resection status: OK<br>- # points used for Resection: 209<br>- # points validated by robust estimation: 162<br>- % points validated: 0.77512<br><h4>Robust resection of view 1714356317: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0067.jpg<br>- Threshold (error max): 36.9638<br>- Resection status: OK<br>- # points used for Resection: 208<br>- # points validated by robust estimation: 149<br>- % points validated: 0.716346<br><h4>Robust resection of view 928764955: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0046.jpg<br>- Threshold (error max): 17.2405<br>- Resection status: OK<br>- # points used for Resection: 330<br>- # points validated by robust estimation: 259<br>- % points validated: 0.784849<br><h4>Robust resection of view 584798751: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0371.jpg<br>- Threshold (error max): 34.1102<br>- Resection status: OK<br>- # points used for Resection: 308<br>- # points validated by robust estimation: 248<br>- % points validated: 0.805195<br><h4>Robust resection of view 807444149: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0045.jpg<br>- Threshold (error max): 14.5721<br>- Resection status: OK<br>- # points used for Resection: 346<br>- # points validated by robust estimation: 256<br>- % points validated: 0.739884<br><h4>Robust resection of view 589797560: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0372.jpg<br>- Threshold (error max): 33.5905<br>- Resection status: OK<br>- # points used for Resection: 269<br>- # points validated by robust estimation: 221<br>- % points validated: 0.821561<br><h4>Robust resection of view 634600914: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0019.jpg<br>- Threshold (error max): 9.33158<br>- Resection status: OK<br>- # points used for Resection: 552<br>- # points validated by robust estimation: 444<br>- % points validated: 0.804348<br><h4>Robust resection of view 934956672: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0044.jpg<br>- Threshold (error max): 12.0336<br>- Resection status: OK<br>- # points used for Resection: 337<br>- # points validated by robust estimation: 243<br>- % points validated: 0.721068<br><h4>Robust resection of view 641723764: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0010.jpg<br>- Threshold (error max): 9.58235<br>- Resection status: OK<br>- # points used for Resection: 602<br>- # points validated by robust estimation: 475<br>- % points validated: 0.789037<br><h4>Robust resection of view 337071731: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0382.jpg<br>- Threshold (error max): 36.3464<br>- Resection status: OK<br>- # points used for Resection: 303<br>- # points validated by robust estimation: 261<br>- % points validated: 0.861386<br><h4>Robust resection of view 925495945: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0043.jpg<br>- Threshold (error max): 15.0059<br>- Resection status: OK<br>- # points used for Resection: 388<br>- # points validated by robust estimation: 289<br>- % points validated: 0.744845<br><h4>Robust resection of view 365685696: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0384.jpg<br>- Threshold (error max): 27.7058<br>- Resection status: OK<br>- # points used for Resection: 435<br>- # points validated by robust estimation: 349<br>- % points validated: 0.802299<br><h4>Robust resection of view 642427262: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0014.jpg<br>- Threshold (error max): 11.9372<br>- Resection status: OK<br>- # points used for Resection: 619<br>- # points validated by robust estimation: 486<br>- % points validated: 0.785137<br><h4>Robust resection of view 1130793621: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0335.jpg<br>- Threshold (error max): 76.1671<br>- Resection status: OK<br>- # points used for Resection: 70<br>- # points validated by robust estimation: 56<br>- % points validated: 0.8<br><h4>Robust resection of view 597446439: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0377.jpg<br>- Threshold (error max): 24.9476<br>- Resection status: OK<br>- # points used for Resection: 139<br>- # points validated by robust estimation: 111<br>- % points validated: 0.798561<br><h4>Robust resection of view 590014978: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0376.jpg<br>- Threshold (error max): 28.1156<br>- Resection status: OK<br>- # points used for Resection: 149<br>- # points validated by robust estimation: 121<br>- % points validated: 0.812081<br><h4>Robust resection of view 437943249: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0083.jpg<br>- Threshold (error max): 58.9809<br>- Resection status: OK<br>- # points used for Resection: 157<br>- # points validated by robust estimation: 114<br>- % points validated: 0.726115<br><h4>Robust resection of view 697457862: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0341.jpg<br>- Threshold (error max): 52.3413<br>- Resection status: OK<br>- # points used for Resection: 156<br>- # points validated by robust estimation: 129<br>- % points validated: 0.826923<br><h4>Robust resection of view 699801762: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0342.jpg<br>- Threshold (error max): 43.8292<br>- Resection status: OK<br>- # points used for Resection: 186<br>- # points validated by robust estimation: 152<br>- % points validated: 0.817204<br><h4>Robust resection of view 468412301: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0081.jpg<br>- Threshold (error max): 51.9365<br>- Resection status: OK<br>- # points used for Resection: 193<br>- # points validated by robust estimation: 115<br>- % points validated: 0.595855<br><h4>Robust resection of view 437362182: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0080.jpg<br>- Threshold (error max): 42.22<br>- Resection status: OK<br>- # points used for Resection: 258<br>- # points validated by robust estimation: 151<br>- % points validated: 0.585271<br><h4>Robust resection of view 293203946: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0347.jpg<br>- Threshold (error max): 39.9195<br>- Resection status: OK<br>- # points used for Resection: 278<br>- # points validated by robust estimation: 237<br>- % points validated: 0.852518<br><h4>Robust resection of view 592065583: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0375.jpg<br>- Threshold (error max): 31.0854<br>- Resection status: OK<br>- # points used for Resection: 246<br>- # points validated by robust estimation: 199<br>- % points validated: 0.808943<br><h4>Robust resection of view 702313063: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0343.jpg<br>- Threshold (error max): 42.4812<br>- Resection status: OK<br>- # points used for Resection: 254<br>- # points validated by robust estimation: 209<br>- % points validated: 0.822835<br><h4>Robust resection of view 316650833: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0344.jpg<br>- Threshold (error max): 38.3699<br>- Resection status: OK<br>- # points used for Resection: 276<br>- # points validated by robust estimation: 225<br>- % points validated: 0.815217<br><h4>Robust resection of view 155530585: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0346.jpg<br>- Threshold (error max): 27.0353<br>- Resection status: OK<br>- # points used for Resection: 298<br>- # points validated by robust estimation: 242<br>- % points validated: 0.812081<br><h4>Robust resection of view 314266543: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0345.jpg<br>- Threshold (error max): 33.6047<br>- Resection status: OK<br>- # points used for Resection: 307<br>- # points validated by robust estimation: 249<br>- % points validated: 0.811075<br><h4>Robust resection of view 321340165: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0348.jpg<br>- Threshold (error max): 36.2644<br>- Resection status: OK<br>- # points used for Resection: 318<br>- # points validated by robust estimation: 267<br>- % points validated: 0.839623<br><h4>Robust resection of view 318989659: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0349.jpg<br>- Threshold (error max): 31.4019<br>- Resection status: OK<br>- # points used for Resection: 365<br>- # points validated by robust estimation: 298<br>- % points validated: 0.816438<br><h4>Robust resection of view 590319717: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0351.jpg<br>- Threshold (error max): 28.4441<br>- Resection status: OK<br>- # points used for Resection: 395<br>- # points validated by robust estimation: 324<br>- % points validated: 0.820253<br><h4>Robust resection of view 594222757: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0350.jpg<br>- Threshold (error max): 26.5038<br>- Resection status: OK<br>- # points used for Resection: 359<br>- # points validated by robust estimation: 295<br>- % points validated: 0.821727<br><h4>Robust resection of view 1102594888: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0076.jpg<br>- Threshold (error max): 33.4537<br>- Resection status: OK<br>- # points used for Resection: 322<br>- # points validated by robust estimation: 212<br>- % points validated: 0.658385<br><h4>Robust resection of view 1100491939: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0074.jpg<br>- Threshold (error max): 27.3443<br>- Resection status: OK<br>- # points used for Resection: 355<br>- # points validated by robust estimation: 253<br>- % points validated: 0.712676<br><h4>Robust resection of view 1101262331: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0075.jpg<br>- Threshold (error max): 44.7016<br>- Resection status: OK<br>- # points used for Resection: 402<br>- # points validated by robust estimation: 273<br>- % points validated: 0.679105<br><h4>Robust resection of view 587574874: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0353.jpg<br>- Threshold (error max): 19.5217<br>- Resection status: OK<br>- # points used for Resection: 462<br>- # points validated by robust estimation: 369<br>- % points validated: 0.798701<br><h4>Robust resection of view 1105132126: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0073.jpg<br>- Threshold (error max): 28.4815<br>- Resection status: OK<br>- # points used for Resection: 516<br>- # points validated by robust estimation: 381<br>- % points validated: 0.738372<br><h4>Robust resection of view 1099692968: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0071.jpg<br>- Threshold (error max): 14.3558<br>- Resection status: OK<br>- # points used for Resection: 578<br>- # points validated by robust estimation: 403<br>- % points validated: 0.697232<br><h4>Robust resection of view 1093185855: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0079.jpg<br>- Threshold (error max): 47.616<br>- Resection status: OK<br>- # points used for Resection: 288<br>- # points validated by robust estimation: 175<br>- % points validated: 0.607639<br><h4>Robust resection of view 1104528704: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0078.jpg<br>- Threshold (error max): 49.2945<br>- Resection status: OK<br>- # points used for Resection: 291<br>- # points validated by robust estimation: 195<br>- % points validated: 0.670103<br><h4>Robust resection of view 593567301: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0374.jpg<br>- Threshold (error max): 27.5471<br>- Resection status: OK<br>- # points used for Resection: 387<br>- # points validated by robust estimation: 309<br>- % points validated: 0.79845<br><h4>Robust resection of view 1100598396: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0077.jpg<br>- Threshold (error max): 32.0948<br>- Resection status: OK<br>- # points used for Resection: 311<br>- # points validated by robust estimation: 177<br>- % points validated: 0.569132<br><h4>Robust resection of view 577192448: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0365.jpg<br>- Threshold (error max): 21.0996<br>- Resection status: OK<br>- # points used for Resection: 528<br>- # points validated by robust estimation: 430<br>- % points validated: 0.814394<br><h4>Robust resection of view 1555848510: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0354.jpg<br>- Threshold (error max): 16.8129<br>- Resection status: OK<br>- # points used for Resection: 602<br>- # points validated by robust estimation: 491<br>- % points validated: 0.815615<br><h4>Robust resection of view 1363688148: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0098.jpg<br>- Threshold (error max): 55.6096<br>- Resection status: OK<br>- # points used for Resection: 85<br>- # points validated by robust estimation: 72<br>- % points validated: 0.847059<br><h4>Robust resection of view 1443447021: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0094.jpg<br>- Threshold (error max): 32.6735<br>- Resection status: OK<br>- # points used for Resection: 106<br>- # points validated by robust estimation: 78<br>- % points validated: 0.735849<br><h4>Robust resection of view 1450858775: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0093.jpg<br>- Threshold (error max): 33.2247<br>- Resection status: OK<br>- # points used for Resection: 108<br>- # points validated by robust estimation: 79<br>- % points validated: 0.731481<br><h4>Robust resection of view 1451804713: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0091.jpg<br>- Threshold (error max): 34.1144<br>- Resection status: OK<br>- # points used for Resection: 111<br>- # points validated by robust estimation: 84<br>- % points validated: 0.756757<br><h4>Robust resection of view 1088303439: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0330.jpg<br>- Threshold (error max): 25.2931<br>- Resection status: OK<br>- # points used for Resection: 139<br>- # points validated by robust estimation: 97<br>- % points validated: 0.697842<br><h4>Robust resection of view 1444534060: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0092.jpg<br>- Threshold (error max): 29.5911<br>- Resection status: OK<br>- # points used for Resection: 121<br>- # points validated by robust estimation: 86<br>- % points validated: 0.710744<br><h4>Robust resection of view 1078551072: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0333.jpg<br>- Threshold (error max): 36.2063<br>- Resection status: OK<br>- # points used for Resection: 124<br>- # points validated by robust estimation: 99<br>- % points validated: 0.798387<br><h4>Robust resection of view 483886758: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0089.jpg<br>- Threshold (error max): 24.9894<br>- Resection status: OK<br>- # points used for Resection: 162<br>- # points validated by robust estimation: 121<br>- % points validated: 0.746914<br><h4>Robust resection of view 1445229127: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0090.jpg<br>- Threshold (error max): 25.7824<br>- Resection status: OK<br>- # points used for Resection: 158<br>- # points validated by robust estimation: 113<br>- % points validated: 0.71519<br><h4>Robust resection of view 1584859144: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0328.jpg<br>- Threshold (error max): 30.059<br>- Resection status: OK<br>- # points used for Resection: 172<br>- # points validated by robust estimation: 119<br>- % points validated: 0.69186<br><h4>Robust resection of view 484285740: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0088.jpg<br>- Threshold (error max): 27.9342<br>- Resection status: OK<br>- # points used for Resection: 172<br>- # points validated by robust estimation: 123<br>- % points validated: 0.715116<br><h4>Robust resection of view 1088090385: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0331.jpg<br>- Threshold (error max): 36.3744<br>- Resection status: OK<br>- # points used for Resection: 189<br>- # points validated by robust estimation: 138<br>- % points validated: 0.730159<br><h4>Robust resection of view 1089294011: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0332.jpg<br>- Threshold (error max): 28.7813<br>- Resection status: OK<br>- # points used for Resection: 182<br>- # points validated by robust estimation: 135<br>- % points validated: 0.741758<br><h4>Robust resection of view 1591614083: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0329.jpg<br>- Threshold (error max): 29.373<br>- Resection status: OK<br>- # points used for Resection: 229<br>- # points validated by robust estimation: 149<br>- % points validated: 0.650655<br><h4>Robust resection of view 1086831608: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0336.jpg<br>- Threshold (error max): 28.8712<br>- Resection status: OK<br>- # points used for Resection: 274<br>- # points validated by robust estimation: 239<br>- % points validated: 0.872263<br><h4>Robust resection of view 1083539939: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0334.jpg<br>- Threshold (error max): 24.5304<br>- Resection status: OK<br>- # points used for Resection: 284<br>- # points validated by robust estimation: 225<br>- % points validated: 0.792253<br><h4>Robust resection of view 1758639540: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0134.jpg<br>- Threshold (error max): 50.761<br>- Resection status: OK<br>- # points used for Resection: 108<br>- # points validated by robust estimation: 90<br>- % points validated: 0.833333<br><h4>Robust resection of view 861410348: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0127.jpg<br>- Threshold (error max): 49.8806<br>- Resection status: OK<br>- # points used for Resection: 108<br>- # points validated by robust estimation: 96<br>- % points validated: 0.888889<br><h4>Robust resection of view 1210336535: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0123.jpg<br>- Threshold (error max): 39.9339<br>- Resection status: OK<br>- # points used for Resection: 94<br>- # points validated by robust estimation: 72<br>- % points validated: 0.765957<br><h4>Robust resection of view 865275519: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0125.jpg<br>- Threshold (error max): 35.7093<br>- Resection status: OK<br>- # points used for Resection: 98<br>- # points validated by robust estimation: 78<br>- % points validated: 0.795918<br><h4>Robust resection of view 875657173: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0126.jpg<br>- Threshold (error max): 41.1503<br>- Resection status: OK<br>- # points used for Resection: 122<br>- # points validated by robust estimation: 104<br>- % points validated: 0.852459<br><h4>Robust resection of view 1671178083: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0138.jpg<br>- Threshold (error max): 42.1604<br>- Resection status: OK<br>- # points used for Resection: 102<br>- # points validated by robust estimation: 75<br>- % points validated: 0.735294<br><h4>Robust resection of view 851055753: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0128.jpg<br>- Threshold (error max): 32.0625<br>- Resection status: OK<br>- # points used for Resection: 109<br>- # points validated by robust estimation: 84<br>- % points validated: 0.770642<br><h4>Robust resection of view 1217996456: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0124.jpg<br>- Threshold (error max): 34.9298<br>- Resection status: OK<br>- # points used for Resection: 106<br>- # points validated by robust estimation: 83<br>- % points validated: 0.783019<br><h4>Robust resection of view 904367191: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0129.jpg<br>- Threshold (error max): 59.4872<br>- Resection status: OK<br>- # points used for Resection: 117<br>- # points validated by robust estimation: 101<br>- % points validated: 0.863248<br><h4>Robust resection of view 1651011881: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0130.jpg<br>- Threshold (error max): 43.1669<br>- Resection status: OK<br>- # points used for Resection: 121<br>- # points validated by robust estimation: 103<br>- % points validated: 0.85124<br><h4>Robust resection of view 1758456852: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0132.jpg<br>- Threshold (error max): 33.4302<br>- Resection status: OK<br>- # points used for Resection: 115<br>- # points validated by robust estimation: 87<br>- % points validated: 0.756522<br><h4>Robust resection of view 1650391849: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0131.jpg<br>- Threshold (error max): 37.5584<br>- Resection status: OK<br>- # points used for Resection: 119<br>- # points validated by robust estimation: 97<br>- % points validated: 0.815126<br><h4>Robust resection of view 246003609: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0101.jpg<br>- Threshold (error max): 37.9851<br>- Resection status: OK<br>- # points used for Resection: 167<br>- # points validated by robust estimation: 135<br>- % points validated: 0.808383<br><h4>Robust resection of view 256668298: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0100.jpg<br>- Threshold (error max): 31.9399<br>- Resection status: OK<br>- # points used for Resection: 252<br>- # points validated by robust estimation: 220<br>- % points validated: 0.873016<br><h4>Robust resection of view 1457968312: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0099.jpg<br>- Threshold (error max): 26.1666<br>- Resection status: OK<br>- # points used for Resection: 425<br>- # points validated by robust estimation: 384<br>- % points validated: 0.903529<br><h4>Robust resection of view 1472027168: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0097.jpg<br>- Threshold (error max): 15.9537<br>- Resection status: OK<br>- # points used for Resection: 551<br>- # points validated by robust estimation: 474<br>- % points validated: 0.860254<br><h4>Robust resection of view 1448950574: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0096.jpg<br>- Threshold (error max): 13.746<br>- Resection status: OK<br>- # points used for Resection: 541<br>- # points validated by robust estimation: 444<br>- % points validated: 0.820702<br><h4>Robust resection of view 1468934011: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0095.jpg<br>- Threshold (error max): 14.4544<br>- Resection status: OK<br>- # points used for Resection: 612<br>- # points validated by robust estimation: 522<br>- % points validated: 0.852941<br><h4>Robust resection of view 237277074: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0106.jpg<br>- Threshold (error max): 28.3793<br>- Resection status: OK<br>- # points used for Resection: 126<br>- # points validated by robust estimation: 99<br>- % points validated: 0.785714<br><h4>Robust resection of view 242271826: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0107.jpg<br>- Threshold (error max): 29.4303<br>- Resection status: OK<br>- # points used for Resection: 130<br>- # points validated by robust estimation: 98<br>- % points validated: 0.753846<br><h4>Robust resection of view 925799335: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0119.jpg<br>- Threshold (error max): 23.1344<br>- Resection status: OK<br>- # points used for Resection: 142<br>- # points validated by robust estimation: 108<br>- % points validated: 0.760563<br><h4>Robust resection of view 248170179: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0105.jpg<br>- Threshold (error max): 30.537<br>- Resection status: OK<br>- # points used for Resection: 176<br>- # points validated by robust estimation: 135<br>- % points validated: 0.767045<br><h4>Robust resection of view 1700817102: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0139.jpg<br>- Threshold (error max): 42.0325<br>- Resection status: OK<br>- # points used for Resection: 209<br>- # points validated by robust estimation: 193<br>- % points validated: 0.923445<br><h4>Robust resection of view 244276622: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0104.jpg<br>- Threshold (error max): 31.896<br>- Resection status: OK<br>- # points used for Resection: 203<br>- # points validated by robust estimation: 155<br>- % points validated: 0.763547<br><h4>Robust resection of view 815463436: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0140.jpg<br>- Threshold (error max): 32.7761<br>- Resection status: OK<br>- # points used for Resection: 209<br>- # points validated by robust estimation: 185<br>- % points validated: 0.885167<br><h4>Robust resection of view 839672347: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0143.jpg<br>- Threshold (error max): 46.0393<br>- Resection status: OK<br>- # points used for Resection: 188<br>- # points validated by robust estimation: 164<br>- % points validated: 0.87234<br><h4>Robust resection of view 824931173: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0142.jpg<br>- Threshold (error max): 26.8<br>- Resection status: OK<br>- # points used for Resection: 199<br>- # points validated by robust estimation: 162<br>- % points validated: 0.81407<br><h4>Robust resection of view 829317901: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0141.jpg<br>- Threshold (error max): 38.8<br>- Resection status: OK<br>- # points used for Resection: 208<br>- # points validated by robust estimation: 188<br>- % points validated: 0.903846<br><h4>Robust resection of view 243310094: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0103.jpg<br>- Threshold (error max): 30.7918<br>- Resection status: OK<br>- # points used for Resection: 276<br>- # points validated by robust estimation: 231<br>- % points validated: 0.836957<br><h4>Robust resection of view 1223461080: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0121.jpg<br>- Threshold (error max): 21.552<br>- Resection status: OK<br>- # points used for Resection: 308<br>- # points validated by robust estimation: 241<br>- % points validated: 0.782468<br><h4>Robust resection of view 1214248476: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0122.jpg<br>- Threshold (error max): 15.5583<br>- Resection status: OK<br>- # points used for Resection: 387<br>- # points validated by robust estimation: 317<br>- % points validated: 0.819121<br><h4>Robust resection of view 1755953907: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0135.jpg<br>- Threshold (error max): 17.2525<br>- Resection status: OK<br>- # points used for Resection: 467<br>- # points validated by robust estimation: 402<br>- % points validated: 0.860814<br><h4>Robust resection of view 1799000486: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0136.jpg<br>- Threshold (error max): 12.6187<br>- Resection status: OK<br>- # points used for Resection: 493<br>- # points validated by robust estimation: 418<br>- % points validated: 0.84787<br><h4>Robust resection of view 1754875808: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0133.jpg<br>- Threshold (error max): 14.2006<br>- Resection status: OK<br>- # points used for Resection: 695<br>- # points validated by robust estimation: 618<br>- % points validated: 0.889209<br><h4>Robust resection of view 932597521: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0115.jpg<br>- Threshold (error max): 49.1111<br>- Resection status: OK<br>- # points used for Resection: 134<br>- # points validated by robust estimation: 114<br>- % points validated: 0.850746<br><h4>Robust resection of view 876826739: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0114.jpg<br>- Threshold (error max): 43.3629<br>- Resection status: OK<br>- # points used for Resection: 114<br>- # points validated by robust estimation: 98<br>- % points validated: 0.859649<br><h4>Robust resection of view 918561645: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0111.jpg<br>- Threshold (error max): 52.5937<br>- Resection status: OK<br>- # points used for Resection: 126<br>- # points validated by robust estimation: 115<br>- % points validated: 0.912698<br><h4>Robust resection of view 934468398: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0116.jpg<br>- Threshold (error max): 53.1095<br>- Resection status: OK<br>- # points used for Resection: 161<br>- # points validated by robust estimation: 143<br>- % points validated: 0.888199<br><h4>Robust resection of view 922042191: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0110.jpg<br>- Threshold (error max): 29.9896<br>- Resection status: OK<br>- # points used for Resection: 189<br>- # points validated by robust estimation: 142<br>- % points validated: 0.751323<br><h4>Robust resection of view 241265975: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0109.jpg<br>- Threshold (error max): 25.792<br>- Resection status: OK<br>- # points used for Resection: 215<br>- # points validated by robust estimation: 173<br>- % points validated: 0.804651<br><h4>Robust resection of view 836211211: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0146.jpg<br>- Threshold (error max): 27.1758<br>- Resection status: OK<br>- # points used for Resection: 293<br>- # points validated by robust estimation: 263<br>- % points validated: 0.897611<br><h4>Robust resection of view 834809132: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0145.jpg<br>- Threshold (error max): 19.5518<br>- Resection status: OK<br>- # points used for Resection: 335<br>- # points validated by robust estimation: 277<br>- % points validated: 0.826866<br><h4>Robust resection of view 240369301: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0108.jpg<br>- Threshold (error max): 27.2774<br>- Resection status: OK<br>- # points used for Resection: 375<br>- # points validated by robust estimation: 298<br>- % points validated: 0.794667<br><h4>Robust resection of view 834930422: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0144.jpg<br>- Threshold (error max): 17.8362<br>- Resection status: OK<br>- # points used for Resection: 392<br>- # points validated by robust estimation: 326<br>- % points validated: 0.831633<br><h4>Robust resection of view 1119813151: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0153.jpg<br>- Threshold (error max): 25.2679<br>- Resection status: OK<br>- # points used for Resection: 166<br>- # points validated by robust estimation: 133<br>- % points validated: 0.801205<br><h4>Robust resection of view 210576688: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0157.jpg<br>- Threshold (error max): 31.2128<br>- Resection status: OK<br>- # points used for Resection: 171<br>- # points validated by robust estimation: 137<br>- % points validated: 0.80117<br><h4>Robust resection of view 205761273: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0155.jpg<br>- Threshold (error max): 19.9985<br>- Resection status: OK<br>- # points used for Resection: 176<br>- # points validated by robust estimation: 133<br>- % points validated: 0.755682<br><h4>Robust resection of view 205680959: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0154.jpg<br>- Threshold (error max): 17.3234<br>- Resection status: OK<br>- # points used for Resection: 189<br>- # points validated by robust estimation: 139<br>- % points validated: 0.73545<br><h4>Robust resection of view 920930216: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0112.jpg<br>- Threshold (error max): 18.273<br>- Resection status: OK<br>- # points used for Resection: 252<br>- # points validated by robust estimation: 219<br>- % points validated: 0.869048<br><h4>Robust resection of view 906240949: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0113.jpg<br>- Threshold (error max): 13.0434<br>- Resection status: OK<br>- # points used for Resection: 393<br>- # points validated by robust estimation: 336<br>- % points validated: 0.854962<br><h4>Robust resection of view 216764208: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0156.jpg<br>- Threshold (error max): 33.7912<br>- Resection status: OK<br>- # points used for Resection: 149<br>- # points validated by robust estimation: 126<br>- % points validated: 0.845638<br><h4>Robust resection of view 210382053: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0158.jpg<br>- Threshold (error max): 57.8926<br>- Resection status: OK<br>- # points used for Resection: 116<br>- # points validated by robust estimation: 100<br>- % points validated: 0.862069<br><h4>Robust resection of view 205413111: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0159.jpg<br>- Threshold (error max): 74.9979<br>- Resection status: OK<br>- # points used for Resection: 87<br>- # points validated by robust estimation: 77<br>- % points validated: 0.885057<br><h4>Robust resection of view 2086650649: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0191.jpg<br>- Threshold (error max): 88.2482<br>- Resection status: OK<br>- # points used for Resection: 47<br>- # points validated by robust estimation: 41<br>- % points validated: 0.87234<br><h4>Robust resection of view 1843531380: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0204.jpg<br>- Threshold (error max): 45.9288<br>- Resection status: OK<br>- # points used for Resection: 75<br>- # points validated by robust estimation: 63<br>- % points validated: 0.84<br><h4>Robust resection of view 1364589462: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0182.jpg<br>- Threshold (error max): 57.9989<br>- Resection status: OK<br>- # points used for Resection: 114<br>- # points validated by robust estimation: 101<br>- % points validated: 0.885965<br><h4>Robust resection of view 1360850798: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0185.jpg<br>- Threshold (error max): 44.867<br>- Resection status: OK<br>- # points used for Resection: 134<br>- # points validated by robust estimation: 107<br>- % points validated: 0.798507<br><h4>Robust resection of view 1361319998: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0183.jpg<br>- Threshold (error max): 43.8236<br>- Resection status: OK<br>- # points used for Resection: 124<br>- # points validated by robust estimation: 106<br>- % points validated: 0.854839<br><h4>Robust resection of view 2131175811: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0199.jpg<br>- Threshold (error max): 34.7991<br>- Resection status: OK<br>- # points used for Resection: 162<br>- # points validated by robust estimation: 136<br>- % points validated: 0.839506<br><h4>Robust resection of view 1819687382: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0200.jpg<br>- Threshold (error max): 33.2685<br>- Resection status: OK<br>- # points used for Resection: 123<br>- # points validated by robust estimation: 98<br>- % points validated: 0.796748<br><h4>Robust resection of view 1374317388: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0186.jpg<br>- Threshold (error max): 41.0875<br>- Resection status: OK<br>- # points used for Resection: 162<br>- # points validated by robust estimation: 126<br>- % points validated: 0.777778<br><h4>Robust resection of view 1362809795: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0184.jpg<br>- Threshold (error max): 40.6298<br>- Resection status: OK<br>- # points used for Resection: 131<br>- # points validated by robust estimation: 102<br>- % points validated: 0.778626<br><h4>Robust resection of view 1399294756: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0188.jpg<br>- Threshold (error max): 47.2702<br>- Resection status: OK<br>- # points used for Resection: 173<br>- # points validated by robust estimation: 140<br>- % points validated: 0.809249<br><h4>Robust resection of view 2060077002: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0197.jpg<br>- Threshold (error max): 36.566<br>- Resection status: OK<br>- # points used for Resection: 179<br>- # points validated by robust estimation: 147<br>- % points validated: 0.821229<br><h4>Robust resection of view 1856823980: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0187.jpg<br>- Threshold (error max): 67.4943<br>- Resection status: OK<br>- # points used for Resection: 163<br>- # points validated by robust estimation: 140<br>- % points validated: 0.858896<br><h4>Robust resection of view 2112098813: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0198.jpg<br>- Threshold (error max): 43.0709<br>- Resection status: OK<br>- # points used for Resection: 173<br>- # points validated by robust estimation: 149<br>- % points validated: 0.861272<br><h4>Robust resection of view 602477789: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0164.jpg<br>- Threshold (error max): 51.6276<br>- Resection status: OK<br>- # points used for Resection: 208<br>- # points validated by robust estimation: 180<br>- % points validated: 0.865385<br><h4>Robust resection of view 1344668655: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0189.jpg<br>- Threshold (error max): 42.7537<br>- Resection status: OK<br>- # points used for Resection: 195<br>- # points validated by robust estimation: 158<br>- % points validated: 0.810256<br><h4>Robust resection of view 2061481583: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0196.jpg<br>- Threshold (error max): 44.2313<br>- Resection status: OK<br>- # points used for Resection: 189<br>- # points validated by robust estimation: 158<br>- % points validated: 0.835979<br><h4>Robust resection of view 2057898629: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0194.jpg<br>- Threshold (error max): 43.9334<br>- Resection status: OK<br>- # points used for Resection: 200<br>- # points validated by robust estimation: 169<br>- % points validated: 0.845<br><h4>Robust resection of view 2059719563: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0195.jpg<br>- Threshold (error max): 37.7599<br>- Resection status: OK<br>- # points used for Resection: 197<br>- # points validated by robust estimation: 162<br>- % points validated: 0.822335<br><h4>Robust resection of view 2087478388: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0193.jpg<br>- Threshold (error max): 42.9742<br>- Resection status: OK<br>- # points used for Resection: 217<br>- # points validated by robust estimation: 182<br>- % points validated: 0.83871<br><h4>Robust resection of view 2082146039: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0190.jpg<br>- Threshold (error max): 37.9258<br>- Resection status: OK<br>- # points used for Resection: 220<br>- # points validated by robust estimation: 176<br>- % points validated: 0.8<br><h4>Robust resection of view 2084689298: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0192.jpg<br>- Threshold (error max): 53.1868<br>- Resection status: OK<br>- # points used for Resection: 237<br>- # points validated by robust estimation: 206<br>- % points validated: 0.869198<br><h4>Robust resection of view 594574470: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0163.jpg<br>- Threshold (error max): 34.5951<br>- Resection status: OK<br>- # points used for Resection: 273<br>- # points validated by robust estimation: 214<br>- % points validated: 0.783883<br><h4>Robust resection of view 593742547: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0161.jpg<br>- Threshold (error max): 32.798<br>- Resection status: OK<br>- # points used for Resection: 335<br>- # points validated by robust estimation: 288<br>- % points validated: 0.859702<br><h4>Robust resection of view 592705337: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0162.jpg<br>- Threshold (error max): 29.1576<br>- Resection status: OK<br>- # points used for Resection: 318<br>- # points validated by robust estimation: 251<br>- % points validated: 0.789308<br><h4>Robust resection of view 593875745: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0160.jpg<br>- Threshold (error max): 26.2135<br>- Resection status: OK<br>- # points used for Resection: 350<br>- # points validated by robust estimation: 292<br>- % points validated: 0.834286<br><h4>Robust resection of view 2115645464: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0218.jpg<br>- Threshold (error max): 75.6818<br>- Resection status: OK<br>- # points used for Resection: 102<br>- # points validated by robust estimation: 97<br>- % points validated: 0.95098<br><h4>Robust resection of view 193579858: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0217.jpg<br>- Threshold (error max): 79.9461<br>- Resection status: OK<br>- # points used for Resection: 114<br>- # points validated by robust estimation: 102<br>- % points validated: 0.894737<br><h4>Robust resection of view 201859795: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0214.jpg<br>- Threshold (error max): 42.5959<br>- Resection status: OK<br>- # points used for Resection: 144<br>- # points validated by robust estimation: 123<br>- % points validated: 0.854167<br><h4>Robust resection of view 211780214: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0213.jpg<br>- Threshold (error max): 47.8534<br>- Resection status: OK<br>- # points used for Resection: 146<br>- # points validated by robust estimation: 125<br>- % points validated: 0.856164<br><h4>Robust resection of view 1660284670: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0175.jpg<br>- Threshold (error max): 39.7831<br>- Resection status: OK<br>- # points used for Resection: 157<br>- # points validated by robust estimation: 141<br>- % points validated: 0.898089<br><h4>Robust resection of view 231644494: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0216.jpg<br>- Threshold (error max): 51.0938<br>- Resection status: OK<br>- # points used for Resection: 131<br>- # points validated by robust estimation: 112<br>- % points validated: 0.854962<br><h4>Robust resection of view 2102669718: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0173.jpg<br>- Threshold (error max): 51.5919<br>- Resection status: OK<br>- # points used for Resection: 140<br>- # points validated by robust estimation: 129<br>- % points validated: 0.921429<br><h4>Robust resection of view 1655121358: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0171.jpg<br>- Threshold (error max): 34.2109<br>- Resection status: OK<br>- # points used for Resection: 169<br>- # points validated by robust estimation: 145<br>- % points validated: 0.857988<br><h4>Robust resection of view 201856102: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0212.jpg<br>- Threshold (error max): 38.3274<br>- Resection status: OK<br>- # points used for Resection: 154<br>- # points validated by robust estimation: 123<br>- % points validated: 0.798701<br><h4>Robust resection of view 204247842: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0215.jpg<br>- Threshold (error max): 54.9563<br>- Resection status: OK<br>- # points used for Resection: 144<br>- # points validated by robust estimation: 124<br>- % points validated: 0.861111<br><h4>Robust resection of view 1657062414: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0176.jpg<br>- Threshold (error max): 36.0976<br>- Resection status: OK<br>- # points used for Resection: 162<br>- # points validated by robust estimation: 140<br>- % points validated: 0.864198<br><h4>Robust resection of view 208228229: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0211.jpg<br>- Threshold (error max): 56.1889<br>- Resection status: OK<br>- # points used for Resection: 155<br>- # points validated by robust estimation: 136<br>- % points validated: 0.877419<br><h4>Robust resection of view 2100313638: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0172.jpg<br>- Threshold (error max): 36.6017<br>- Resection status: OK<br>- # points used for Resection: 159<br>- # points validated by robust estimation: 140<br>- % points validated: 0.880503<br><h4>Robust resection of view 206311355: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0210.jpg<br>- Threshold (error max): 44.594<br>- Resection status: OK<br>- # points used for Resection: 166<br>- # points validated by robust estimation: 147<br>- % points validated: 0.885542<br><h4>Robust resection of view 1659021221: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0170.jpg<br>- Threshold (error max): 37.2876<br>- Resection status: OK<br>- # points used for Resection: 204<br>- # points validated by robust estimation: 176<br>- % points validated: 0.862745<br><h4>Robust resection of view 1658579754: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0177.jpg<br>- Threshold (error max): 34.4417<br>- Resection status: OK<br>- # points used for Resection: 178<br>- # points validated by robust estimation: 155<br>- % points validated: 0.870786<br><h4>Robust resection of view 1612274235: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0209.jpg<br>- Threshold (error max): 43.611<br>- Resection status: OK<br>- # points used for Resection: 183<br>- # points validated by robust estimation: 162<br>- % points validated: 0.885246<br><h4>Robust resection of view 1670941404: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0178.jpg<br>- Threshold (error max): 34.0202<br>- Resection status: OK<br>- # points used for Resection: 227<br>- # points validated by robust estimation: 195<br>- % points validated: 0.859031<br><h4>Robust resection of view 1817252635: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0207.jpg<br>- Threshold (error max): 37.9731<br>- Resection status: OK<br>- # points used for Resection: 224<br>- # points validated by robust estimation: 200<br>- % points validated: 0.892857<br><h4>Robust resection of view 608871253: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0169.jpg<br>- Threshold (error max): 45.2427<br>- Resection status: OK<br>- # points used for Resection: 246<br>- # points validated by robust estimation: 217<br>- % points validated: 0.882114<br><h4>Robust resection of view 1840030326: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0206.jpg<br>- Threshold (error max): 35.0002<br>- Resection status: OK<br>- # points used for Resection: 263<br>- # points validated by robust estimation: 225<br>- % points validated: 0.855513<br><h4>Robust resection of view 1837975348: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0205.jpg<br>- Threshold (error max): 36.8998<br>- Resection status: OK<br>- # points used for Resection: 363<br>- # points validated by robust estimation: 326<br>- % points validated: 0.898072<br><h4>Robust resection of view 1814089725: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0203.jpg<br>- Threshold (error max): 25.4326<br>- Resection status: OK<br>- # points used for Resection: 386<br>- # points validated by robust estimation: 340<br>- % points validated: 0.880829<br><h4>Robust resection of view 599035172: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0167.jpg<br>- Threshold (error max): 28.9419<br>- Resection status: OK<br>- # points used for Resection: 375<br>- # points validated by robust estimation: 322<br>- % points validated: 0.858667<br><h4>Robust resection of view 1617264433: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0208.jpg<br>- Threshold (error max): 38.8247<br>- Resection status: OK<br>- # points used for Resection: 196<br>- # points validated by robust estimation: 167<br>- % points validated: 0.852041<br><h4>Robust resection of view 1673540367: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0179.jpg<br>- Threshold (error max): 39.2268<br>- Resection status: OK<br>- # points used for Resection: 277<br>- # points validated by robust estimation: 245<br>- % points validated: 0.884477<br><h4>Robust resection of view 606445451: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0168.jpg<br>- Threshold (error max): 29.5057<br>- Resection status: OK<br>- # points used for Resection: 301<br>- # points validated by robust estimation: 262<br>- % points validated: 0.870432<br><h4>Robust resection of view 810291718: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0181.jpg<br>- Threshold (error max): 30.5161<br>- Resection status: OK<br>- # points used for Resection: 372<br>- # points validated by robust estimation: 325<br>- % points validated: 0.873656<br><h4>Robust resection of view 824276742: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0180.jpg<br>- Threshold (error max): 33.4043<br>- Resection status: OK<br>- # points used for Resection: 361<br>- # points validated by robust estimation: 317<br>- % points validated: 0.878116<br><h4>Robust resection of view 594819097: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0166.jpg<br>- Threshold (error max): 17.4168<br>- Resection status: OK<br>- # points used for Resection: 462<br>- # points validated by robust estimation: 377<br>- % points validated: 0.816017<br><h4>Robust resection of view 1342469447: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0240.jpg<br>- Threshold (error max): 41.0772<br>- Resection status: OK<br>- # points used for Resection: 112<br>- # points validated by robust estimation: 91<br>- % points validated: 0.8125<br><h4>Robust resection of view 1370388528: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0246.jpg<br>- Threshold (error max): 33.2111<br>- Resection status: OK<br>- # points used for Resection: 143<br>- # points validated by robust estimation: 108<br>- % points validated: 0.755245<br><h4>Robust resection of view 1346960505: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0241.jpg<br>- Threshold (error max): 45.4258<br>- Resection status: OK<br>- # points used for Resection: 143<br>- # points validated by robust estimation: 124<br>- % points validated: 0.867133<br><h4>Robust resection of view 1369093188: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0242.jpg<br>- Threshold (error max): 38.2249<br>- Resection status: OK<br>- # points used for Resection: 188<br>- # points validated by robust estimation: 154<br>- % points validated: 0.819149<br><h4>Robust resection of view 1370565835: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0245.jpg<br>- Threshold (error max): 40.9357<br>- Resection status: OK<br>- # points used for Resection: 213<br>- # points validated by robust estimation: 173<br>- % points validated: 0.812207<br><h4>Robust resection of view 1368862737: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0243.jpg<br>- Threshold (error max): 41.5363<br>- Resection status: OK<br>- # points used for Resection: 225<br>- # points validated by robust estimation: 184<br>- % points validated: 0.817778<br><h4>Robust resection of view 1370873453: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0244.jpg<br>- Threshold (error max): 39.3358<br>- Resection status: OK<br>- # points used for Resection: 264<br>- # points validated by robust estimation: 209<br>- % points validated: 0.791667<br><h4>Robust resection of view 1660463151: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0174.jpg<br>- Threshold (error max): 8.88833<br>- Resection status: OK<br>- # points used for Resection: 698<br>- # points validated by robust estimation: 598<br>- % points validated: 0.856734<br><h4>Robust resection of view 1193786321: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0239.jpg<br>- Threshold (error max): 39.1498<br>- Resection status: OK<br>- # points used for Resection: 103<br>- # points validated by robust estimation: 86<br>- % points validated: 0.834951<br><h4>Robust resection of view 1054867578: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0250.jpg<br>- Threshold (error max): 69.935<br>- Resection status: OK<br>- # points used for Resection: 66<br>- # points validated by robust estimation: 58<br>- % points validated: 0.878788<br><h4>Robust resection of view 798925857: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0264.jpg<br>- Threshold (error max): 54.738<br>- Resection status: OK<br>- # points used for Resection: 73<br>- # points validated by robust estimation: 62<br>- % points validated: 0.849315<br><h4>Robust resection of view 485112590: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0266.jpg<br>- Threshold (error max): 51.6345<br>- Resection status: OK<br>- # points used for Resection: 61<br>- # points validated by robust estimation: 51<br>- % points validated: 0.836066<br><h4>Robust resection of view 797651855: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0265.jpg<br>- Threshold (error max): 55.9376<br>- Resection status: OK<br>- # points used for Resection: 64<br>- # points validated by robust estimation: 56<br>- % points validated: 0.875<br><h4>Robust resection of view 1049100389: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0255.jpg<br>- Threshold (error max): 45.3469<br>- Resection status: OK<br>- # points used for Resection: 100<br>- # points validated by robust estimation: 89<br>- % points validated: 0.89<br><h4>Robust resection of view 479842410: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0263.jpg<br>- Threshold (error max): 67.3099<br>- Resection status: OK<br>- # points used for Resection: 77<br>- # points validated by robust estimation: 68<br>- % points validated: 0.883117<br><h4>Robust resection of view 1054543988: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0257.jpg<br>- Threshold (error max): 51.192<br>- Resection status: OK<br>- # points used for Resection: 88<br>- # points validated by robust estimation: 78<br>- % points validated: 0.886364<br><h4>Robust resection of view 1869505241: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0260.jpg<br>- Threshold (error max): 46.8559<br>- Resection status: OK<br>- # points used for Resection: 79<br>- # points validated by robust estimation: 68<br>- % points validated: 0.860759<br><h4>Robust resection of view 1854273664: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0261.jpg<br>- Threshold (error max): 55.9019<br>- Resection status: OK<br>- # points used for Resection: 84<br>- # points validated by robust estimation: 71<br>- % points validated: 0.845238<br><h4>Robust resection of view 1043192865: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0258.jpg<br>- Threshold (error max): 46.06<br>- Resection status: OK<br>- # points used for Resection: 88<br>- # points validated by robust estimation: 76<br>- % points validated: 0.863636<br><h4>Robust resection of view 1868066559: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0262.jpg<br>- Threshold (error max): 53.0372<br>- Resection status: OK<br>- # points used for Resection: 80<br>- # points validated by robust estimation: 68<br>- % points validated: 0.85<br><h4>Robust resection of view 1055527832: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0254.jpg<br>- Threshold (error max): 39.61<br>- Resection status: OK<br>- # points used for Resection: 111<br>- # points validated by robust estimation: 96<br>- % points validated: 0.864865<br><h4>Robust resection of view 1052047008: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0256.jpg<br>- Threshold (error max): 52.6756<br>- Resection status: OK<br>- # points used for Resection: 101<br>- # points validated by robust estimation: 88<br>- % points validated: 0.871287<br><h4>Robust resection of view 1073015106: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0259.jpg<br>- Threshold (error max): 52.2085<br>- Resection status: OK<br>- # points used for Resection: 82<br>- # points validated by robust estimation: 71<br>- % points validated: 0.865854<br><h4>Robust resection of view 1061383358: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0252.jpg<br>- Threshold (error max): 44.8837<br>- Resection status: OK<br>- # points used for Resection: 102<br>- # points validated by robust estimation: 92<br>- % points validated: 0.901961<br><h4>Robust resection of view 1062819050: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0253.jpg<br>- Threshold (error max): 39.9132<br>- Resection status: OK<br>- # points used for Resection: 127<br>- # points validated by robust estimation: 104<br>- % points validated: 0.818898<br><h4>Robust resection of view 1025992093: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0251.jpg<br>- Threshold (error max): 40.4072<br>- Resection status: OK<br>- # points used for Resection: 147<br>- # points validated by robust estimation: 129<br>- % points validated: 0.877551<br><h4>Robust resection of view 1596408701: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0248.jpg<br>- Threshold (error max): 40.0798<br>- Resection status: OK<br>- # points used for Resection: 179<br>- # points validated by robust estimation: 148<br>- % points validated: 0.826816<br><h4>Robust resection of view 1187862736: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0237.jpg<br>- Threshold (error max): 26.7911<br>- Resection status: OK<br>- # points used for Resection: 352<br>- # points validated by robust estimation: 288<br>- % points validated: 0.818182<br><h4>Robust resection of view 1194999319: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0238.jpg<br>- Threshold (error max): 22.9351<br>- Resection status: OK<br>- # points used for Resection: 402<br>- # points validated by robust estimation: 316<br>- % points validated: 0.78607<br><h4>Robust resection of view 1008177574: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0267.jpg<br>- Threshold (error max): 19.8682<br>- Resection status: OK<br>- # points used for Resection: 814<br>- # points validated by robust estimation: 694<br>- % points validated: 0.85258<br><h4>Robust resection of view 1547224655: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0232.jpg<br>- Threshold (error max): 43.5181<br>- Resection status: FAILED<br>- # points used for Resection: 23<br>- # points validated by robust estimation: 16<br>- % points validated: 0.695652<br><h4>Robust resection of view 1561517395: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0277.jpg<br>- Threshold (error max): 121.976<br>- Resection status: FAILED<br>- # points used for Resection: 20<br>- # points validated by robust estimation: 18<br>- % points validated: 0.9<br><h4>Robust resection of view 1409703891: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0278.jpg<br>- Threshold (error max): 114.228<br>- Resection status: FAILED<br>- # points used for Resection: 10<br>- # points validated by robust estimation: 10<br>- % points validated: 1<br><h4>Robust resection of view 1690470884: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0280.jpg<br>- Threshold (error max): 99.9112<br>- Resection status: FAILED<br>- # points used for Resection: 10<br>- # points validated by robust estimation: 10<br>- % points validated: 1<br><h4>Robust resection of view 1410115233: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0279.jpg<br>- Threshold (error max): 116.664<br>- Resection status: FAILED<br>- # points used for Resection: 10<br>- # points validated by robust estimation: 10<br>- % points validated: 1<br><h4>Robust resection of view 1419754034: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0276.jpg<br>- Threshold (error max): 108.053<br>- Resection status: FAILED<br>- # points used for Resection: 10<br>- # points validated by robust estimation: 10<br>- % points validated: 1<br><h4>Robust resection of view 1679985292: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0281.jpg<br>- Threshold (error max): 110.708<br>- Resection status: FAILED<br>- # points used for Resection: 7<br>- # points validated by robust estimation: 7<br>- % points validated: 1<br><h4>Robust resection of view 1720084845: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0282.jpg<br>- Threshold (error max): 95.1556<br>- Resection status: FAILED<br>- # points used for Resection: 8<br>- # points validated by robust estimation: 8<br>- % points validated: 1<br><h4>Robust resection of view 1723592796: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0283.jpg<br>- Threshold (error max): 71.9825<br>- Resection status: FAILED<br>- # points used for Resection: 5<br>- # points validated by robust estimation: 5<br>- % points validated: 1<br><h4>Robust resection of view 1694254024: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0287.jpg<br>- Threshold (error max): 52.8853<br>- Resection status: FAILED<br>- # points used for Resection: 7<br>- # points validated by robust estimation: 7<br>- % points validated: 1<br><h4>Robust resection of view 1581422096: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0292.jpg<br>- Threshold (error max): 56.8041<br>- Resection status: FAILED<br>- # points used for Resection: 6<br>- # points validated by robust estimation: 6<br>- % points validated: 1<br><h4>Robust resection of view 1581074959: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0291.jpg<br>- Threshold (error max): 73.5605<br>- Resection status: FAILED<br>- # points used for Resection: 6<br>- # points validated by robust estimation: 6<br>- % points validated: 1<br><h4>Robust resection of view 1703762518: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0288.jpg<br>- Threshold (error max): 35.5624<br>- Resection status: FAILED<br>- # points used for Resection: 6<br>- # points validated by robust estimation: 6<br>- % points validated: 1<br><h4>Robust resection of view 1680102324: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0285.jpg<br>- Threshold (error max): 115.116<br>- Resection status: FAILED<br>- # points used for Resection: 5<br>- # points validated by robust estimation: 5<br>- % points validated: 1<br><h4>Robust resection of view 1709383982: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0289.jpg<br>- Threshold (error max): 61.3683<br>- Resection status: FAILED<br>- # points used for Resection: 5<br>- # points validated by robust estimation: 5<br>- % points validated: 1<br><h4>Robust resection of view 1600888480: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0230.jpg<br>- Threshold (error max): 78.527<br>- Resection status: FAILED<br>- # points used for Resection: 6<br>- # points validated by robust estimation: 6<br>- % points validated: 1<br><h4>Robust resection of view 1263946261: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0290.jpg<br>- Threshold (error max): 51.7132<br>- Resection status: FAILED<br>- # points used for Resection: 5<br>- # points validated by robust estimation: 5<br>- % points validated: 1<br><h4>Robust resection of view 1678841831: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0286.jpg<br>- Threshold (error max): 58.2688<br>- Resection status: FAILED<br>- # points used for Resection: 5<br>- # points validated by robust estimation: 5<br>- % points validated: 1<br><h4>Robust resection of view 1684378456: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0284.jpg<br>- Threshold (error max): 46.3446<br>- Resection status: FAILED<br>- # points used for Resection: 4<br>- # points validated by robust estimation: 4<br>- % points validated: 1<br><h4>Robust resection of view 1697173155: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0303.jpg<br>- Threshold (error max): 0<br>- Resection status: FAILED<br>- # points used for Resection: 2<br>- # points validated by robust estimation: 0<br>- % points validated: 0<br><h4>Robust resection of view 1683035643: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0307.jpg<br>- Threshold (error max): 0<br>- Resection status: FAILED<br>- # points used for Resection: 2<br>- # points validated by robust estimation: 0<br>- % points validated: 0<br><h4>Robust resection of view 1103827286: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0296.jpg<br>- Threshold (error max): 0<br>- Resection status: FAILED<br>- # points used for Resection: 3<br>- # points validated by robust estimation: 0<br>- % points validated: 0<br><h4>Robust resection of view 1583524436: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0293.jpg<br>- Threshold (error max): 0<br>- Resection status: FAILED<br>- # points used for Resection: 3<br>- # points validated by robust estimation: 0<br>- % points validated: 0<br><h4>Robust resection of view 1073887429: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0299.jpg<br>- Threshold (error max): 0<br>- Resection status: FAILED<br>- # points used for Resection: 2<br>- # points validated by robust estimation: 0<br>- % points validated: 0<br><h4>Robust resection of view 1103023086: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0294.jpg<br>- Threshold (error max): 0<br>- Resection status: FAILED<br>- # points used for Resection: 2<br>- # points validated by robust estimation: 0<br>- % points validated: 0<br><h4>Robust resection of view 1683097450: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0304.jpg<br>- Threshold (error max): 0<br>- Resection status: FAILED<br>- # points used for Resection: 2<br>- # points validated by robust estimation: 0<br>- % points validated: 0<br><h4>Robust resection of view 1107249133: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0298.jpg<br>- Threshold (error max): 0<br>- Resection status: FAILED<br>- # points used for Resection: 2<br>- # points validated by robust estimation: 0<br>- % points validated: 0<br><h4>Robust resection of view 1736666752: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0301.jpg<br>- Threshold (error max): 0<br>- Resection status: FAILED<br>- # points used for Resection: 2<br>- # points validated by robust estimation: 0<br>- % points validated: 0<br><h4>Robust resection of view 1707902444: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0300.jpg<br>- Threshold (error max): 0<br>- Resection status: FAILED<br>- # points used for Resection: 2<br>- # points validated by robust estimation: 0<br>- % points validated: 0<br><h4>Robust resection of view 1740242742: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0305.jpg<br>- Threshold (error max): 0<br>- Resection status: FAILED<br>- # points used for Resection: 2<br>- # points validated by robust estimation: 0<br>- % points validated: 0<br><h4>Robust resection of view 1695155456: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0302.jpg<br>- Threshold (error max): 0<br>- Resection status: FAILED<br>- # points used for Resection: 1<br>- # points validated by robust estimation: 0<br>- % points validated: 0<br><h4>Robust resection of view 1739385058: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0306.jpg<br>- Threshold (error max): 0<br>- Resection status: FAILED<br>- # points used for Resection: 1<br>- # points validated by robust estimation: 0<br>- % points validated: 0<br><h4>Robust resection of view 1547224655: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0232.jpg<br>- Threshold (error max): 42.594<br>- Resection status: FAILED<br>- # points used for Resection: 23<br>- # points validated by robust estimation: 16<br>- % points validated: 0.695652<br><h4>Robust resection of view 1561517395: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0277.jpg<br>- Threshold (error max): 114.015<br>- Resection status: OK<br>- # points used for Resection: 24<br>- # points validated by robust estimation: 22<br>- % points validated: 0.916667<br><h4>Robust resection of view 1409703891: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0278.jpg<br>- Threshold (error max): 104.496<br>- Resection status: FAILED<br>- # points used for Resection: 11<br>- # points validated by robust estimation: 11<br>- % points validated: 1<br><h4>Robust resection of view 1690470884: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0280.jpg<br>- Threshold (error max): 94.7735<br>- Resection status: FAILED<br>- # points used for Resection: 11<br>- # points validated by robust estimation: 11<br>- % points validated: 1<br><h4>Robust resection of view 1410115233: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0279.jpg<br>- Threshold (error max): 110.186<br>- Resection status: FAILED<br>- # points used for Resection: 11<br>- # points validated by robust estimation: 11<br>- % points validated: 1<br><h4>Robust resection of view 1419754034: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0276.jpg<br>- Threshold (error max): 93.3648<br>- Resection status: FAILED<br>- # points used for Resection: 12<br>- # points validated by robust estimation: 12<br>- % points validated: 1<br><h4>Robust resection of view 1679985292: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0281.jpg<br>- Threshold (error max): 128.048<br>- Resection status: FAILED<br>- # points used for Resection: 8<br>- # points validated by robust estimation: 8<br>- % points validated: 1<br><h4>Robust resection of view 1720084845: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0282.jpg<br>- Threshold (error max): 149.006<br>- Resection status: FAILED<br>- # points used for Resection: 8<br>- # points validated by robust estimation: 8<br>- % points validated: 1<br><h4>Robust resection of view 1723592796: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0283.jpg<br>- Threshold (error max): 103.085<br>- Resection status: FAILED<br>- # points used for Resection: 7<br>- # points validated by robust estimation: 7<br>- % points validated: 1<br><h4>Robust resection of view 1694254024: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0287.jpg<br>- Threshold (error max): 35.9403<br>- Resection status: FAILED<br>- # points used for Resection: 7<br>- # points validated by robust estimation: 7<br>- % points validated: 1<br><h4>Robust resection of view 1581422096: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0292.jpg<br>- Threshold (error max): 65.9877<br>- Resection status: FAILED<br>- # points used for Resection: 6<br>- # points validated by robust estimation: 6<br>- % points validated: 1<br><h4>Robust resection of view 1703762518: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0288.jpg<br>- Threshold (error max): 21.2384<br>- Resection status: FAILED<br>- # points used for Resection: 6<br>- # points validated by robust estimation: 6<br>- % points validated: 1<br><h4>Robust resection of view 1581074959: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0291.jpg<br>- Threshold (error max): 75.8224<br>- Resection status: FAILED<br>- # points used for Resection: 6<br>- # points validated by robust estimation: 6<br>- % points validated: 1<br><h4>Robust resection of view 1680102324: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0285.jpg<br>- Threshold (error max): 102.42<br>- Resection status: FAILED<br>- # points used for Resection: 5<br>- # points validated by robust estimation: 5<br>- % points validated: 1<br><h4>Robust resection of view 1684378456: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0284.jpg<br>- Threshold (error max): 123.577<br>- Resection status: FAILED<br>- # points used for Resection: 5<br>- # points validated by robust estimation: 5<br>- % points validated: 1<br><h4>Robust resection of view 1600888480: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0230.jpg<br>- Threshold (error max): 78.527<br>- Resection status: FAILED<br>- # points used for Resection: 6<br>- # points validated by robust estimation: 6<br>- % points validated: 1<br><h4>Robust resection of view 1709383982: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0289.jpg<br>- Threshold (error max): 66.8136<br>- Resection status: FAILED<br>- # points used for Resection: 5<br>- # points validated by robust estimation: 5<br>- % points validated: 1<br><h4>Robust resection of view 1263946261: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0290.jpg<br>- Threshold (error max): 59.422<br>- Resection status: FAILED<br>- # points used for Resection: 5<br>- # points validated by robust estimation: 5<br>- % points validated: 1<br><h4>Robust resection of view 1678841831: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0286.jpg<br>- Threshold (error max): 59.6746<br>- Resection status: FAILED<br>- # points used for Resection: 5<br>- # points validated by robust estimation: 5<br>- % points validated: 1<br><h4>Robust resection of view 1697173155: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0303.jpg<br>- Threshold (error max): 0<br>- Resection status: FAILED<br>- # points used for Resection: 2<br>- # points validated by robust estimation: 0<br>- % points validated: 0<br><h4>Robust resection of view 1683035643: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0307.jpg<br>- Threshold (error max): 0<br>- Resection status: FAILED<br>- # points used for Resection: 2<br>- # points validated by robust estimation: 0<br>- % points validated: 0<br><h4>Robust resection of view 1103827286: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0296.jpg<br>- Threshold (error max): 0<br>- Resection status: FAILED<br>- # points used for Resection: 3<br>- # points validated by robust estimation: 0<br>- % points validated: 0<br><h4>Robust resection of view 1583524436: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0293.jpg<br>- Threshold (error max): 0<br>- Resection status: FAILED<br>- # points used for Resection: 3<br>- # points validated by robust estimation: 0<br>- % points validated: 0<br><h4>Robust resection of view 1073887429: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0299.jpg<br>- Threshold (error max): 0<br>- Resection status: FAILED<br>- # points used for Resection: 2<br>- # points validated by robust estimation: 0<br>- % points validated: 0<br><h4>Robust resection of view 1103023086: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0294.jpg<br>- Threshold (error max): 0<br>- Resection status: FAILED<br>- # points used for Resection: 2<br>- # points validated by robust estimation: 0<br>- % points validated: 0<br><h4>Robust resection of view 1683097450: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0304.jpg<br>- Threshold (error max): 0<br>- Resection status: FAILED<br>- # points used for Resection: 2<br>- # points validated by robust estimation: 0<br>- % points validated: 0<br><h4>Robust resection of view 1707902444: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0300.jpg<br>- Threshold (error max): 0<br>- Resection status: FAILED<br>- # points used for Resection: 2<br>- # points validated by robust estimation: 0<br>- % points validated: 0<br><h4>Robust resection of view 1107249133: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0298.jpg<br>- Threshold (error max): 0<br>- Resection status: FAILED<br>- # points used for Resection: 2<br>- # points validated by robust estimation: 0<br>- % points validated: 0<br><h4>Robust resection of view 1736666752: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0301.jpg<br>- Threshold (error max): 0<br>- Resection status: FAILED<br>- # points used for Resection: 2<br>- # points validated by robust estimation: 0<br>- % points validated: 0<br><h4>Robust resection of view 1740242742: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0305.jpg<br>- Threshold (error max): 0<br>- Resection status: FAILED<br>- # points used for Resection: 2<br>- # points validated by robust estimation: 0<br>- % points validated: 0<br><h4>Robust resection of view 1695155456: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0302.jpg<br>- Threshold (error max): 0<br>- Resection status: FAILED<br>- # points used for Resection: 1<br>- # points validated by robust estimation: 0<br>- % points validated: 0<br><h4>Robust resection of view 1739385058: <br></h4>
+
+- Image path: C:/Users/prodis/Videos/capture_mov_lab2/frame_0306.jpg<br>- Threshold (error max): 0<br>- Resection status: FAILED<br>- # points used for Resection: 1<br>- # points validated by robust estimation: 0<br>- % points validated: 0<br><hr><h3>Structure from Motion process finished.</h3>
+Structure from Motion statistics:<br>- # input images: 306<br>- # camera calibrated: 274<br>- # poses: 274
+<br>- # landmarks: 86693<br>- elapsed time: 54.924<br>- residual RMSE: 2.25266<h2>Histogram of reprojection-residuals</h2>
+
+<div id="3DtoImageResiduals" class="jxgbox" style="width:600px; height:300px;"></div>
+<script type="text/javascript">
+var board = JXG.JSXGraph.initBoard('3DtoImageResiduals', {boundingbox: [-10, 10, 10, -10], axis:true,showCopyright:false});
+board.suspendUpdate();
+var data0= [0.00000,0.20134,0.40268,0.60403,0.80537,1.00671,1.20805,1.40940,1.61074,1.81208,2.01342,2.21477,2.41611,2.61745,2.81879,3.02013,3.22148,3.42282,3.62416,3.82550,4.02685,4.22819,4.42953,4.63087,4.83221,5.03356,5.23490,5.43624,5.63758,5.83893,6.04027,6.24161,6.44295,6.64430,6.84564,7.04698,7.24832,7.44966,7.65101,7.85235,8.05369,8.25503,8.45638,8.65772,8.85906,9.06040,9.26174,9.46309,9.66443,9.86577,10.06711,10.26846,10.46980,10.67114,10.87248,11.07383,11.27517,11.47651,11.67785,11.87919,12.08054,12.28188,12.48322,12.68456,12.88591,13.08725,13.28859,13.48993,13.69128,13.89262,14.09396,14.29530,14.49664,14.69799,14.89933,15.10067,15.30201,15.50336,15.70470,15.90604,16.10738,16.30872,16.51007,16.71141,16.91275,17.11409,17.31544,17.51678,17.71812,17.91946,18.12081,18.32215,18.52349,18.72483,18.92617,19.12752,19.32886,19.53020,19.73154,19.93289,20.13423,20.33557,20.53691,20.73826,20.93960,21.14094,21.34228,21.54362,21.74497,21.94631,22.14765,22.34899,22.55034,22.75168,22.95302,23.15436,23.35570,23.55705,23.75839,23.95973,24.16107,24.36242,24.56376,24.76510,24.96644,25.16779,25.36913,25.57047,25.77181,25.97315,26.17450,26.37584,26.57718,26.77852,26.97987,27.18121,27.38255,27.58389,27.78523,27.98658,28.18792,28.38926,28.59060,28.79195,28.99329,29.19463,29.39597,29.59732,29.79866,30.00000,];
+var data1= [11441.00000,15037.00000,16938.00000,16948.00000,16839.00000,16417.00000,15282.00000,14092.00000,13184.00000,12083.00000,11363.00000,10822.00000,9587.00000,9032.00000,8307.00000,7723.00000,6988.00000,6481.00000,6214.00000,5543.00000,5260.00000,4833.00000,4339.00000,4108.00000,3830.00000,3516.00000,3129.00000,2856.00000,2670.00000,2354.00000,2183.00000,1988.00000,1788.00000,1651.00000,1444.00000,1243.00000,998.00000,917.00000,834.00000,674.00000,542.00000,521.00000,429.00000,414.00000,354.00000,308.00000,240.00000,209.00000,187.00000,160.00000,149.00000,124.00000,93.00000,79.00000,73.00000,70.00000,59.00000,51.00000,54.00000,48.00000,42.00000,40.00000,31.00000,36.00000,28.00000,15.00000,19.00000,19.00000,13.00000,13.00000,13.00000,4.00000,11.00000,9.00000,10.00000,6.00000,5.00000,13.00000,10.00000,7.00000,4.00000,12.00000,6.00000,3.00000,11.00000,7.00000,8.00000,6.00000,4.00000,7.00000,1.00000,7.00000,4.00000,2.00000,5.00000,7.00000,4.00000,3.00000,2.00000,2.00000,3.00000,5.00000,4.00000,4.00000,0.00000,3.00000,2.00000,0.00000,1.00000,1.00000,3.00000,0.00000,0.00000,1.00000,0.00000,0.00000,1.00000,1.00000,1.00000,1.00000,1.00000,0.00000,0.00000,1.00000,1.00000,2.00000,1.00000,1.00000,1.00000,0.00000,1.00000,0.00000,2.00000,1.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0.00000,0.00000,0.00000,1.00000,0.00000,0.00000,1.00000,0.00000,0.00000,0.00000,0.00000,];
+board.createElement('chart', [ data0,data1], {chartStyle:'line,point',labels:[ data0,data1],strokeColor:'#0000ff',highlightStrokeColor:'#0000ff'});
+board.unsuspendUpdate();
+board.setBoundingBox([-6.00000,20337.60000,36.00000,-3389.60000]);
+</script>
+
+<div id="3DtoTracksSize" class="jxgbox" style="width:600px; height:300px;"></div>
+<script type="text/javascript">
+var board = JXG.JSXGraph.initBoard('3DtoTracksSize', {boundingbox: [-10, 10, 10, -10], axis:true,showCopyright:false});
+board.suspendUpdate();
+var data0= [0.00000,1.00971,2.01942,3.02913,4.03883,5.04854,6.05825,7.06796,8.07767,9.08738,10.09709,11.10680,12.11650,13.12621,14.13592,15.14563,16.15534,17.16505,18.17476,19.18447,20.19417,21.20388,22.21359,23.22330,24.23301,25.24272,26.25243,27.26214,28.27184,29.28155,30.29126,31.30097,32.31068,33.32039,34.33010,35.33981,36.34951,37.35922,38.36893,39.37864,40.38835,41.39806,42.40777,43.41748,44.42718,45.43689,46.44660,47.45631,48.46602,49.47573,50.48544,51.49515,52.50485,53.51456,54.52427,55.53398,56.54369,57.55340,58.56311,59.57282,60.58252,61.59223,62.60194,63.61165,64.62136,65.63107,66.64078,67.65049,68.66019,69.66990,70.67961,71.68932,72.69903,73.70874,74.71845,75.72816,76.73786,77.74757,78.75728,79.76699,80.77670,81.78641,82.79612,83.80583,84.81553,85.82524,86.83495,87.84466,88.85437,89.86408,90.87379,91.88350,92.89320,93.90291,94.91262,95.92233,96.93204,97.94175,98.95146,99.96117,100.97087,101.98058,102.99029,104.00000,];
+var data1= [0.00000,0.00000,52787.00000,14409.00000,6690.00000,3731.00000,2405.00000,1607.00000,1158.00000,767.00000,600.00000,474.00000,402.00000,277.00000,230.00000,182.00000,133.00000,100.00000,92.00000,76.00000,62.00000,67.00000,60.00000,40.00000,34.00000,31.00000,20.00000,24.00000,19.00000,25.00000,20.00000,15.00000,13.00000,13.00000,7.00000,10.00000,11.00000,8.00000,8.00000,10.00000,5.00000,3.00000,5.00000,5.00000,3.00000,2.00000,2.00000,3.00000,2.00000,1.00000,4.00000,1.00000,3.00000,2.00000,1.00000,3.00000,2.00000,1.00000,3.00000,0.00000,0.00000,4.00000,0.00000,2.00000,1.00000,2.00000,1.00000,2.00000,0.00000,1.00000,0.00000,0.00000,1.00000,1.00000,0.00000,0.00000,3.00000,3.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0.00000,0.00000,1.00000,];
+board.createElement('chart', [ data0,data1], {chartStyle:'line,point',labels:[ data0,data1],strokeColor:'#0000ff',highlightStrokeColor:'#0000ff'});
+board.unsuspendUpdate();
+board.setBoundingBox([-20.80000,63344.40000,124.80000,-10557.40000]);
+</script>
+</html>

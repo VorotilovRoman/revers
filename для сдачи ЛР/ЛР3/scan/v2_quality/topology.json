@@ -1,0 +1,141 @@
+{
+  "source_sha256": "4ce77e8e14b95d714e61b69458e54d3ac16827b0d3481d09052f22415ff3f0d0",
+  "original": {
+    "vertices": 1157607,
+    "faces": 2315328,
+    "boundary_edges": 4,
+    "nonmanifold_edges": 0,
+    "inconsistent_regular_edges": 0,
+    "components": 2,
+    "component_vertex_counts": [
+      1153303,
+      4304
+    ],
+    "component_face_counts": [
+      2306700,
+      8628
+    ],
+    "duplicate_vertices": 0,
+    "duplicate_faces": 0,
+    "zero_area_faces": 0,
+    "unreferenced_vertices": 0,
+    "nonfinite_coordinates": 0,
+    "stored_normals_opposite_to_area_weighted": 0,
+    "stored_vs_recomputed_normal_angle_p50_p95_max_deg": [
+      0.0020163480218622137,
+      0.021033020788837144,
+      0.7374972905939383
+    ],
+    "zero_recomputed_normals": 0,
+    "component_area_mm2": [
+      37743.76768730857,
+      180.19891830932943
+    ],
+    "component_signed_volume_mm3": [
+      261089.6575788277,
+      -25.558214595322855
+    ],
+    "small_component_bbox_mm": [
+      [
+        19.148290634155273,
+        1.4273011684417725,
+        18.43025779724121
+      ],
+      [
+        27.351024627685547,
+        23.37926483154297,
+        19.1109619140625
+      ]
+    ]
+  },
+  "boundary_directed_edges": [
+    [
+      485182,
+      457137
+    ],
+    [
+      471077,
+      471078
+    ],
+    [
+      471078,
+      485182
+    ],
+    [
+      457137,
+      471077
+    ]
+  ],
+  "hole": {
+    "cycle_vertex_indices_zero_based": [
+      457137,
+      485182,
+      471078,
+      471077
+    ],
+    "coordinates_mm": [
+      [
+        -21.969898223876953,
+        64.62998962402344,
+        -11.536686897277832
+      ],
+      [
+        -21.710840225219727,
+        64.40120697021484,
+        -11.0963134765625
+      ],
+      [
+        -21.68037986755371,
+        64.79005432128906,
+        -11.004175186157227
+      ],
+      [
+        -21.776729583740234,
+        64.74493408203125,
+        -11.250042915344238
+      ]
+    ],
+    "centroid_mm": [
+      -21.784461975097656,
+      64.64154624938965,
+      -11.22180461883545
+    ],
+    "perimeter_mm": 1.592745645769414,
+    "max_span_mm": 0.6269053424875586,
+    "plane_rms_mm": 0.013458294911399956,
+    "projected_area_mm2": 0.1174384650204107,
+    "patch_area_mm2": 0.11824493110179901,
+    "patch_faces_vertex_indices": [
+      [
+        457137,
+        485182,
+        471077
+      ],
+      [
+        485182,
+        471078,
+        471077
+      ]
+    ]
+  },
+  "repair_attempt": {
+    "status": "rejected; no mesh exported",
+    "topology": {
+      "vertices": 1157607,
+      "faces": 2315330,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 1,
+      "inconsistent_regular_edges": 0,
+      "components": 2,
+      "component_vertex_counts": [
+        1153303,
+        4304
+      ],
+      "component_face_counts": [
+        2306702,
+        8628
+      ]
+    },
+    "reason": "triangulation does not pass edge topology checks"
+  }
+}

@@ -1,0 +1,315 @@
+{
+  "source_commit": "b4f1a80094ca2f1346dedbe2f15e7ec9b104fad5",
+  "lab": 1,
+  "files": 51,
+  "images": 43,
+  "models": 0,
+  "source_files": [
+    {
+      "path": "audit/LR1-3_report_completeness.md",
+      "source": "audit/LR1-3_report_completeness.md",
+      "source_blob": "ae0ad62535b28e0701d02f533a3c3bc4d2d4f285",
+      "copy": "identical blob"
+    },
+    {
+      "path": "audit/LR1-3_teacher_agreement.md",
+      "source": "audit/LR1-3_teacher_agreement.md",
+      "source_blob": "246921ae80d4b5dffc304dbc9be2ae54f6ff45c6",
+      "copy": "identical blob"
+    },
+    {
+      "path": "audit/LR6_fastener_photo_clarification.md",
+      "source": "audit/LR6_fastener_photo_clarification.md",
+      "source_blob": "966578be453f797440559fec574de95c56b6be96",
+      "copy": "identical blob"
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image1.jpg",
+      "source": "md_assets/ЛР1_Воротилов/media/image1.jpg",
+      "source_blob": "4895dbf4f079bb306608286ffe7aa5604b1443d1",
+      "copy": "identical blob"
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image10.jpeg",
+      "source": "md_assets/ЛР1_Воротилов/media/image10.jpeg",
+      "source_blob": "a958a1570c25a2002bd8722aee86b975c9a5394b",
+      "copy": "identical blob"
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image11.jpeg",
+      "source": "md_assets/ЛР1_Воротилов/media/image11.jpeg",
+      "source_blob": "cf8e0d45e5e26f2d6ca3d0b551bafa7e6b139fd5",
+      "copy": "identical blob"
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image12.png",
+      "source": "md_assets/ЛР1_Воротилов/media/image12.png",
+      "source_blob": "7a13f94841a04afba373a4d4f202c95f199a5a3d",
+      "copy": "identical blob"
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image15.jpeg",
+      "source": "md_assets/ЛР1_Воротилов/media/image15.jpeg",
+      "source_blob": "63f51272154001bdac4853aa7673eafe8d342f46",
+      "copy": "identical blob"
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image16.jpeg",
+      "source": "md_assets/ЛР1_Воротилов/media/image16.jpeg",
+      "source_blob": "1b7cd61f30557abb5217e46ef2978561ec42f10c",
+      "copy": "identical blob"
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image17.jpeg",
+      "source": "md_assets/ЛР1_Воротилов/media/image17.jpeg",
+      "source_blob": "0e6e4e8b2b6d668937eb955f493e5f111b7b5323",
+      "copy": "identical blob"
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image18.jpeg",
+      "source": "md_assets/ЛР1_Воротилов/media/image18.jpeg",
+      "source_blob": "412187772b3e1a1e9d5b50d80b00231b8717c744",
+      "copy": "identical blob"
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image4.jpg",
+      "source": "md_assets/ЛР1_Воротилов/media/image4.jpg",
+      "source_blob": "7fc87e818494dec31849c5babc5b201f0ecaa148",
+      "copy": "identical blob"
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image5.jpg",
+      "source": "md_assets/ЛР1_Воротилов/media/image5.jpg",
+      "source_blob": "477285bb7935a453404e67be4067514a25154284",
+      "copy": "identical blob"
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image6.jpg",
+      "source": "md_assets/ЛР1_Воротилов/media/image6.jpg",
+      "source_blob": "bad1c8d611e7e07efb46a75dd601316f5c0cbf6c",
+      "copy": "identical blob"
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image7.jpeg",
+      "source": "md_assets/ЛР1_Воротилов/media/image7.jpeg",
+      "source_blob": "1254d7c2586d55999e3552efcec58b25c3b3f86e",
+      "copy": "identical blob"
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image8.jpeg",
+      "source": "md_assets/ЛР1_Воротилов/media/image8.jpeg",
+      "source_blob": "9694d970c87dc0e0ecd42929a6281c25cdcccdc7",
+      "copy": "identical blob"
+    },
+    {
+      "path": "md_assets/ЛР1_Воротилов/media/image9.jpeg",
+      "source": "md_assets/ЛР1_Воротилов/media/image9.jpeg",
+      "source_blob": "90cab9e0ffb5e13bd1f3f3f029d462d756f3631e",
+      "copy": "identical blob"
+    },
+    {
+      "path": "md_assets/ЛР5_Воротилов_Метелкин/media/image2.png",
+      "source": "md_assets/ЛР5_Воротилов_Метелкин/media/image2.png",
+      "source_blob": "93557840a6d7e8cae2fb074fba326b599f29d3cc",
+      "copy": "identical blob"
+    },
+    {
+      "path": "md_assets/МУ_лабораторная_1/media/0a9150b6a8190deed26e79f75dfcda112d91febc.png",
+      "source": "md_assets/МУ_лабораторная_1/media/0a9150b6a8190deed26e79f75dfcda112d91febc.png",
+      "source_blob": "daaf423cc713b02ebab54b5e86203f78f5761560",
+      "copy": "identical blob"
+    },
+    {
+      "path": "md_assets/МУ_лабораторная_1/media/13b7b301f01b7c5a6f42ddb5b773d7ffc15ca10e.png",
+      "source": "md_assets/МУ_лабораторная_1/media/13b7b301f01b7c5a6f42ddb5b773d7ffc15ca10e.png",
+      "source_blob": "64cc2da0632e989acb71675c2c0528fd78240fb7",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/inter_scan/README.md",
+      "source": "scan/inter_scan/README.md",
+      "source_blob": "278c284cc82395aa3f72bc6cb1389a4c331df90f",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/v2_quality/datum_axonometric.png",
+      "source": "scan/v2_quality/datum_axonometric.png",
+      "source_blob": "3900b55196edc7150e2b3947135b2aebe4a2b987",
+      "copy": "identical blob"
+    },
+    {
+      "path": "sketches/lr1/README.md",
+      "source": "sketches/lr1/README.md",
+      "source_blob": "e6dfa4347bb1258cab80995959d18fed3d39d2a4",
+      "copy": "identical blob"
+    },
+    {
+      "path": "sketches/lr1/assembly_dimensions.svg",
+      "source": "sketches/lr1/assembly_dimensions.svg",
+      "source_blob": "8e486170e633733e5f465623a52c18f3bad42c1c",
+      "copy": "identical blob"
+    },
+    {
+      "path": "sketches/lr1/details_and_traces.svg",
+      "source": "sketches/lr1/details_and_traces.svg",
+      "source_blob": "292e9dda8ba5b7c04585e40d4355a403c5636a21",
+      "copy": "identical blob"
+    },
+    {
+      "path": "ЛР1_Воротилов.md",
+      "source": "ЛР1_Воротилов.md",
+      "source_blob": "cf68a37939d3fea28a7a3ad43f584e9842bb5f68",
+      "copy": "Markdown links adjusted"
+    },
+    {
+      "path": "МУ_лабораторная_1.md",
+      "source": "МУ_лабораторная_1.md",
+      "source_blob": "6b51e38bdabbcb771bc8186ccde6d672111713f1",
+      "copy": "identical blob"
+    },
+    {
+      "path": "Сканы отчетов/IMG_4707.jpeg",
+      "source": "Сканы отчетов/IMG_4707.jpeg",
+      "source_blob": "22ff774094d51d8bf8e042464ff8c8644250e09b",
+      "copy": "identical blob"
+    },
+    {
+      "path": "Сканы отчетов/IMG_4708.jpeg",
+      "source": "Сканы отчетов/IMG_4708.jpeg",
+      "source_blob": "e7c95d1108294879676d8a00e9b1d6934896511f",
+      "copy": "identical blob"
+    },
+    {
+      "path": "Сканы отчетов/IMG_4709.jpeg",
+      "source": "Сканы отчетов/IMG_4709.jpeg",
+      "source_blob": "5795b021fb68f0ea93d440e8a7686af7883d69f8",
+      "copy": "identical blob"
+    },
+    {
+      "path": "Сканы отчетов/IMG_4710.jpeg",
+      "source": "Сканы отчетов/IMG_4710.jpeg",
+      "source_blob": "de9d93c6fb679a53f3d3057c30f41709d7a098e0",
+      "copy": "identical blob"
+    },
+    {
+      "path": "Сканы отчетов/IMG_4712.jpeg",
+      "source": "Сканы отчетов/IMG_4712.jpeg",
+      "source_blob": "7df7656d194da8568ea32f0449a58efaa6358194",
+      "copy": "identical blob"
+    },
+    {
+      "path": "Сканы отчетов/IMG_4713.jpeg",
+      "source": "Сканы отчетов/IMG_4713.jpeg",
+      "source_blob": "85f67138bdca6a6a8ff4eafcfef03853d80e9638",
+      "copy": "identical blob"
+    },
+    {
+      "path": "Сканы отчетов/IMG_4714.jpeg",
+      "source": "Сканы отчетов/IMG_4714.jpeg",
+      "source_blob": "abc0690b35788275734423523479967408266de9",
+      "copy": "identical blob"
+    },
+    {
+      "path": "Сканы отчетов/IMG_4715.jpeg",
+      "source": "Сканы отчетов/IMG_4715.jpeg",
+      "source_blob": "acfaab0e6b015f8803569075df11b766d3a1a911",
+      "copy": "identical blob"
+    },
+    {
+      "path": "Сканы отчетов/README.md",
+      "source": "Сканы отчетов/README.md",
+      "source_blob": "f3451c442df7528e4d946fbcd0e89aef1a040850",
+      "copy": "identical blob"
+    },
+    {
+      "path": "набор фото/IMG_4539.jpeg",
+      "source": "набор фото/IMG_4539.jpeg",
+      "source_blob": "d24325c9d2b10eed41da3f2bd55a7540dcb12e02",
+      "copy": "identical blob"
+    },
+    {
+      "path": "набор фото/IMG_4544.jpeg",
+      "source": "набор фото/IMG_4544.jpeg",
+      "source_blob": "215e8232622c883c57998a4fae4b71bacc1972f4",
+      "copy": "identical blob"
+    },
+    {
+      "path": "набор фото/IMG_4550.jpeg",
+      "source": "набор фото/IMG_4550.jpeg",
+      "source_blob": "784f652292df392142821625eaa70c06f8d47537",
+      "copy": "identical blob"
+    },
+    {
+      "path": "фото к 1ой ЛР/IMG_4696.jpeg",
+      "source": "фото к 1ой ЛР/IMG_4696.jpeg",
+      "source_blob": "006795c3f1defd1f2a06041d65835f7332aae632",
+      "copy": "identical blob"
+    },
+    {
+      "path": "фото к 1ой ЛР/IMG_4698.jpeg",
+      "source": "фото к 1ой ЛР/IMG_4698.jpeg",
+      "source_blob": "cf8e0d45e5e26f2d6ca3d0b551bafa7e6b139fd5",
+      "copy": "identical blob"
+    },
+    {
+      "path": "фото к 1ой ЛР/замеры дно.jpeg",
+      "source": "фото к 1ой ЛР/замеры дно.jpeg",
+      "source_blob": "63f51272154001bdac4853aa7673eafe8d342f46",
+      "copy": "identical blob"
+    },
+    {
+      "path": "фото к 1ой ЛР/замеры пластиковая деталь сбоку.jpeg",
+      "source": "фото к 1ой ЛР/замеры пластиковая деталь сбоку.jpeg",
+      "source_blob": "1b7cd61f30557abb5217e46ef2978561ec42f10c",
+      "copy": "identical blob"
+    },
+    {
+      "path": "фото к 1ой ЛР/замеры пластиковая деталь спереди.jpeg",
+      "source": "фото к 1ой ЛР/замеры пластиковая деталь спереди.jpeg",
+      "source_blob": "0e6e4e8b2b6d668937eb955f493e5f111b7b5323",
+      "copy": "identical blob"
+    },
+    {
+      "path": "фото к 1ой ЛР/фото детали спереди.jpeg",
+      "source": "фото к 1ой ЛР/фото детали спереди.jpeg",
+      "source_blob": "01852256cc3f30286e21eba61145ff7148967488",
+      "copy": "identical blob"
+    },
+    {
+      "path": "фото к 1ой ЛР/фото дно.jpeg",
+      "source": "фото к 1ой ЛР/фото дно.jpeg",
+      "source_blob": "364caa2115ab9a7cdb4592c62a6b8c1bf204d800",
+      "copy": "identical blob"
+    },
+    {
+      "path": "фото к 1ой ЛР/фото пластиковая деталь сбоку.jpeg",
+      "source": "фото к 1ой ЛР/фото пластиковая деталь сбоку.jpeg",
+      "source_blob": "f76323e6f116c968765715da05cdddc71a330373",
+      "copy": "identical blob"
+    },
+    {
+      "path": "фото к 1ой ЛР/ширина профиля замеры.jpeg",
+      "source": "фото к 1ой ЛР/ширина профиля замеры.jpeg",
+      "source_blob": "412187772b3e1a1e9d5b50d80b00231b8717c744",
+      "copy": "identical blob"
+    },
+    {
+      "path": "фото к 1ой ЛР/эскиз вид сбоку.jpeg",
+      "source": "фото к 1ой ЛР/эскиз вид сбоку.jpeg",
+      "source_blob": "a958a1570c25a2002bd8722aee86b975c9a5394b",
+      "copy": "identical blob"
+    },
+    {
+      "path": "фото к 1ой ЛР/эскиз вид сверху.jpeg",
+      "source": "фото к 1ой ЛР/эскиз вид сверху.jpeg",
+      "source_blob": "cf8e0d45e5e26f2d6ca3d0b551bafa7e6b139fd5",
+      "copy": "identical blob"
+    },
+    {
+      "path": "фото к 1ой ЛР/эскиз вид спереди.jpeg",
+      "source": "фото к 1ой ЛР/эскиз вид спереди.jpeg",
+      "source_blob": "90cab9e0ffb5e13bd1f3f3f029d462d756f3631e",
+      "copy": "identical blob"
+    }
+  ]
+}

@@ -1,0 +1,513 @@
+{
+  "source_commit": "b4f1a80094ca2f1346dedbe2f15e7ec9b104fad5",
+  "lab": 4,
+  "files": 84,
+  "images": 33,
+  "models": 2,
+  "source_files": [
+    {
+      "path": "audit/LR4_acceptance_checklist.md",
+      "source": "audit/LR4_acceptance_checklist.md",
+      "source_blob": "fc8fff904a24c6b5005e5e1a109daa5d0d0dd7e9",
+      "copy": "identical blob"
+    },
+    {
+      "path": "audit/LR4_teacher_agreement.md",
+      "source": "audit/LR4_teacher_agreement.md",
+      "source_blob": "901dca49402592bd4435512db8e82bf353c178ed",
+      "copy": "identical blob"
+    },
+    {
+      "path": "audit/LR6_fastener_photo_clarification.md",
+      "source": "audit/LR6_fastener_photo_clarification.md",
+      "source_blob": "966578be453f797440559fec574de95c56b6be96",
+      "copy": "identical blob"
+    },
+    {
+      "path": "md_assets/ЛР5_Воротилов_Метелкин/media/image2.png",
+      "source": "md_assets/ЛР5_Воротилов_Метелкин/media/image2.png",
+      "source_blob": "93557840a6d7e8cae2fb074fba326b599f29d3cc",
+      "copy": "identical blob"
+    },
+    {
+      "path": "md_assets/МУ_лабораторная_4/media/1a2ba95aafb423ee0124301f737027b4b5f6b6f1.png",
+      "source": "md_assets/МУ_лабораторная_4/media/1a2ba95aafb423ee0124301f737027b4b5f6b6f1.png",
+      "source_blob": "55bafc5a70a1f6a2f5b72a102b976af6224b1489",
+      "copy": "identical blob"
+    },
+    {
+      "path": "md_assets/МУ_лабораторная_4/media/a2f04211ed307da643b0b48b18db2c1a2d22426f.png",
+      "source": "md_assets/МУ_лабораторная_4/media/a2f04211ed307da643b0b48b18db2c1a2d22426f.png",
+      "source_blob": "529e231b6d8e8af17a3f0913f171eff5abb72981",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/final/reconstructed_regions.json",
+      "source": "scan/final/reconstructed_regions.json",
+      "source_blob": "8e22d6a41377b6d65184185179c91b95a2ce8ae6",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/final/scan_final.ply",
+      "source": "scan/final/scan_final.ply",
+      "source_blob": "389201dec854bdfd86feaaadccb414d3efa8e761",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/final/scan_final.stl",
+      "source": "scan/final/scan_final.stl",
+      "source_blob": "bdec799b56af4ad2c5e2e4f5c1a73e741d61a9cc",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/README.md",
+      "source": "scan/lr4/README.md",
+      "source_blob": "41db6680b9af9bba02f6657b1426ca93b8a3eae6",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/axial_heights.json",
+      "source": "scan/lr4/axial_heights.json",
+      "source_blob": "ce3a4e4920b5018e849148a7fa230268c8c08630",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/axial_heights.md",
+      "source": "scan/lr4/axial_heights.md",
+      "source_blob": "8481ba7e31362002903453e06e4be20ecb51b04e",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/catalog_extents.svg",
+      "source": "scan/lr4/catalog_extents.svg",
+      "source_blob": "4a56881d441641ea62d52d019c13bb4c787a3bf3",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/catalog_followup.json",
+      "source": "scan/lr4/catalog_followup.json",
+      "source_blob": "691428341c26b8e015c3a9072be1e535a57f10ea",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/chamfer_diagnostics.md",
+      "source": "scan/lr4/chamfer_diagnostics.md",
+      "source_blob": "7e3c8d1b8202e5e1dca6d7e741f57358222c841d",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/chamfer_metrics.json",
+      "source": "scan/lr4/chamfer_metrics.json",
+      "source_blob": "24f948c406f9702eeb18dbbde5c341ebba0378c0",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/closeout_geometry.json",
+      "source": "scan/lr4/closeout_geometry.json",
+      "source_blob": "489df6cd21b02c7f099c476d93b96adfde27d535",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/closeout_geometry.md",
+      "source": "scan/lr4/closeout_geometry.md",
+      "source_blob": "4e5333aa22537020ae746133c6a1f84a4ad019fb",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/corner_radii.svg",
+      "source": "scan/lr4/corner_radii.svg",
+      "source_blob": "1a411e21313d20c7c49f248c421d672b81a93991",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/cylinder_identification.md",
+      "source": "scan/lr4/cylinder_identification.md",
+      "source_blob": "9f072ba3f4801876814bad4f3e3b25fe2d0b7e57",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/d4_width.svg",
+      "source": "scan/lr4/d4_width.svg",
+      "source_blob": "084b70304c738804d21a51ab497726e55b7d9007",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/dimensions_followup.json",
+      "source": "scan/lr4/dimensions_followup.json",
+      "source_blob": "8ea9ae9e86a12dcbf47f7e4efceb8e471d2b36ed",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/figures/D4_profile_drawing.png",
+      "source": "scan/lr4/figures/D4_profile_drawing.png",
+      "source_blob": "6b5cfbd457c2c989d18a4f3ac8a4a4f945a6b7c9",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/figures/axial_transition.png",
+      "source": "scan/lr4/figures/axial_transition.png",
+      "source_blob": "bd10f9614919f5437f397919ca0242adc08deeca",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/figures/body_sections.png",
+      "source": "scan/lr4/figures/body_sections.png",
+      "source_blob": "b910937f48cec16a4c7d5d700f5560fb5b004e4d",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/figures/central_sections.svg",
+      "source": "scan/lr4/figures/central_sections.svg",
+      "source_blob": "765b1bd1db3456f75d7389118aaae4ea310d69bc",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/figures/cylinder_residuals.png",
+      "source": "scan/lr4/figures/cylinder_residuals.png",
+      "source_blob": "f5df37975207a3fa31a2233f14f23bc471f6f8a7",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/figures/fitting_axial.png",
+      "source": "scan/lr4/figures/fitting_axial.png",
+      "source_blob": "8492b45273cf317eaf59a98091df082084d90a61",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/figures/hex_sections.png",
+      "source": "scan/lr4/figures/hex_sections.png",
+      "source_blob": "371e1af886c9e5bd5c9d913ec67527999bd81e2c",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/figures/lr4_assembly_dimensions.png",
+      "source": "scan/lr4/figures/lr4_assembly_dimensions.png",
+      "source_blob": "5af4a09298f8830f01816188b81baf5b34ac9a80",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/figures/lr4_assembly_dimensions.svg",
+      "source": "scan/lr4/figures/lr4_assembly_dimensions.svg",
+      "source_blob": "6ea11ec7a365b64f93a18fa6517658c97a81a718",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/figures/lr4_chamfer_sections.png",
+      "source": "scan/lr4/figures/lr4_chamfer_sections.png",
+      "source_blob": "a6bdc7187d77d8533e10abcee6903b7b37b57fcf",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/figures/lr4_d4.png",
+      "source": "scan/lr4/figures/lr4_d4.png",
+      "source_blob": "c68f9e1ed9fe4df0505fb235a8b3fd41ed95616a",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/figures/lr4_height_sections.png",
+      "source": "scan/lr4/figures/lr4_height_sections.png",
+      "source_blob": "3a45877f7c119a87847cc61d4be4a3dab4a79fa5",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/figures/lr4_mounting_diagnostic.png",
+      "source": "scan/lr4/figures/lr4_mounting_diagnostic.png",
+      "source_blob": "fd72e3c770a202d69a20655a5a4eb65f98381534",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/figures/lr4_mounting_slices.png",
+      "source": "scan/lr4/figures/lr4_mounting_slices.png",
+      "source_blob": "de40ecf28539bb216c982c3f4a24a8f1d14d8940",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/figures/lr4_nominal_chain.svg",
+      "source": "scan/lr4/figures/lr4_nominal_chain.svg",
+      "source_blob": "6ca3e5f94e9257726f817b4b7d980e27bc6f8683",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/figures/lr4_projections.png",
+      "source": "scan/lr4/figures/lr4_projections.png",
+      "source_blob": "bcef562f25ba307d5649f260034ea56246427634",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/figures/lr4_sections.png",
+      "source": "scan/lr4/figures/lr4_sections.png",
+      "source_blob": "d5ab7d4df4b5ef5e25c9b8ca6fd88e42cd59635e",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/figures/refined_regions.png",
+      "source": "scan/lr4/figures/refined_regions.png",
+      "source_blob": "beb8fbe6bca70d98cdb7c30e6a878c5cea6556c8",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/figures/section_review.png",
+      "source": "scan/lr4/figures/section_review.png",
+      "source_blob": "91ee6e3eb56b514fac16dfac55c03b37aca079c4",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/figures/source/cq2b_catalog_drawing.png",
+      "source": "scan/lr4/figures/source/cq2b_catalog_drawing.png",
+      "source_blob": "2c6157ff183f0052986d1b4c79e476a042adb9bf",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/figures/source/cylinder_photo.jpeg",
+      "source": "scan/lr4/figures/source/cylinder_photo.jpeg",
+      "source_blob": "e57f0799e2213f762630698437f1081cc1ee9930",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/figures/source/pc04_01_drawing.png",
+      "source": "scan/lr4/figures/source/pc04_01_drawing.png",
+      "source_blob": "02bf4e404ae8e8bdaeedf353f7e9a1ae15888e23",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/figures/source/pc04_01_photo.png",
+      "source": "scan/lr4/figures/source/pc04_01_photo.png",
+      "source_blob": "76bceaab642dc9130fc657fc748a3e11fb5ce5ce",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/final_series.json",
+      "source": "scan/lr4/final_series.json",
+      "source_blob": "9c049196d695709db7e46cdca9267da95cfa202b",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/final_series.md",
+      "source": "scan/lr4/final_series.md",
+      "source_blob": "8b7a7567052bd3d5aa8f6631772e0c18d6ed5fc5",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/final_series_recomputed.json",
+      "source": "scan/lr4/final_series_recomputed.json",
+      "source_blob": "011a50827d2c361db92361c19ba7f7f407d7c5d8",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/fitting_hex.svg",
+      "source": "scan/lr4/fitting_hex.svg",
+      "source_blob": "99f56109af4e747999811842eb334fc4ce6bd8a3",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/fitting_hex_check.md",
+      "source": "scan/lr4/fitting_hex_check.md",
+      "source_blob": "34021eeff707bae8312eb1643a70a0e6cf4286b4",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/fitting_hex_metrics.json",
+      "source": "scan/lr4/fitting_hex_metrics.json",
+      "source_blob": "b397277f2b63a48d646d43e8134108a64a388cd7",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/geometry_checks.md",
+      "source": "scan/lr4/geometry_checks.md",
+      "source_blob": "445c6dbf7cd8a878f75c04826ef543bafbbf2799",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/geometry_metrics.json",
+      "source": "scan/lr4/geometry_metrics.json",
+      "source_blob": "896612bf295c4c02d2654f1fc7a628bffda1b436",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/hex_metrics_full.json",
+      "source": "scan/lr4/hex_metrics_full.json",
+      "source_blob": "7b338a109f1c87e9623d4b580409c1307129ab78",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/individual_protocols.md",
+      "source": "scan/lr4/individual_protocols.md",
+      "source_blob": "b1839c415531777981d8014723554417d49c7ed2",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/insert_diameters.svg",
+      "source": "scan/lr4/insert_diameters.svg",
+      "source_blob": "b6a32deaa2126a7e1c87e8abccda66bf3ddd4f07",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/insert_sections.json",
+      "source": "scan/lr4/insert_sections.json",
+      "source_blob": "f5c55e4993ec514a116d5479cc3fd11c9adaaea4",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/linear_series.json",
+      "source": "scan/lr4/linear_series.json",
+      "source_blob": "fdee36ef12e64584bd83fd42b553e39e1696b559",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/linear_series.svg",
+      "source": "scan/lr4/linear_series.svg",
+      "source_blob": "70728962087834be769341138886b703ed390a0f",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/mounting_diagnostics.json",
+      "source": "scan/lr4/mounting_diagnostics.json",
+      "source_blob": "2144393c1540d28f598f445ad113e8266f015f59",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/mounting_diagnostics.md",
+      "source": "scan/lr4/mounting_diagnostics.md",
+      "source_blob": "ba0c42446a6e7ee9266080f08774a8f6534488fa",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/primitive_quality.svg",
+      "source": "scan/lr4/primitive_quality.svg",
+      "source_blob": "2e14eb36a748bff36faa1bd790f1782aaaeb1333",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/protocol_A.md",
+      "source": "scan/lr4/protocol_A.md",
+      "source_blob": "7e36634e3b609e7c87557dbba33082105392ae39",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/radius_axis_checks.md",
+      "source": "scan/lr4/radius_axis_checks.md",
+      "source_blob": "f9b04afcc59f6153bb8746f8ff01e63c2a412e32",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/refined_metrics.json",
+      "source": "scan/lr4/refined_metrics.json",
+      "source_blob": "f5dfd812dc4742ec293f417ed6bdf6e6530bc135",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/refined_primitives.md",
+      "source": "scan/lr4/refined_primitives.md",
+      "source_blob": "379ad103f3ac542635e32738af97c8751ad259ea",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/section_bands.npz",
+      "source": "scan/lr4/section_bands.npz",
+      "source_blob": "b104e1166c27a08989188b40c9b4a325df83f1ee",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/section_bands_manifest.json",
+      "source": "scan/lr4/section_bands_manifest.json",
+      "source_blob": "db779394f52df73bf774b254d7fae3f4fd295779",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/section_bands_validation.json",
+      "source": "scan/lr4/section_bands_validation.json",
+      "source_blob": "2ae27693ae0b847e8e0041aa0bc33d566a941e88",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/section_export.md",
+      "source": "scan/lr4/section_export.md",
+      "source_blob": "f50d0d73c78d15c73f23b68973f50afdda32fcb4",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/sections.npz",
+      "source": "scan/lr4/sections.npz",
+      "source_blob": "297bae869b0d90fac35abb6c2cbb019ee81db1e5",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scripts/lr4_axial_heights.py",
+      "source": "scripts/lr4_axial_heights.py",
+      "source_blob": "13946cca7f683d76542dbd7aa7e0742c531c8ea1",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scripts/lr4_catalog_followup.py",
+      "source": "scripts/lr4_catalog_followup.py",
+      "source_blob": "95b04628f5d4fbf13c20bd49edd7dc82b3427f76",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scripts/lr4_chamfer_check.py",
+      "source": "scripts/lr4_chamfer_check.py",
+      "source_blob": "5cf68ed666e684d7f195b41028c35816ea6b7026",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scripts/lr4_closeout_geometry.py",
+      "source": "scripts/lr4_closeout_geometry.py",
+      "source_blob": "99aea1e8ee790a9945303e581435aaceda30cead",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scripts/lr4_finalize.py",
+      "source": "scripts/lr4_finalize.py",
+      "source_blob": "3987d0a1e2d3e66b75b56cbe454b1ac0e26d4d17",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scripts/lr4_fitting_check.py",
+      "source": "scripts/lr4_fitting_check.py",
+      "source_blob": "5f6ce6bf32b40a974247b80f37edfc481bcc8fd2",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scripts/lr4_geometry_checks.py",
+      "source": "scripts/lr4_geometry_checks.py",
+      "source_blob": "431da3f36a1c59768dd567c8dc324df889949cf2",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scripts/lr4_mounting_check.py",
+      "source": "scripts/lr4_mounting_check.py",
+      "source_blob": "a0554570f65e015b3de192aa796fe222b94343ef",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scripts/lr4_radius_sensitivity.py",
+      "source": "scripts/lr4_radius_sensitivity.py",
+      "source_blob": "316b486b98549693d317f7cc67c266aff8f98944",
+      "copy": "identical blob"
+    },
+    {
+      "path": "tables/lr4_nominals_v14.md",
+      "source": "tables/lr4_nominals_v14.md",
+      "source_blob": "67c4946246d14364795629c07e51b0a2a8996a2c",
+      "copy": "identical blob"
+    },
+    {
+      "path": "tables/lr4_nominals_v20.md",
+      "source": "tables/lr4_nominals_v20.md",
+      "source_blob": "0502ac24979e2182ba0149683d7dded895da7911",
+      "copy": "identical blob"
+    },
+    {
+      "path": "ЛР4_Воротилов_Метелкин.md",
+      "source": "ЛР4_Воротилов_Метелкин.md",
+      "source_blob": "c8d1e15cd496a2ad7bf8d37f6f7bd87717fb6050",
+      "copy": "Markdown links adjusted"
+    },
+    {
+      "path": "МУ_лабораторная_4.md",
+      "source": "МУ_лабораторная_4.md",
+      "source_blob": "284e08ce2f6329bdc98dd169fb7291ab9c327bbb",
+      "copy": "identical blob"
+    }
+  ]
+}

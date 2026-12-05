@@ -1,0 +1,126 @@
+{
+  "2": [
+    {
+      "label": "SCALE",
+      "vertices": 299226,
+      "faces": 590491,
+      "component_vertices": 265010,
+      "component_faces": 526666,
+      "sha256": "ea4a7f6eabd315df3f95a7fc9c6d63d1c0deb856d698cef165a593bb544040fc",
+      "expected_sha256": "ea4a7f6eabd315df3f95a7fc9c6d63d1c0deb856d698cef165a593bb544040fc",
+      "matches": true,
+      "source": "upload"
+    },
+    {
+      "label": "SMOOTH 3",
+      "vertices": 299226,
+      "faces": 590491,
+      "component_vertices": 265010,
+      "component_faces": 526666,
+      "sha256": "53ce60feadb9de28413e334b2ea580cfb534d023dddb10fbebcf11214c709eee",
+      "expected_sha256": "53ce60feadb9de28413e334b2ea580cfb534d023dddb10fbebcf11214c709eee",
+      "matches": true,
+      "source": "recomputed",
+      "vertex_displacement_main": {
+        "max": 0.3563589922679818,
+        "rms": 0.01991596364667059,
+        "p95": 0.03621317453836067,
+        "fraction_gt_0_1_mm": 0.0016037130674314178
+      },
+      "fixed_vertices_main": 8133,
+      "max_fixed_displacement": 0.0
+    },
+    {
+      "label": "SMOOTH 10",
+      "vertices": 299226,
+      "faces": 590491,
+      "component_vertices": 265010,
+      "component_faces": 526666,
+      "sha256": "30d5a9456778c48cb02deadbe4df3c8845f8974dd837081a3f70364c15ef1347",
+      "expected_sha256": "30d5a9456778c48cb02deadbe4df3c8845f8974dd837081a3f70364c15ef1347",
+      "matches": true,
+      "source": "upload",
+      "vertex_displacement_main": {
+        "max": 0.5553545305548815,
+        "rms": 0.028853948875915365,
+        "p95": 0.05246362543358128,
+        "fraction_gt_0_1_mm": 0.006222406701633901
+      },
+      "fixed_vertices_main": 8133,
+      "max_fixed_displacement": 0.0
+    },
+    {
+      "label": "DECIMATE 10",
+      "vertices": 30258,
+      "faces": 59048,
+      "component_vertices": 27255,
+      "component_faces": 53563,
+      "sha256": "bb37b776f6f69fa295ce2ab30f92f19e67d2254bcfc75510ac7711422d56ff70",
+      "expected_sha256": "bb37b776f6f69fa295ce2ab30f92f19e67d2254bcfc75510ac7711422d56ff70",
+      "matches": true,
+      "source": "upload"
+    }
+  ],
+  "3": [
+    {
+      "label": "SCALE",
+      "vertices": 147101,
+      "faces": 287848,
+      "component_vertices": 92410,
+      "component_faces": 182384,
+      "sha256": "da9519308e136f69873729e3944d2a7f2aff66119287c679a48de8e250261ab4",
+      "expected_sha256": "da9519308e136f69873729e3944d2a7f2aff66119287c679a48de8e250261ab4",
+      "matches": true,
+      "source": "upload"
+    },
+    {
+      "label": "SMOOTH 3",
+      "vertices": 147101,
+      "faces": 287848,
+      "component_vertices": 92410,
+      "component_faces": 182384,
+      "sha256": "bc482bfc0e76863ebdd36b88b0da564e2d815389dee90a62fe314a5110a8ed30",
+      "expected_sha256": "bc482bfc0e76863ebdd36b88b0da564e2d815389dee90a62fe314a5110a8ed30",
+      "matches": true,
+      "source": "recomputed",
+      "vertex_displacement_main": {
+        "max": 0.9109570409431981,
+        "rms": 0.034964440835410816,
+        "p95": 0.06527454862144624,
+        "fraction_gt_0_1_mm": 0.016794719186235256
+      },
+      "fixed_vertices_main": 4648,
+      "max_fixed_displacement": 0.0
+    },
+    {
+      "label": "SMOOTH 10",
+      "vertices": 147101,
+      "faces": 287848,
+      "component_vertices": 92410,
+      "component_faces": 182384,
+      "sha256": "c36ca68f3c8ffc9a7a5efdc13453fe11e4cc4baaa7870fece725e0c586c3c63c",
+      "expected_sha256": "c36ca68f3c8ffc9a7a5efdc13453fe11e4cc4baaa7870fece725e0c586c3c63c",
+      "matches": true,
+      "source": "recomputed",
+      "vertex_displacement_main": {
+        "max": 2.0329525357226568,
+        "rms": 0.05366408849497663,
+        "p95": 0.09969764703045422,
+        "fraction_gt_0_1_mm": 0.04968077047938535
+      },
+      "fixed_vertices_main": 4648,
+      "max_fixed_displacement": 0.0
+    },
+    {
+      "label": "DECIMATE 10",
+      "vertices": 15425,
+      "faces": 28783,
+      "component_vertices": 10852,
+      "component_faces": 20813,
+      "sha256": "d04892b8ad3ff37426372dff7705b351fc83b00466223788c9993d1e9302b045",
+      "expected_sha256": "d04892b8ad3ff37426372dff7705b351fc83b00466223788c9993d1e9302b045",
+      "matches": true,
+      "source": "recomputed"
+    }
+  ]
+}

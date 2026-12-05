@@ -1,0 +1,75 @@
+{
+  "coordinate_system": "V2",
+  "units": "mm",
+  "mesh_sha256": "d9aa6828572b38cb9022b3f6dc0e5f7bda7f25e2b54465e0c25310e04f7fba51",
+  "new_patches": [
+    {
+      "id": "R1",
+      "face_indices_zero_based": [
+        2315316,
+        2315317,
+        2315318,
+        2315319
+      ],
+      "source_removed_faces": [
+        193846,
+        193847,
+        880739,
+        1464247,
+        1464250,
+        1861400,
+        2313212,
+        2313213,
+        2313214,
+        2313215,
+        2313216,
+        2313217
+      ],
+      "bbox_mm": [
+        [
+          -22.276094436645508,
+          64.02510070800781,
+          -12.125662803649902
+        ],
+        [
+          -21.366308212280273,
+          65.15753173828125,
+          -10.323321342468262
+        ]
+      ],
+      "exclude_from_measurements": true
+    }
+  ],
+  "excluded_regions": [
+    {
+      "id": "R1_buffer",
+      "center_mm": [
+        -21.784461975097656,
+        64.64154624938965,
+        -11.22180461883545
+      ],
+      "radius_mm": 2,
+      "note": "conservative screening radius, not measured extent"
+    },
+    {
+      "id": "R2",
+      "reason": "unconfirmed separate shell",
+      "component_vertex_count": 4304,
+      "component_face_count": 8628,
+      "bbox_mm": [
+        [
+          19.148290634155273,
+          1.4273011684417725,
+          18.43025779724121
+        ],
+        [
+          27.351024627685547,
+          23.37926483154297,
+          19.1109619140625
+        ]
+      ],
+      "exclude_from_measurements": true
+    }
+  ],
+  "previous_reconstruction": "unknown locations; do not treat uncertain surfaces as measured"
+}

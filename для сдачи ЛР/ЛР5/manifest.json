@@ -1,0 +1,177 @@
+{
+  "source_commit": "b4f1a80094ca2f1346dedbe2f15e7ec9b104fad5",
+  "lab": 5,
+  "files": 28,
+  "images": 8,
+  "models": 2,
+  "source_files": [
+    {
+      "path": "md_assets/ЛР5_Воротилов_Метелкин/media/image2.png",
+      "source": "md_assets/ЛР5_Воротилов_Метелкин/media/image2.png",
+      "source_blob": "93557840a6d7e8cae2fb074fba326b599f29d3cc",
+      "copy": "identical blob"
+    },
+    {
+      "path": "md_assets/ЛР5_Воротилов_Метелкин/media/image3.jpg",
+      "source": "md_assets/ЛР5_Воротилов_Метелкин/media/image3.jpg",
+      "source_blob": "0dd358138aa860126464df5cfa5750661cf2ae2a",
+      "copy": "identical blob"
+    },
+    {
+      "path": "md_assets/ЛР5_Воротилов_Метелкин/media/image4.jpg",
+      "source": "md_assets/ЛР5_Воротилов_Метелкин/media/image4.jpg",
+      "source_blob": "3c2d143f9363a5f175e827dfca9f4f9c7c9f34d3",
+      "copy": "identical blob"
+    },
+    {
+      "path": "md_assets/МУ_лабораторная_5/media/01068c0996c663e98a82bb058d79ad33ba3cdee4.png",
+      "source": "md_assets/МУ_лабораторная_5/media/01068c0996c663e98a82bb058d79ad33ba3cdee4.png",
+      "source_blob": "875d7de7c7896128888f2bbf21e6b5afbbaad2d1",
+      "copy": "identical blob"
+    },
+    {
+      "path": "md_assets/МУ_лабораторная_5/media/726e720588d86a2b535cd154e873bd9d4c7752a2.png",
+      "source": "md_assets/МУ_лабораторная_5/media/726e720588d86a2b535cd154e873bd9d4c7752a2.png",
+      "source_blob": "9f60623b18a539f165213efadd0fa41d86868d7c",
+      "copy": "identical blob"
+    },
+    {
+      "path": "md_assets/МУ_лабораторная_5/media/a0d4ff5a5e8d4ca14c12672f77a73e4f0c7054c2.png",
+      "source": "md_assets/МУ_лабораторная_5/media/a0d4ff5a5e8d4ca14c12672f77a73e4f0c7054c2.png",
+      "source_blob": "cbe78a7d0fa9c3580d917337994d6c15a926a6fe",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/lr3_visual_comparison/README.md",
+      "source": "photogrammetry/lr3_visual_comparison/README.md",
+      "source_blob": "b7cfb696dd5d3cbe82eaf362f1852a15c3200830",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/lr3_visual_comparison/comparison_metrics.json",
+      "source": "photogrammetry/lr3_visual_comparison/comparison_metrics.json",
+      "source_blob": "bf2189b6ae18e40a41161c209b2715263b279dbe",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/lr3_visual_comparison/model_2_overview.png",
+      "source": "photogrammetry/lr3_visual_comparison/model_2_overview.png",
+      "source_blob": "011a8b0089855611ba07e20000fb1758534bf39a",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/lr3_visual_comparison/model_3_overview.png",
+      "source": "photogrammetry/lr3_visual_comparison/model_3_overview.png",
+      "source_blob": "807160dbd88da795d4348c4faec5df2fa15243ee",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/Анализ_SfM_трёх_моделей.md",
+      "source": "photogrammetry/Анализ_SfM_трёх_моделей.md",
+      "source_blob": "6149761657bc2c88139cfa7ec5d35ba93f6e1cfb",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/final/reconstructed_regions.json",
+      "source": "scan/final/reconstructed_regions.json",
+      "source_blob": "8e22d6a41377b6d65184185179c91b95a2ce8ae6",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/final/scan_final.ply",
+      "source": "scan/final/scan_final.ply",
+      "source_blob": "389201dec854bdfd86feaaadccb414d3efa8e761",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/final/scan_final.stl",
+      "source": "scan/final/scan_final.stl",
+      "source_blob": "bdec799b56af4ad2c5e2e4f5c1a73e741d61a9cc",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/dimensions_followup.json",
+      "source": "scan/lr4/dimensions_followup.json",
+      "source_blob": "8ea9ae9e86a12dcbf47f7e4efceb8e471d2b36ed",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/final_series_recomputed.json",
+      "source": "scan/lr4/final_series_recomputed.json",
+      "source_blob": "011a50827d2c361db92361c19ba7f7f407d7c5d8",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/linear_series.json",
+      "source": "scan/lr4/linear_series.json",
+      "source_blob": "fdee36ef12e64584bd83fd42b553e39e1696b559",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/protocol_A.md",
+      "source": "scan/lr4/protocol_A.md",
+      "source_blob": "7e36634e3b609e7c87557dbba33082105392ae39",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/section_bands.npz",
+      "source": "scan/lr4/section_bands.npz",
+      "source_blob": "b104e1166c27a08989188b40c9b4a325df83f1ee",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/section_bands_manifest.json",
+      "source": "scan/lr4/section_bands_manifest.json",
+      "source_blob": "db779394f52df73bf774b254d7fae3f4fd295779",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/sections.npz",
+      "source": "scan/lr4/sections.npz",
+      "source_blob": "297bae869b0d90fac35abb6c2cbb019ee81db1e5",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr5/INPUTS.md",
+      "source": "scan/lr5/INPUTS.md",
+      "source_blob": "74ff3a45c06fdd1610aafb4a084ccad231899c03",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr5/budget_sensitivity_AB.json",
+      "source": "scan/lr5/budget_sensitivity_AB.json",
+      "source_blob": "aed10847f77b9deb9d74042abbb44002114d517a",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr5/input_manifest.json",
+      "source": "scan/lr5/input_manifest.json",
+      "source_blob": "71588f121c3b1e3baf4db3eabbad7467b5f93c55",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr5/scale_sensitivity_D1.json",
+      "source": "scan/lr5/scale_sensitivity_D1.json",
+      "source_blob": "8e88b933c442267515ddaac07c2bfe22bb1aa483",
+      "copy": "identical blob"
+    },
+    {
+      "path": "tables/lr4_nominals_v14.md",
+      "source": "tables/lr4_nominals_v14.md",
+      "source_blob": "67c4946246d14364795629c07e51b0a2a8996a2c",
+      "copy": "identical blob"
+    },
+    {
+      "path": "ЛР5_Воротилов_Метелкин.md",
+      "source": "ЛР5_Воротилов_Метелкин.md",
+      "source_blob": "14c01b74bc0e40028577f73e01158a26be7e649a",
+      "copy": "Markdown links adjusted"
+    },
+    {
+      "path": "МУ_лабораторная_5.md",
+      "source": "МУ_лабораторная_5.md",
+      "source_blob": "32d8f55100b8696cc1b79799082c9fedccc26a93",
+      "copy": "identical blob"
+    }
+  ]
+}

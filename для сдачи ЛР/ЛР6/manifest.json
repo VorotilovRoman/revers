@@ -1,0 +1,417 @@
+{
+  "source_commit": "b4f1a80094ca2f1346dedbe2f15e7ec9b104fad5",
+  "lab": 6,
+  "files": 68,
+  "images": 18,
+  "models": 20,
+  "source_files": [
+    {
+      "path": "audit/LR6_v55_central_stack.md",
+      "source": "audit/LR6_v55_central_stack.md",
+      "source_blob": "89a9961a5aa2d109f5578a0c2974654263615e62",
+      "copy": "identical blob"
+    },
+    {
+      "path": "audit/LR6_v55_final_acceptance.md",
+      "source": "audit/LR6_v55_final_acceptance.md",
+      "source_blob": "e14cfba6c7c6fd19f482d8fd943192e034ca6ec0",
+      "copy": "identical blob"
+    },
+    {
+      "path": "audit/LR6_v55_full_regression.md",
+      "source": "audit/LR6_v55_full_regression.md",
+      "source_blob": "644370cd186291bb3c423c65b969e41aa8ca4c3d",
+      "copy": "identical blob"
+    },
+    {
+      "path": "audit/LR6_v55_native_acceptance.md",
+      "source": "audit/LR6_v55_native_acceptance.md",
+      "source_blob": "fe419fd35409ccf9a5a1d5179c905a763bd11e82",
+      "copy": "identical blob"
+    },
+    {
+      "path": "audit/LR6_v55_reopen_interference.md",
+      "source": "audit/LR6_v55_reopen_interference.md",
+      "source_blob": "209cf7051689c48fc1b351b34f9d0b03da0509a3",
+      "copy": "identical blob"
+    },
+    {
+      "path": "audit/LR6_v55_scan_comparison.md",
+      "source": "audit/LR6_v55_scan_comparison.md",
+      "source_blob": "37e5cd6f16423b21903267e6a9ecd97e69467df7",
+      "copy": "identical blob"
+    },
+    {
+      "path": "md_assets/ЛР6_Воротилов_Метелкин/media/image2.png",
+      "source": "md_assets/ЛР6_Воротилов_Метелкин/media/image2.png",
+      "source_blob": "93557840a6d7e8cae2fb074fba326b599f29d3cc",
+      "copy": "identical blob"
+    },
+    {
+      "path": "md_assets/МУ_лабораторная_6/media/82ded0583f06cc7cfceb661fa28e1f33e049362e.png",
+      "source": "md_assets/МУ_лабораторная_6/media/82ded0583f06cc7cfceb661fa28e1f33e049362e.png",
+      "source_blob": "9d1cc0f8d5702612e396a22253bf79022cafa330",
+      "copy": "identical blob"
+    },
+    {
+      "path": "md_assets/МУ_лабораторная_6/media/88cdd676f98e1f6fc585c9c9b7af5a10643e8c7b.png",
+      "source": "md_assets/МУ_лабораторная_6/media/88cdd676f98e1f6fc585c9c9b7af5a10643e8c7b.png",
+      "source_blob": "e7ac8795289c2f6b82e34d7bd4acf4bbb8342fc1",
+      "copy": "identical blob"
+    },
+    {
+      "path": "md_assets/МУ_лабораторная_6/media/d5c42cffe655c1c21e69ec7f7149d7437a1e6a69.png",
+      "source": "md_assets/МУ_лабораторная_6/media/d5c42cffe655c1c21e69ec7f7149d7437a1e6a69.png",
+      "source_blob": "0b7dd0557040e80a34f2372c2104c2e86ec9a594",
+      "copy": "identical blob"
+    },
+    {
+      "path": "md_assets/МУ_лабораторная_6/media/d81f01d4e376be61eef138c4f9bb1384256b9e9e.png",
+      "source": "md_assets/МУ_лабораторная_6/media/d81f01d4e376be61eef138c4f9bb1384256b9e9e.png",
+      "source_blob": "04a8ec4fd8b271ed598d01bc30d8b4b453aab2fb",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/alignment_v2/summary_metrics.json",
+      "source": "scan/alignment_v2/summary_metrics.json",
+      "source_blob": "6a5880e1257304b1eab6b831296a4057b50d3381",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/final/reconstructed_regions.json",
+      "source": "scan/final/reconstructed_regions.json",
+      "source_blob": "8e22d6a41377b6d65184185179c91b95a2ce8ae6",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/final/scan_final.ply",
+      "source": "scan/final/scan_final.ply",
+      "source_blob": "389201dec854bdfd86feaaadccb414d3efa8e761",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/final/scan_final.stl",
+      "source": "scan/final/scan_final.stl",
+      "source_blob": "bdec799b56af4ad2c5e2e4f5c1a73e741d61a9cc",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/section_bands.npz",
+      "source": "scan/lr4/section_bands.npz",
+      "source_blob": "b104e1166c27a08989188b40c9b4a325df83f1ee",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/section_bands_manifest.json",
+      "source": "scan/lr4/section_bands_manifest.json",
+      "source_blob": "db779394f52df73bf774b254d7fae3f4fd295779",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr4/sections.npz",
+      "source": "scan/lr4/sections.npz",
+      "source_blob": "297bae869b0d90fac35abb6c2cbb019ee81db1e5",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr6/central_stack_v55.json",
+      "source": "scan/lr6/central_stack_v55.json",
+      "source_blob": "e35c5d384ee3aaebaca862bcdd7345e4406784bd",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr6/central_stack_v55_overlay.svg",
+      "source": "scan/lr6/central_stack_v55_overlay.svg",
+      "source_blob": "0594f7e6067630b26f4c38e92e53bcecb957bf54",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr6/mount_profile_check.json",
+      "source": "scan/lr6/mount_profile_check.json",
+      "source_blob": "c61ebf3f1f01eaff74200b79f9fb572129ae8d1a",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr6/v55_native/autocad_accept.log",
+      "source": "scan/lr6/v55_native/autocad_accept.log",
+      "source_blob": "f7b364bf4e26704c3d15945643923fef5bdfd51b",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr6/v55_native/autocad_case5.log.txt",
+      "source": "scan/lr6/v55_native/autocad_case5.log.txt",
+      "source_blob": "41e3d0c50fad41e6c6089077d2736447d2b58f54",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr6/v55_native/cad_v55_fixed.stl",
+      "source": "scan/lr6/v55_native/cad_v55_fixed.stl",
+      "source_blob": "0544b5ae492f5905ac335b55a5c5a1866aeeffad",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr6/v55_native/central_fastener_photo.png",
+      "source": "scan/lr6/v55_native/central_fastener_photo.png",
+      "source_blob": "cbd92d3acb34ad1dbd20ae77ab2bd4c07079b6f7",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr6/v55_native/comparison_v55.json",
+      "source": "scan/lr6/v55_native/comparison_v55.json",
+      "source_blob": "cc31d8637f2d00525098889ea4b4afe8eed34191",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr6/v55_native/deviation_maps/cad_to_scan.ply",
+      "source": "scan/lr6/v55_native/deviation_maps/cad_to_scan.ply",
+      "source_blob": "22e86538fac2bb2a0c709c1a2bef0d055d125e1a",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr6/v55_native/deviation_maps/cad_to_scan.png",
+      "source": "scan/lr6/v55_native/deviation_maps/cad_to_scan.png",
+      "source_blob": "851a122180965f699a2e20db6a43d72473877e61",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr6/v55_native/deviation_maps/cad_to_scan_samples.npz",
+      "source": "scan/lr6/v55_native/deviation_maps/cad_to_scan_samples.npz",
+      "source_blob": "d6b49191f07731b7b42826571823485fda17e34a",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr6/v55_native/deviation_maps/local_deviations.json",
+      "source": "scan/lr6/v55_native/deviation_maps/local_deviations.json",
+      "source_blob": "fea54e91d9723037f2813599415afb074a891ae7",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr6/v55_native/deviation_maps/scan_to_cad.ply",
+      "source": "scan/lr6/v55_native/deviation_maps/scan_to_cad.ply",
+      "source_blob": "a78912eff24c3d1623fe59cc30f43506d96b4beb",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr6/v55_native/deviation_maps/scan_to_cad.png",
+      "source": "scan/lr6/v55_native/deviation_maps/scan_to_cad.png",
+      "source_blob": "b2c7d091d9265f04c2a639beb4534bd2d00baf52",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr6/v55_native/deviation_maps/scan_to_cad_samples.npz",
+      "source": "scan/lr6/v55_native/deviation_maps/scan_to_cad_samples.npz",
+      "source_blob": "9972b527a17b328695a721d49c8ba3cecf464821",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr6/v55_native/v55_assembly_isometric.png",
+      "source": "scan/lr6/v55_native/v55_assembly_isometric.png",
+      "source_blob": "a7172d3ba7f7635cf89d0614020a8c46066c7e4e",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr6/v55_native/v55_assembly_side.png",
+      "source": "scan/lr6/v55_native/v55_assembly_side.png",
+      "source_blob": "9804a67170b374b9236591decde92ab2ce6a8fd4",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr6/v55_native/v55_bottom_fasteners.png",
+      "source": "scan/lr6/v55_native/v55_bottom_fasteners.png",
+      "source_blob": "085dc024787db229bc3cf224a82e58b2f44e8246",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/lr6/v55_native/v55_view_xy.png",
+      "source": "scan/lr6/v55_native/v55_view_xy.png",
+      "source_blob": "97d500e441bedc7ae7f77dae4b9179d754c626a4",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scripts/lr6_compare_3d.py",
+      "source": "scripts/lr6_compare_3d.py",
+      "source_blob": "55ecddb3b0faba7ee722891bfda82793a175c19b",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scripts/lr6_extract_sections.py",
+      "source": "scripts/lr6_extract_sections.py",
+      "source_blob": "6c77e34505cf862df99073dd1e851575cd557261",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scripts/lr6_restore_v55_stl.py",
+      "source": "scripts/lr6_restore_v55_stl.py",
+      "source_blob": "708240b11b178c91bbde1d6be21fb3ae80f4f836",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scripts/lr6_v55_deviation_maps.py",
+      "source": "scripts/lr6_v55_deviation_maps.py",
+      "source_blob": "f0b59778a43533dcbe4bdc42efc60fa3e1837109",
+      "copy": "identical blob"
+    },
+    {
+      "path": "tables/lr4_nominals_v14.md",
+      "source": "tables/lr4_nominals_v14.md",
+      "source_blob": "67c4946246d14364795629c07e51b0a2a8996a2c",
+      "copy": "identical blob"
+    },
+    {
+      "path": "tables/lr4_nominals_v20.md",
+      "source": "tables/lr4_nominals_v20.md",
+      "source_blob": "0502ac24979e2182ba0149683d7dded895da7911",
+      "copy": "identical blob"
+    },
+    {
+      "path": "ЛР6_Воротилов_Метелкин.md",
+      "source": "ЛР6_Воротилов_Метелкин.md",
+      "source_blob": "36c4fedc8abbd9f332d407a1dfe804a9da89c037",
+      "copy": "Markdown links adjusted"
+    },
+    {
+      "path": "model/00_Модель_захвата/Zahvat_Parametric_V5_5_candidate.lsp",
+      "source": "ЛР6_Сдача_Воротилов_Метелкин_AutoCAD/00_Модель_захвата/Zahvat_Parametric_V5_5_candidate.lsp",
+      "source_blob": "abf71745d6cc6519b69be988fdc2282d3d7a739a",
+      "copy": "identical blob"
+    },
+    {
+      "path": "model/00_Модель_захвата/Zahvat_Parametric_V5_5_test.dwg",
+      "source": "ЛР6_Сдача_Воротилов_Метелкин_AutoCAD/00_Модель_захвата/Zahvat_Parametric_V5_5_test.dwg",
+      "source_blob": "f97a6694bf0a8f1895613c80fc44c58ddc2ef880",
+      "copy": "identical blob"
+    },
+    {
+      "path": "model/00_Модель_захвата/Zahvat_Sketch_Parametric.dwg",
+      "source": "ЛР6_Сдача_Воротилов_Метелкин_AutoCAD/00_Модель_захвата/Zahvat_Sketch_Parametric.dwg",
+      "source_blob": "8294352670c9c29f7dcf8d1bfb543ef7d970fa87",
+      "copy": "identical blob"
+    },
+    {
+      "path": "model/01_Планка/LR6_plank.lsp",
+      "source": "ЛР6_Сдача_Воротилов_Метелкин_AutoCAD/01_Планка/LR6_plank.lsp",
+      "source_blob": "c4e2222ffd1ad7e401076f9ac13df9e080c9f10c",
+      "copy": "identical blob"
+    },
+    {
+      "path": "model/01_Планка/LR6_plank_centered.lsp",
+      "source": "ЛР6_Сдача_Воротилов_Метелкин_AutoCAD/01_Планка/LR6_plank_centered.lsp",
+      "source_blob": "2e76161f525b8068b2b88ea2a5bcb5ea8b5ddd33",
+      "copy": "identical blob"
+    },
+    {
+      "path": "model/01_Планка/Plank_L120_B30_AutoCAD.dwg",
+      "source": "ЛР6_Сдача_Воротилов_Метелкин_AutoCAD/01_Планка/Plank_L120_B30_AutoCAD.dwg",
+      "source_blob": "2eccfa32924f32990f778b228dfc6ec16be5af8a",
+      "copy": "identical blob"
+    },
+    {
+      "path": "model/01_Планка/Plank_L80_B20_AutoCAD.dwg",
+      "source": "ЛР6_Сдача_Воротилов_Метелкин_AutoCAD/01_Планка/Plank_L80_B20_AutoCAD.dwg",
+      "source_blob": "1769cc7e74748886b0524d3cde4a4c9a1c93226a",
+      "copy": "identical blob"
+    },
+    {
+      "path": "model/02_КД-01/KD-01_AutoCAD.dwg",
+      "source": "ЛР6_Сдача_Воротилов_Метелкин_AutoCAD/02_КД-01/KD-01_AutoCAD.dwg",
+      "source_blob": "ada13042a4f6a0322ccdfca977b5078a6308db8e",
+      "copy": "identical blob"
+    },
+    {
+      "path": "model/03_Сборка/KD-01_assembly_verified.dwg",
+      "source": "ЛР6_Сдача_Воротилов_Метелкин_AutoCAD/03_Сборка/KD-01_assembly_verified.dwg",
+      "source_blob": "6623f2d753e2ea2b7aeef59e4c31a6dcb696dbd9",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/sections/Воротилов/Section_Ym5_AutoCAD.dwg",
+      "source": "ЛР6_Сдача_Воротилов_Метелкин_AutoCAD/04_Сечения/Воротилов/Section_Ym5_AutoCAD.dwg",
+      "source_blob": "21d3e3f209f21e4ebe735273ec7da3c78e079994",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/sections/Воротилов/V2_Y-5.dxf",
+      "source": "ЛР6_Сдача_Воротилов_Метелкин_AutoCAD/04_Сечения/Воротилов/V2_Y-5.dxf",
+      "source_blob": "43b31ac03dacce1d90627b7db700868ea1c83be4",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/sections/Воротилов/V2_Y-5.png",
+      "source": "ЛР6_Сдача_Воротилов_Метелкин_AutoCAD/04_Сечения/Воротилов/V2_Y-5.png",
+      "source_blob": "e62cdef64c6877248fd13384738672f25a5f12de",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/sections/Дополнительные_сечения_V2/V2_X0.dxf",
+      "source": "ЛР6_Сдача_Воротилов_Метелкин_AutoCAD/04_Сечения/Дополнительные_сечения_V2/V2_X0.dxf",
+      "source_blob": "82208a5bb1eb632bb2a51330a93d4faac63c1a35",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/sections/Дополнительные_сечения_V2/V2_X0.png",
+      "source": "ЛР6_Сдача_Воротилов_Метелкин_AutoCAD/04_Сечения/Дополнительные_сечения_V2/V2_X0.png",
+      "source_blob": "527b33822fcdd4fb21aa9a60839e427a200e36d1",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/sections/Дополнительные_сечения_V2/V2_Y0.dxf",
+      "source": "ЛР6_Сдача_Воротилов_Метелкин_AutoCAD/04_Сечения/Дополнительные_сечения_V2/V2_Y0.dxf",
+      "source_blob": "992296cf1b832fd1e630e06e07f1915296e56340",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/sections/Дополнительные_сечения_V2/V2_Y0.png",
+      "source": "ЛР6_Сдача_Воротилов_Метелкин_AutoCAD/04_Сечения/Дополнительные_сечения_V2/V2_Y0.png",
+      "source_blob": "77607a47cdfd24108eb8fb6ad2d35486abfc6ebe",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/sections/Дополнительные_сечения_V2/V2_Z0.dxf",
+      "source": "ЛР6_Сдача_Воротилов_Метелкин_AutoCAD/04_Сечения/Дополнительные_сечения_V2/V2_Z0.dxf",
+      "source_blob": "9e3636ec6752fb5a78b48a87eb37947dfd9c95d1",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/sections/Дополнительные_сечения_V2/V2_Z0.png",
+      "source": "ЛР6_Сдача_Воротилов_Метелкин_AutoCAD/04_Сечения/Дополнительные_сечения_V2/V2_Z0.png",
+      "source_blob": "a2c8b71b13977d1e7a576bad2c396874d1caae06",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/sections/Метелкин/Section_Y0_AutoCAD.dwg",
+      "source": "ЛР6_Сдача_Воротилов_Метелкин_AutoCAD/04_Сечения/Метелкин/Section_Y0_AutoCAD.dwg",
+      "source_blob": "77ccd9c8cbc302e7256cedaf9d4ba5bf687c6679",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/sections/Метелкин/V2_Y0.dxf",
+      "source": "ЛР6_Сдача_Воротилов_Метелкин_AutoCAD/04_Сечения/Метелкин/V2_Y0.dxf",
+      "source_blob": "e454c5ce1aa6f0eed0280bbb5b38d2a7eefe525a",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/sections/Метелкин/V2_Y0.png",
+      "source": "ЛР6_Сдача_Воротилов_Метелкин_AutoCAD/04_Сечения/Метелкин/V2_Y0.png",
+      "source_blob": "9f07fad48dbfa496e7d9d29da6b297cfcb483afa",
+      "copy": "identical blob"
+    },
+    {
+      "path": "export/STEP/KD-01_OCCT_same_drawing.step",
+      "source": "ЛР6_Сдача_Воротилов_Метелкин_AutoCAD/05_Экспорт/STEP/KD-01_OCCT_same_drawing.step",
+      "source_blob": "c7423a8e5fbcfe7a02d0f59c439d793deb1ff539",
+      "copy": "identical blob"
+    },
+    {
+      "path": "export/STL/KD-01_AutoCAD.stl",
+      "source": "ЛР6_Сдача_Воротилов_Метелкин_AutoCAD/05_Экспорт/STL/KD-01_AutoCAD.stl",
+      "source_blob": "ddd65ce656d944e70e9b7381bab8ad6d092c5d10",
+      "copy": "identical blob"
+    },
+    {
+      "path": "МУ_лабораторная_6.md",
+      "source": "МУ_лабораторная_6.md",
+      "source_blob": "41730bebac19a1bb91ab377c19e0a4ff7e6e9736",
+      "copy": "identical blob"
+    }
+  ]
+}

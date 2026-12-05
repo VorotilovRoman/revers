@@ -1,0 +1,20 @@
+{
+    "nodeName": "StructureFromMotion_1",
+    "nodeType": "StructureFromMotion",
+    "packageName": "aliceVision",
+    "packageVersion": null,
+    "mrNodeType": "COMMANDLINE",
+    "sessionUid": "023c5f0d-e798-11f1-a8cd-28a06ba4827d",
+    "submitterSessionUid": "023c5f0d-e798-11f1-a8cd-28a06ba4827d",
+    "execMode": "LOCAL",
+    "status": "SUCCESS",
+    "graph": "",
+    "commandLine": "aliceVision_incrementalSfM  --input \"C:/Users/prodis/Videos/test_photogram/test_video_new/MeshroomCache/CameraInit/cf5bc7fd64e4a3b70c17d960f501c893a1f4a7c1/cameraInit.sfm\" --featuresFolders \"C:/Users/prodis/Videos/test_photogram/test_video_new/MeshroomCache/FeatureExtraction/b8229140a9e6139d91ca35b9353e2913fe0c1a4e\" --matchesFolders \"C:/Users/prodis/Videos/test_photogram/test_video_new/MeshroomCache/FeatureMatching/07db09fc68d257531b32f8270a7e3d1ab64ea7c0\" --describerTypes \"dspsift\" --localizerEstimator \"acransac\" --observationConstraint \"Scale\" --localizerEstimatorMaxIterations 50000 --localizerEstimatorError 0.0 --lockScenePreviouslyReconstructed False --useLocalBA True --localBAGraphDistance 1 --nbFirstUnstableCameras 30 --maxImagesPerGroup 30 --bundleAdjustmentMaxOutliers 50 --maxNumberOfMatches 0 --minNumberOfMatches 0 --minInputTrackLength 2 --minNumberOfObservationsForTriangulation 2 --minAngleForTriangulation 3.0 --minAngleForLandmark 2.0 --maxReprojectionError 4.0 --minAngleInitialPair 5.0 --maxAngleInitialPair 40.0 --useOnlyMatchesFromInputFolder False --useRigConstraint True --rigMinNbCamerasForCalibration 20 --lockAllIntrinsics False --minNbCamerasToRefinePrincipalPoint 3 --filterTrackForks False --computeStructureColor True --useAutoTransform True --initialPairA \"\" --initialPairB \"\" --interFileExtension \".abc\" --logIntermediateSteps False --verboseLevel \"info\" --output \"C:/Users/prodis/Videos/test_photogram/test_video_new/MeshroomCache/StructureFromMotion/fc48b706f223541cfea646812fdc4c1060a83e33/sfm.abc\" --outputViewsAndPoses \"C:/Users/prodis/Videos/test_photogram/test_video_new/MeshroomCache/StructureFromMotion/fc48b706f223541cfea646812fdc4c1060a83e33/cameras.sfm\" --extraInfoFolder \"C:/Users/prodis/Videos/test_photogram/test_video_new/MeshroomCache/StructureFromMotion/fc48b706f223541cfea646812fdc4c1060a83e33\"",
+    "env": "",
+    "startDateTime": "2026-11-24 03:26:31.507273",
+    "endDateTime": "2026-11-24 03:30:07.456930",
+    "elapsedTime": 215.94965648651123,
+    "hostname": "DESKTOP-DI0DJU1",
+    "returnCode": 0,
+    "elapsedTimeStr": "0:03:35.949656"
+}

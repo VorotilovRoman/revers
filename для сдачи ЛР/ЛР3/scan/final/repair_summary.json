@@ -1,0 +1,132 @@
+{
+  "source_sha256": "4ce77e8e14b95d714e61b69458e54d3ac16827b0d3481d09052f22415ff3f0d0",
+  "before": {
+    "vertices": 1157607,
+    "faces": 2315328,
+    "boundary_edges": 4,
+    "nonmanifold_edges": 0,
+    "components": 2
+  },
+  "after": {
+    "vertices": 1157602,
+    "faces": 2315320,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "inconsistent_regular_edges": 0,
+    "components": 2,
+    "component_vertex_counts": [
+      1153298,
+      4304
+    ],
+    "component_face_counts": [
+      2306692,
+      8628
+    ]
+  },
+  "removed_faces": [
+    193846,
+    193847,
+    880739,
+    1464247,
+    1464250,
+    1861400,
+    2313212,
+    2313213,
+    2313214,
+    2313215,
+    2313216,
+    2313217
+  ],
+  "removed_unused_vertices": [
+    457137,
+    471077,
+    471078,
+    484417,
+    485182
+  ],
+  "boundary_vertex_indices": [
+    443311,
+    457155,
+    481336,
+    484419,
+    471076,
+    468028
+  ],
+  "new_faces_source_indices": [
+    [
+      457155,
+      481336,
+      484419
+    ],
+    [
+      457155,
+      484419,
+      471076
+    ],
+    [
+      457155,
+      471076,
+      468028
+    ],
+    [
+      443311,
+      457155,
+      468028
+    ]
+  ],
+  "new_face_indices_final": [
+    2315316,
+    2315317,
+    2315318,
+    2315319
+  ],
+  "triangulation_candidates_tested": 14,
+  "selected_min_triangle_quality": 0.22939508218097832,
+  "patch_area_mm2": 1.3526570796966553,
+  "old_region_area_mm2": 1.486482474710606,
+  "old_to_patch_sample_mm": {
+    "n": 1092,
+    "median": 0.009983901876379122,
+    "p95": 0.029088016495163217,
+    "max": 0.03822371952063675
+  },
+  "patch_to_old_sample_mm": {
+    "n": 364,
+    "median": 0.01067505424151645,
+    "p95": 0.031354419559913076,
+    "max": 0.0793156506596086
+  },
+  "local_postcheck": {
+    "faces": 31,
+    "pairs": 465,
+    "intersections": 0,
+    "patch_vertex_links_closed": 6
+  },
+  "small_shell": {
+    "vertices": 4304,
+    "faces": 8628,
+    "inside_main_vertices": 4304,
+    "decision": "retain and exclude from measurement; physical identity unresolved"
+  },
+  "retained_coordinates_unchanged": true,
+  "retained_face_geometry_unchanged": true,
+  "output_sha256": {
+    "scan_final.ply": "d9aa6828572b38cb9022b3f6dc0e5f7bda7f25e2b54465e0c25310e04f7fba51",
+    "scan_final.stl": "fc49d1a0ce79d13fd397a141a9cee029b61911833edb6e65f3ef0fd5d40d7cdd"
+  },
+  "output_sizes_bytes": {
+    "scan_final.ply": 57881866,
+    "scan_final.stl": 115766084
+  },
+  "limitations": [
+    "No global self-intersection or full vertex-manifold certification",
+    "Previous CrealityScan patches not localized",
+    "No proof of physical identity of inner shell"
+  ],
+  "publication": {
+    "commit": "dabfaee9edd29c548a7223bcc8f449664f59b7e5",
+    "archive_regular_files_sha1_match": 7,
+    "lfs_pointer_oid_size_match": 2,
+    "remote_lfs_payload_redownloaded": false
+  }
+}

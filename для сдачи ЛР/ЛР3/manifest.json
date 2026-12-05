@@ -1,0 +1,1185 @@
+{
+  "source_commit": "b4f1a80094ca2f1346dedbe2f15e7ec9b104fad5",
+  "lab": 3,
+  "files": 196,
+  "images": 59,
+  "models": 36,
+  "source_files": [
+    {
+      "path": "3d_screenshots/meshlab/01_photogrammetry_mesh_view_a.jpg",
+      "source": "3d_screenshots/meshlab/01_photogrammetry_mesh_view_a.jpg",
+      "source_blob": "447b4eae30459b3b8fe661ea7acfa41a9ada8cca",
+      "copy": "identical blob"
+    },
+    {
+      "path": "3d_screenshots/meshlab/02_photogrammetry_mesh_view_b.jpg",
+      "source": "3d_screenshots/meshlab/02_photogrammetry_mesh_view_b.jpg",
+      "source_blob": "452841f806271917849087c4f23925366b6ab11c",
+      "copy": "identical blob"
+    },
+    {
+      "path": "3d_screenshots/meshlab/03_original_mesh_view.jpg",
+      "source": "3d_screenshots/meshlab/03_original_mesh_view.jpg",
+      "source_blob": "8e4411388d2733361eb6d7da692c88fb12645512",
+      "copy": "identical blob"
+    },
+    {
+      "path": "3d_screenshots/meshlab/04_processed_mesh_view.jpg",
+      "source": "3d_screenshots/meshlab/04_processed_mesh_view.jpg",
+      "source_blob": "1452a2940b19d6771ccd9dfd2ceeaca0be066c66",
+      "copy": "identical blob"
+    },
+    {
+      "path": "3d_screenshots/meshlab/05_filter_and_mesh_view.jpg",
+      "source": "3d_screenshots/meshlab/05_filter_and_mesh_view.jpg",
+      "source_blob": "6a5807ab009a294c714c131f76eb6e31d250079c",
+      "copy": "identical blob"
+    },
+    {
+      "path": "audit/LR1-3_report_completeness.md",
+      "source": "audit/LR1-3_report_completeness.md",
+      "source_blob": "ae0ad62535b28e0701d02f533a3c3bc4d2d4f285",
+      "copy": "identical blob"
+    },
+    {
+      "path": "audit/LR1-3_teacher_agreement.md",
+      "source": "audit/LR1-3_teacher_agreement.md",
+      "source_blob": "246921ae80d4b5dffc304dbc9be2ae54f6ff45c6",
+      "copy": "identical blob"
+    },
+    {
+      "path": "lr3_smooth_decimate.py",
+      "source": "lr3_smooth_decimate.py",
+      "source_blob": "74d5f6c27652da8a8d9269c6c58bbb8fe28ecf13",
+      "copy": "identical blob"
+    },
+    {
+      "path": "md_assets/ЛР5_Воротилов_Метелкин/media/image2.png",
+      "source": "md_assets/ЛР5_Воротилов_Метелкин/media/image2.png",
+      "source_blob": "93557840a6d7e8cae2fb074fba326b599f29d3cc",
+      "copy": "identical blob"
+    },
+    {
+      "path": "md_assets/МУ_лабораторная_3/media/0f7763da75d0fca333a10bb2f43fa1a66287aa8b.png",
+      "source": "md_assets/МУ_лабораторная_3/media/0f7763da75d0fca333a10bb2f43fa1a66287aa8b.png",
+      "source_blob": "18f02317aecf26421abb748d992291e96226c0c5",
+      "copy": "identical blob"
+    },
+    {
+      "path": "md_assets/МУ_лабораторная_3/media/ff6781a6e10ea7a9ad93c61cdb825eeb71105f98.png",
+      "source": "md_assets/МУ_лабораторная_3/media/ff6781a6e10ea7a9ad93c61cdb825eeb71105f98.png",
+      "source_blob": "f7d02eb67c4ce5a372ce8a9ebaf92d0bf0ba8b5f",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/lr3_visual_comparison/README.md",
+      "source": "photogrammetry/lr3_visual_comparison/README.md",
+      "source_blob": "b7cfb696dd5d3cbe82eaf362f1852a15c3200830",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/lr3_visual_comparison/comparison_metrics.json",
+      "source": "photogrammetry/lr3_visual_comparison/comparison_metrics.json",
+      "source_blob": "bf2189b6ae18e40a41161c209b2715263b279dbe",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/lr3_visual_comparison/model_2_lower.png",
+      "source": "photogrammetry/lr3_visual_comparison/model_2_lower.png",
+      "source_blob": "a01412bfbdaf87301aaf54c339cf5538e17b0e75",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/lr3_visual_comparison/model_2_overview.png",
+      "source": "photogrammetry/lr3_visual_comparison/model_2_overview.png",
+      "source_blob": "011a8b0089855611ba07e20000fb1758534bf39a",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/lr3_visual_comparison/model_2_upper.png",
+      "source": "photogrammetry/lr3_visual_comparison/model_2_upper.png",
+      "source_blob": "103fdaeeb15f08b0a43014aa5164a48c71de47ce",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/lr3_visual_comparison/model_2_wire.png",
+      "source": "photogrammetry/lr3_visual_comparison/model_2_wire.png",
+      "source_blob": "15e252a1af3d8995d7b3f3ab7a5b01d4f5389894",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/lr3_visual_comparison/model_3_lower.png",
+      "source": "photogrammetry/lr3_visual_comparison/model_3_lower.png",
+      "source_blob": "c2ecb240dfc2148d2d506e9de02577cd50f1e6c7",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/lr3_visual_comparison/model_3_overview.png",
+      "source": "photogrammetry/lr3_visual_comparison/model_3_overview.png",
+      "source_blob": "807160dbd88da795d4348c4faec5df2fa15243ee",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/lr3_visual_comparison/model_3_upper.png",
+      "source": "photogrammetry/lr3_visual_comparison/model_3_upper.png",
+      "source_blob": "958c3bf062010988030f2289c93dab947e3c7c09",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/lr3_visual_comparison/model_3_wire.png",
+      "source": "photogrammetry/lr3_visual_comparison/model_3_wire.png",
+      "source_blob": "573e3966507f8ced3b49d22c1a4b20f1d3d2eee3",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/lr3_visual_comparison/vertex_fraction.svg",
+      "source": "photogrammetry/lr3_visual_comparison/vertex_fraction.svg",
+      "source_blob": "7fd884c8b68ce8382041cbb7573ee35ef1602697",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/lr3_visual_comparison/vertex_max.svg",
+      "source": "photogrammetry/lr3_visual_comparison/vertex_max.svg",
+      "source_blob": "daa1fd6ee8dd0d7591939583e360fad67776f4e3",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/lr3_visual_comparison/vertex_rms_p95.svg",
+      "source": "photogrammetry/lr3_visual_comparison/vertex_rms_p95.svg",
+      "source_blob": "6717d04417f08c0c322c45c9dbcf6ded99ad0d51",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/Анализ_SfM_трёх_моделей.md",
+      "source": "photogrammetry/Анализ_SfM_трёх_моделей.md",
+      "source_blob": "6149761657bc2c88139cfa7ec5d35ba93f6e1cfb",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/ИСТОРИЯ_ОБРАБОТКИ_ДАТАСЕТОВ.md",
+      "source": "photogrammetry/ИСТОРИЯ_ОБРАБОТКИ_ДАТАСЕТОВ.md",
+      "source_blob": "b1b8c92e315596f7d84efe7b04f7444a2a836f55",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 2/LR3_smoothing_decimation/decimation_error.png",
+      "source": "photogrammetry/модель 2/LR3_smoothing_decimation/decimation_error.png",
+      "source_blob": "2bb4278222bfa25207b643929fa482e7210fcc26",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 2/LR3_smoothing_decimation/metrics.json",
+      "source": "photogrammetry/модель 2/LR3_smoothing_decimation/metrics.json",
+      "source_blob": "060581d6b2f6c962ee060ec6913ac2c17131c719",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 2/LR3_smoothing_decimation/metrics.md",
+      "source": "photogrammetry/модель 2/LR3_smoothing_decimation/metrics.md",
+      "source_blob": "51353bb5eb6e1c25f59b0554cef3f8333a5541bb",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 2/LR3_smoothing_decimation/Модель 2 SCALE DECIMATE 10.obj",
+      "source": "photogrammetry/модель 2/LR3_smoothing_decimation/Модель 2 SCALE DECIMATE 10.obj",
+      "source_blob": "e1f5aabffcb23a85407f0a41a5e72089a873d291",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 2/LR3_smoothing_decimation/Модель 2 SCALE DECIMATE 20.obj",
+      "source": "photogrammetry/модель 2/LR3_smoothing_decimation/Модель 2 SCALE DECIMATE 20.obj",
+      "source_blob": "2e799c237394355f8d8d2ddb1a6c953f4a66a475",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 2/LR3_smoothing_decimation/Модель 2 SCALE DECIMATE 50.obj",
+      "source": "photogrammetry/модель 2/LR3_smoothing_decimation/Модель 2 SCALE DECIMATE 50.obj",
+      "source_blob": "1d7ee3f2d43bd3400db33b7297b9d902ae393c88",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 2/LR3_smoothing_decimation/Модель 2 SCALE SMOOTH 10.obj",
+      "source": "photogrammetry/модель 2/LR3_smoothing_decimation/Модель 2 SCALE SMOOTH 10.obj",
+      "source_blob": "0e7d77d4ff67c69047c037eedf2a110d923eda51",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 2/LR3_smoothing_decimation/Модель 2 SCALE SMOOTH 3.obj",
+      "source": "photogrammetry/модель 2/LR3_smoothing_decimation/Модель 2 SCALE SMOOTH 3.obj",
+      "source_blob": "73d6af5b89ae23249e754eaee99408f2ada0baa4",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 2/dummy.png",
+      "source": "photogrammetry/модель 2/dummy.png",
+      "source_blob": "03c4c8d2c98bc9106a55c4a4eae4f24b23e04869",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2 грубое удаление фона.mlp",
+      "source": "photogrammetry/модель 2/Модель 2 грубое удаление фона.mlp",
+      "source_blob": "a81aafcc88ce1533aad3eeb982d8614ae8f16ec4",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2 грубое удаление фона.png",
+      "source": "photogrammetry/модель 2/Модель 2 грубое удаление фона.png",
+      "source_blob": "83b607532f41824022f60936f5226c52420ac1a1",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2 объект и линейка Remove Duplicate Faces.obj",
+      "source": "photogrammetry/модель 2/Модель 2 объект и линейка Remove Duplicate Faces.obj",
+      "source_blob": "ece066177a4a336f2901d6b3f1ff7a8e2905961c",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2 объект и линейка Remove Duplicate Faces.obj.mtl",
+      "source": "photogrammetry/модель 2/Модель 2 объект и линейка Remove Duplicate Faces.obj.mtl",
+      "source_blob": "c2b9359e22d9db33c1ac23c6e92eade4ab5197cc",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2 объект и линейка Remove Duplicate Faces.png",
+      "source": "photogrammetry/модель 2/Модель 2 объект и линейка Remove Duplicate Faces.png",
+      "source_blob": "d3d5c90b37deb02aa6508692b44c0e7c710f24e7",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2 объект и линейка Remove Duplicate Vertices SCALE.obj",
+      "source": "photogrammetry/модель 2/Модель 2 объект и линейка Remove Duplicate Vertices SCALE.obj",
+      "source_blob": "d195b2a4da57b60e0467bb388c3ff85b82680a6c",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2 объект и линейка Remove Duplicate Vertices SCALE.obj.mtl",
+      "source": "photogrammetry/модель 2/Модель 2 объект и линейка Remove Duplicate Vertices SCALE.obj.mtl",
+      "source_blob": "c2b9359e22d9db33c1ac23c6e92eade4ab5197cc",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2 объект и линейка Remove Duplicate Vertices.obj",
+      "source": "photogrammetry/модель 2/Модель 2 объект и линейка Remove Duplicate Vertices.obj",
+      "source_blob": "1a541eca503e01e50f1d4e7adb8772325d082530",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2 объект и линейка Remove Duplicate Vertices.obj.mtl",
+      "source": "photogrammetry/модель 2/Модель 2 объект и линейка Remove Duplicate Vertices.obj.mtl",
+      "source_blob": "c2b9359e22d9db33c1ac23c6e92eade4ab5197cc",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2 объект и линейка Remove Isolated.obj",
+      "source": "photogrammetry/модель 2/Модель 2 объект и линейка Remove Isolated.obj",
+      "source_blob": "1d3c73fdb1a6d434b75c93603c14ee99e4df531f",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2 объект и линейка Remove Isolated.obj.mtl",
+      "source": "photogrammetry/модель 2/Модель 2 объект и линейка Remove Isolated.obj.mtl",
+      "source_blob": "c2b9359e22d9db33c1ac23c6e92eade4ab5197cc",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2 объект и линейка Remove Zero Area Faces.obj",
+      "source": "photogrammetry/модель 2/Модель 2 объект и линейка Remove Zero Area Faces.obj",
+      "source_blob": "e8285e47e36a9a55fc0f7c7a63f8607d66748fe2",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2 объект и линейка Remove Zero Area Faces.obj.mtl",
+      "source": "photogrammetry/модель 2/Модель 2 объект и линейка Remove Zero Area Faces.obj.mtl",
+      "source_blob": "c2b9359e22d9db33c1ac23c6e92eade4ab5197cc",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2 объект и линейка.obj",
+      "source": "photogrammetry/модель 2/Модель 2 объект и линейка.obj",
+      "source_blob": "5afcbf8a2834f0b4a64a8432aef065f6873b31fc",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2 объект и линейка.obj.mtl",
+      "source": "photogrammetry/модель 2/Модель 2 объект и линейка.obj.mtl",
+      "source_blob": "c2b9359e22d9db33c1ac23c6e92eade4ab5197cc",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2 точное удаление фона.mlp",
+      "source": "photogrammetry/модель 2/Модель 2 точное удаление фона.mlp",
+      "source_blob": "70dac25b89e06a441dd2ddf844ca227e2086def1",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2.mg",
+      "source": "photogrammetry/модель 2/Модель 2.mg",
+      "source_blob": "9d63fac2214b896c26cebdc79480312bd20aea7d",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 2/Модель 2.obj",
+      "source": "photogrammetry/модель 2/Модель 2.obj",
+      "source_blob": "85a1db7160ce61cb75564541ce45f11cb38ee425",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 2/журнал модель 2 Remove Duplicate Faces.txt",
+      "source": "photogrammetry/модель 2/журнал модель 2 Remove Duplicate Faces.txt",
+      "source_blob": "a2dbedcb7d1ba83db4ba66bf69590fbacbbc1577",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 2/журнал модель 2 Remove Duplicate Vertices.txt",
+      "source": "photogrammetry/модель 2/журнал модель 2 Remove Duplicate Vertices.txt",
+      "source_blob": "dd6fadcbf1f4226b752ee288de496e6d0c88e992",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 2/журнал модель 2 Remove Zero Area Faces.txt",
+      "source": "photogrammetry/модель 2/журнал модель 2 Remove Zero Area Faces.txt",
+      "source_blob": "19cd8f22ea6306094417364f1ceebfdd122ff1e0",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 2/журнал очистки 2.txt",
+      "source": "photogrammetry/модель 2/журнал очистки 2.txt",
+      "source_blob": "ee5ca51aa3126bafdff900a79b1c03f5b451bbd2",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 2/модель 2 до чистки.png",
+      "source": "photogrammetry/модель 2/модель 2 до чистки.png",
+      "source_blob": "029a52db3f901995d6339b731368678af1ae93c6",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 2/модель 2 объект и линейка грубо.png",
+      "source": "photogrammetry/модель 2/модель 2 объект и линейка грубо.png",
+      "source_blob": "bbbd03d62c03c8c811f552939bfb37bd6253a7f3",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 2/модель 2 ребра.png",
+      "source": "photogrammetry/модель 2/модель 2 ребра.png",
+      "source_blob": "b5219a71b73c64fb2feea8d9a4406c78fb3ea67d",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 2/модель 2.png",
+      "source": "photogrammetry/модель 2/модель 2.png",
+      "source_blob": "15f3dab92875210af48d1607d863388e3de5b2ce",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 3/LR3_smoothing_decimation/decimation_error.png",
+      "source": "photogrammetry/модель 3/LR3_smoothing_decimation/decimation_error.png",
+      "source_blob": "a541a4494ccd267ea0c5a2f70231f9901459191e",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 3/LR3_smoothing_decimation/metrics.json",
+      "source": "photogrammetry/модель 3/LR3_smoothing_decimation/metrics.json",
+      "source_blob": "42ed595d63471b62d5092d8f0acf915c05359d63",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 3/LR3_smoothing_decimation/metrics.md",
+      "source": "photogrammetry/модель 3/LR3_smoothing_decimation/metrics.md",
+      "source_blob": "45e2809661dca16ee6b29125810cde17a9132b6c",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 3/LR3_smoothing_decimation/Модель 3 SCALE DECIMATE 10.obj",
+      "source": "photogrammetry/модель 3/LR3_smoothing_decimation/Модель 3 SCALE DECIMATE 10.obj",
+      "source_blob": "d97048b0d8238e69c9d864e447e927c86237efc2",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 3/LR3_smoothing_decimation/Модель 3 SCALE DECIMATE 20.obj",
+      "source": "photogrammetry/модель 3/LR3_smoothing_decimation/Модель 3 SCALE DECIMATE 20.obj",
+      "source_blob": "a1b19465db8d83127618ecc31ee0d6d727601c5a",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 3/LR3_smoothing_decimation/Модель 3 SCALE DECIMATE 50.obj",
+      "source": "photogrammetry/модель 3/LR3_smoothing_decimation/Модель 3 SCALE DECIMATE 50.obj",
+      "source_blob": "bcee17cd8dea1c6af3a560be34d0d7545efc260d",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 3/LR3_smoothing_decimation/Модель 3 SCALE SMOOTH 10.obj",
+      "source": "photogrammetry/модель 3/LR3_smoothing_decimation/Модель 3 SCALE SMOOTH 10.obj",
+      "source_blob": "b53cc481e03ed44df408be04eef78b273db9d5a2",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 3/LR3_smoothing_decimation/Модель 3 SCALE SMOOTH 3.obj",
+      "source": "photogrammetry/модель 3/LR3_smoothing_decimation/Модель 3 SCALE SMOOTH 3.obj",
+      "source_blob": "bc0f281496f553eb6fd4b8d1aa04a485bf1fe41e",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 3/dummy.png",
+      "source": "photogrammetry/модель 3/dummy.png",
+      "source_blob": "03c4c8d2c98bc9106a55c4a4eae4f24b23e04869",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 3/Модель 3 грубое удаление фона.mlp",
+      "source": "photogrammetry/модель 3/Модель 3 грубое удаление фона.mlp",
+      "source_blob": "55ec379a3d596ffea69cc6bdbc20300a8dd9b9e2",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 3/Модель 3 объект и линейка Remove Duplicate Faces.obj",
+      "source": "photogrammetry/модель 3/Модель 3 объект и линейка Remove Duplicate Faces.obj",
+      "source_blob": "e8a28ad4021c80ab407bd705cbe82bebc947e268",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 3/Модель 3 объект и линейка Remove Duplicate Faces.obj.mtl",
+      "source": "photogrammetry/модель 3/Модель 3 объект и линейка Remove Duplicate Faces.obj.mtl",
+      "source_blob": "c2b9359e22d9db33c1ac23c6e92eade4ab5197cc",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 3/Модель 3 объект и линейка Remove Duplicate Faces.png",
+      "source": "photogrammetry/модель 3/Модель 3 объект и линейка Remove Duplicate Faces.png",
+      "source_blob": "0542295a8925b0518e85b9bf4a903847dc4a8c23",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 3/Модель 3 объект и линейка Remove Duplicate Vertices SCALE.obj",
+      "source": "photogrammetry/модель 3/Модель 3 объект и линейка Remove Duplicate Vertices SCALE.obj",
+      "source_blob": "60d41949bf4bfa6993079e302e561a4851c74827",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 3/Модель 3 объект и линейка Remove Duplicate Vertices SCALE.obj.mtl",
+      "source": "photogrammetry/модель 3/Модель 3 объект и линейка Remove Duplicate Vertices SCALE.obj.mtl",
+      "source_blob": "c2b9359e22d9db33c1ac23c6e92eade4ab5197cc",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 3/Модель 3 объект и линейка Remove Duplicate Vertices.obj",
+      "source": "photogrammetry/модель 3/Модель 3 объект и линейка Remove Duplicate Vertices.obj",
+      "source_blob": "6da5a0cc088c4385b8e0683cebed4a517bcb5659",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 3/Модель 3 объект и линейка Remove Duplicate Vertices.obj.mtl",
+      "source": "photogrammetry/модель 3/Модель 3 объект и линейка Remove Duplicate Vertices.obj.mtl",
+      "source_blob": "c2b9359e22d9db33c1ac23c6e92eade4ab5197cc",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 3/Модель 3 объект и линейка Remove Isolated (3).obj",
+      "source": "photogrammetry/модель 3/Модель 3 объект и линейка Remove Isolated (3).obj",
+      "source_blob": "4dc336d5d279f4e22172ef4ffdb2053bb04deeec",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 3/Модель 3 объект и линейка Remove Isolated (3).obj.mtl",
+      "source": "photogrammetry/модель 3/Модель 3 объект и линейка Remove Isolated (3).obj.mtl",
+      "source_blob": "c2b9359e22d9db33c1ac23c6e92eade4ab5197cc",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 3/Модель 3 объект и линейка Remove Zero Area Faces.obj",
+      "source": "photogrammetry/модель 3/Модель 3 объект и линейка Remove Zero Area Faces.obj",
+      "source_blob": "279c1758d19d11e0e2d3d68d7367166d73a9dede",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 3/Модель 3 объект и линейка Remove Zero Area Faces.obj.mtl",
+      "source": "photogrammetry/модель 3/Модель 3 объект и линейка Remove Zero Area Faces.obj.mtl",
+      "source_blob": "c2b9359e22d9db33c1ac23c6e92eade4ab5197cc",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 3/Модель 3 объект и линейка.obj",
+      "source": "photogrammetry/модель 3/Модель 3 объект и линейка.obj",
+      "source_blob": "1933103fc1a83347ded4a3dcf655beaef9ed8f30",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 3/Модель 3 объект и линейка.obj.mtl",
+      "source": "photogrammetry/модель 3/Модель 3 объект и линейка.obj.mtl",
+      "source_blob": "c2b9359e22d9db33c1ac23c6e92eade4ab5197cc",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 3/Модель 3 точное удаление фона.mlp",
+      "source": "photogrammetry/модель 3/Модель 3 точное удаление фона.mlp",
+      "source_blob": "5dbded07516c90db9ce5501bf17ddd33e3e7861b",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 3/Модель 3.obj",
+      "source": "photogrammetry/модель 3/Модель 3.obj",
+      "source_blob": "1d956a67fa3e6156ce61a0eabcc805c70cc3b6da",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 3/журнал модель 3 Remove Duplicate Faces.txt",
+      "source": "photogrammetry/модель 3/журнал модель 3 Remove Duplicate Faces.txt",
+      "source_blob": "de05c203175aa40775e013dcc9fb0b968d1872e9",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 3/журнал модель 3 Remove Duplicate Vertices.txt",
+      "source": "photogrammetry/модель 3/журнал модель 3 Remove Duplicate Vertices.txt",
+      "source_blob": "82fcce9f1f36b52389391debd8c47dfee97ba353",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 3/журнал модель 3 Remove Zero Area Faces.txt",
+      "source": "photogrammetry/модель 3/журнал модель 3 Remove Zero Area Faces.txt",
+      "source_blob": "fece709eec18759c72ee2914a5af1f4f004c1a07",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 3/журнал очистки 3.txt",
+      "source": "photogrammetry/модель 3/журнал очистки 3.txt",
+      "source_blob": "09c95d10f8beee587a9c988f3897eeccb5a26b2f",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 3/модель 3 грубое удаление фона.png",
+      "source": "photogrammetry/модель 3/модель 3 грубое удаление фона.png",
+      "source_blob": "c69d345492c26289656e494915eb699abe99b179",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 3/модель 3 до чистки.png",
+      "source": "photogrammetry/модель 3/модель 3 до чистки.png",
+      "source_blob": "7c659e748a14574052481b1414a27c0f7dc00e42",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 3/модель 3 ребра.png",
+      "source": "photogrammetry/модель 3/модель 3 ребра.png",
+      "source_blob": "5dcfc4494b5dad55d97e776a92ca5a260ac24e1d",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 3/модель 3 с линейкой и штангенциркулем грубо.png",
+      "source": "photogrammetry/модель 3/модель 3 с линейкой и штангенциркулем грубо.png",
+      "source_blob": "91f9f4f455d9e4e7630d40f1d4f8b0185deb0386",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 3/модель 3.mg",
+      "source": "photogrammetry/модель 3/модель 3.mg",
+      "source_blob": "da59a5e7e8e49cd27bce64ea8b7796444b826ac2",
+      "copy": "identical blob"
+    },
+    {
+      "path": "photogrammetry/модель 3/модель 3.png",
+      "source": "photogrammetry/модель 3/модель 3.png",
+      "source_blob": "500d34bedebdab3f4bff9f1e7ec71d4991986a83",
+      "copy": "identical blob"
+    },
+    {
+      "path": "requirements_lr3.txt",
+      "source": "requirements_lr3.txt",
+      "source_blob": "43fd63e3691f993e6457418918584e1f04dd18f5",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/README.md",
+      "source": "scan/README.md",
+      "source_blob": "7f3fcf322331031b9a1ef341a4fb9ef207f2a382",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/alignment_v2/A1.xyz",
+      "source": "scan/alignment_v2/A1.xyz",
+      "source_blob": "8128c8a7866e7642ed2bbe2e051d453df1453190",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/alignment_v2/A2.xyz",
+      "source": "scan/alignment_v2/A2.xyz",
+      "source_blob": "6dda8245de8cb18fc515111adaf0b778f89b371f",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/alignment_v2/H1_0.20.xyz",
+      "source": "scan/alignment_v2/H1_0.20.xyz",
+      "source_blob": "aaf785a4249267c7b75c73f74e76d8ce02612fa1",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/alignment_v2/H1_0.30.xyz",
+      "source": "scan/alignment_v2/H1_0.30.xyz",
+      "source_blob": "11fe4cc1109a9d69cf5c4b8338afd713991a8989",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/alignment_v2/H1_0.40.xyz",
+      "source": "scan/alignment_v2/H1_0.40.xyz",
+      "source_blob": "04b3d867071b133bc42b8bfd729a4dcf202ff0b2",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/alignment_v2/H1_0.50.xyz",
+      "source": "scan/alignment_v2/H1_0.50.xyz",
+      "source_blob": "71676f2cf2135f37a3f8dd5a8f9de4830e715eca",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/alignment_v2/H1_0.60.xyz",
+      "source": "scan/alignment_v2/H1_0.60.xyz",
+      "source_blob": "b4865bc17e35dd2f61565a24e56f36437656df12",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/alignment_v2/H1_0.70.xyz",
+      "source": "scan/alignment_v2/H1_0.70.xyz",
+      "source_blob": "cd2bb4ce5b4888ffaf3b33302b6f9653919b0def",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/alignment_v2/H1_0.80.xyz",
+      "source": "scan/alignment_v2/H1_0.80.xyz",
+      "source_blob": "5eea027f24b0a9bb027d00c9424a7520f751b997",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/alignment_v2/H1_0.90.xyz",
+      "source": "scan/alignment_v2/H1_0.90.xyz",
+      "source_blob": "5ea35cb54105826a7c380e66662e956d09652fb5",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/alignment_v2/H1_1.00.xyz",
+      "source": "scan/alignment_v2/H1_1.00.xyz",
+      "source_blob": "e18c643425acb935290a34ac018190958f95f755",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/alignment_v2/H1_1.10.xyz",
+      "source": "scan/alignment_v2/H1_1.10.xyz",
+      "source_blob": "8212c2c7d9ae5fe761f011fda1174ef3e3095203",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/alignment_v2/H1_1.20.xyz",
+      "source": "scan/alignment_v2/H1_1.20.xyz",
+      "source_blob": "0e535c52de98ebd9dbf419c16d937a0acafc4e9c",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/alignment_v2/H2_0.20.xyz",
+      "source": "scan/alignment_v2/H2_0.20.xyz",
+      "source_blob": "db63f0d1578bbf63a053b8a645fa9848568def71",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/alignment_v2/H2_0.30.xyz",
+      "source": "scan/alignment_v2/H2_0.30.xyz",
+      "source_blob": "5704b2f98b56b7ed99efc3b19fa91cd30759b776",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/alignment_v2/H2_0.40.xyz",
+      "source": "scan/alignment_v2/H2_0.40.xyz",
+      "source_blob": "e945aff01be74d9924809504bb9d466fd670fb1b",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/alignment_v2/H2_0.50.xyz",
+      "source": "scan/alignment_v2/H2_0.50.xyz",
+      "source_blob": "0322e5ab31f056ad6875be835a19183a81518fbc",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/alignment_v2/H2_0.60.xyz",
+      "source": "scan/alignment_v2/H2_0.60.xyz",
+      "source_blob": "569949e4da0f974b89faa28add859127ba2606e5",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/alignment_v2/H2_0.70.xyz",
+      "source": "scan/alignment_v2/H2_0.70.xyz",
+      "source_blob": "ae9201bda9dd606ed5033185e73c314c4e214528",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/alignment_v2/H2_0.80.xyz",
+      "source": "scan/alignment_v2/H2_0.80.xyz",
+      "source_blob": "7d81db01d3e89154a8d399580017270e84a83d5f",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/alignment_v2/H2_0.90.xyz",
+      "source": "scan/alignment_v2/H2_0.90.xyz",
+      "source_blob": "19a5cf045178adb9b2816f6ca363755e5adc7043",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/alignment_v2/H2_1.00.xyz",
+      "source": "scan/alignment_v2/H2_1.00.xyz",
+      "source_blob": "0dddf7d3dc64e675fd73cd0b0086d681dbc01433",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/alignment_v2/H2_1.10.xyz",
+      "source": "scan/alignment_v2/H2_1.10.xyz",
+      "source_blob": "dd43a8ca3d84d8f9299fd8b9f64bea6e88f80cc9",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/alignment_v2/H2_1.20.xyz",
+      "source": "scan/alignment_v2/H2_1.20.xyz",
+      "source_blob": "5f6974d199e5b2b9fb20b725fa31b6d389d2beb2",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/alignment_v2/H3_0.20.xyz",
+      "source": "scan/alignment_v2/H3_0.20.xyz",
+      "source_blob": "c3a04ff0be55a13b930953b19dfab330f6b0df6c",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/alignment_v2/H3_0.30.xyz",
+      "source": "scan/alignment_v2/H3_0.30.xyz",
+      "source_blob": "2d663f312b5ac960b88002af396f52d2ea62ce40",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/alignment_v2/H3_0.40.xyz",
+      "source": "scan/alignment_v2/H3_0.40.xyz",
+      "source_blob": "de4c5457d43e2001250da7f649eca07dc8aa1df8",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/alignment_v2/H3_0.50.xyz",
+      "source": "scan/alignment_v2/H3_0.50.xyz",
+      "source_blob": "e642be8b58844f1b0522d4f67d46f35e2b77d823",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/alignment_v2/H4_0.50.xyz",
+      "source": "scan/alignment_v2/H4_0.50.xyz",
+      "source_blob": "6e6c8c0b26999c250c7e1a47bf74c884f3d32544",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/alignment_v2/H4_0.70.xyz",
+      "source": "scan/alignment_v2/H4_0.70.xyz",
+      "source_blob": "c80a6e7bfffdc251d5e99b6f623c4941b9e92134",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/alignment_v2/H4_0.80.xyz",
+      "source": "scan/alignment_v2/H4_0.80.xyz",
+      "source_blob": "d57d79de6552f82f6751444b73797d9d70d138fa",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/alignment_v2/H4_0.90.xyz",
+      "source": "scan/alignment_v2/H4_0.90.xyz",
+      "source_blob": "9f712302fc04f6d4bc0a7068bf86469c775edebc",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/alignment_v2/H4_1.00.xyz",
+      "source": "scan/alignment_v2/H4_1.00.xyz",
+      "source_blob": "379394ca9919bba5e1530e5893156b0fda7d3b79",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/alignment_v2/H4_1.10.xyz",
+      "source": "scan/alignment_v2/H4_1.10.xyz",
+      "source_blob": "533af629b2e8a0cb7e7b90f16967c0725082629b",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/alignment_v2/H4_1.20.xyz",
+      "source": "scan/alignment_v2/H4_1.20.xyz",
+      "source_blob": "ef88f046d800d8ece24125cd0d530ebe0be82904",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/alignment_v2/centers_source.xyz",
+      "source": "scan/alignment_v2/centers_source.xyz",
+      "source_blob": "9735935bc872a0374c867a87632a7f7e876d5c00",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/alignment_v2/cloud_aligned_v2.ply",
+      "source": "scan/alignment_v2/cloud_aligned_v2.ply",
+      "source_blob": "7becedbd41e1f9a98f3744e7c25156b6b51fc8eb",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/alignment_v2/matrix_v2.txt",
+      "source": "scan/alignment_v2/matrix_v2.txt",
+      "source_blob": "a47288b9558c0d9e3cf5b74b14c2f747f5f0916a",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/alignment_v2/metrics.json",
+      "source": "scan/alignment_v2/metrics.json",
+      "source_blob": "59956eabb45fc2ad2ca87c17e9e2a76de3712220",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/alignment_v2/scan_aligned_full_v2.ply",
+      "source": "scan/alignment_v2/scan_aligned_full_v2.ply",
+      "source_blob": "f539fd80d54a00b86cd861218873286dc3996751",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/alignment_v2/scan_aligned_full_v2.stl",
+      "source": "scan/alignment_v2/scan_aligned_full_v2.stl",
+      "source_blob": "2a369efccf469559150f064cdaabe1a42af1f127",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/alignment_v2/summary_metrics.json",
+      "source": "scan/alignment_v2/summary_metrics.json",
+      "source_blob": "6a5880e1257304b1eab6b831296a4057b50d3381",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/figures/bilateral_alignment.png",
+      "source": "scan/figures/bilateral_alignment.png",
+      "source_blob": "f164d14fa34056530c4198510c856a71049fa3c7",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/figures/bilateral_centers.svg",
+      "source": "scan/figures/bilateral_centers.svg",
+      "source_blob": "ad671f99c29ac7ef84b8a8039793a567afd63c1e",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/figures/bilateral_depth_grid.svg",
+      "source": "scan/figures/bilateral_depth_grid.svg",
+      "source_blob": "67b9e23466afa167dd902c29d51fbe70cfc3f378",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/figures/bilateral_mount_depth.png",
+      "source": "scan/figures/bilateral_mount_depth.png",
+      "source_blob": "f0ef13de0786c0aab03d20298792a709bd90a966",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/figures/datum_alignment_v1.png",
+      "source": "scan/figures/datum_alignment_v1.png",
+      "source_blob": "57ec1960af57e1cafeabb38a112fa9f190dbf226",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/figures/mount_face_depth.png",
+      "source": "scan/figures/mount_face_depth.png",
+      "source_blob": "ff5f6af7ac7589f5b3814e9d8480dd65344e9652",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/figures/scan_day1_views.png",
+      "source": "scan/figures/scan_day1_views.png",
+      "source_blob": "3df4b809ccca96c9c4d57d153e38c66cd1bd2881",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/figures/scan_day2_views.png",
+      "source": "scan/figures/scan_day2_views.png",
+      "source_blob": "e784c41763591fe90eb295edf7f286c27ef51433",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/figures/section_quality.png",
+      "source": "scan/figures/section_quality.png",
+      "source_blob": "1ca6202b935ba8fc7c261d8ed0a10ebf86948422",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/figures/section_quality.svg",
+      "source": "scan/figures/section_quality.svg",
+      "source_blob": "362791143d7184a7ba5d9d6cfa80b3f8456e39d5",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/final/README.md",
+      "source": "scan/final/README.md",
+      "source_blob": "e5a4eb48374472671e5678b3602db60727dbcdc8",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/final/local_repair.png",
+      "source": "scan/final/local_repair.png",
+      "source_blob": "c345a1222335cdcf45cd71db072438cedf8552c5",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/final/local_repair.svg",
+      "source": "scan/final/local_repair.svg",
+      "source_blob": "fe1331d30ccfb6d1a7e651c10480ba6b2e3b30e0",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/final/postcheck.json",
+      "source": "scan/final/postcheck.json",
+      "source_blob": "6befb872a0d6d5fdcd29391f56ca2a7b4367e517",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/final/reconstructed_regions.json",
+      "source": "scan/final/reconstructed_regions.json",
+      "source_blob": "8e22d6a41377b6d65184185179c91b95a2ce8ae6",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/final/repair_metrics.json",
+      "source": "scan/final/repair_metrics.json",
+      "source_blob": "cdf9db4f53e73786309e96aefd6b27eb910cfaa2",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/final/repair_selection.npz",
+      "source": "scan/final/repair_selection.npz",
+      "source_blob": "0bbb7334f04ad69009f16093abb92504353bcb3b",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/final/repair_summary.json",
+      "source": "scan/final/repair_summary.json",
+      "source_blob": "cd556d0114832235ed1d22d6232a73644bf105d4",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/final/scan_final.ply",
+      "source": "scan/final/scan_final.ply",
+      "source_blob": "389201dec854bdfd86feaaadccb414d3efa8e761",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/final/scan_final.stl",
+      "source": "scan/final/scan_final.stl",
+      "source_blob": "bdec799b56af4ad2c5e2e4f5c1a73e741d61a9cc",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/inter_scan/README.md",
+      "source": "scan/inter_scan/README.md",
+      "source_blob": "278c284cc82395aa3f72bc6cb1389a4c331df90f",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/inter_scan/center_offsets.svg",
+      "source": "scan/inter_scan/center_offsets.svg",
+      "source_blob": "927b3ff8b8cffaee59d3b7db4abe716da713059c",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/inter_scan/common_depths.json",
+      "source": "scan/inter_scan/common_depths.json",
+      "source_blob": "35f69d8070246212fbfef19bc1bccc5f7df84d4c",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/inter_scan/common_depths.svg",
+      "source": "scan/inter_scan/common_depths.svg",
+      "source_blob": "296e6451e8cbc5fb5319b286da14991a6c03c46d",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/inter_scan/coverage_xy.svg",
+      "source": "scan/inter_scan/coverage_xy.svg",
+      "source_blob": "664c272c8ce1d768a7654b32d8b4c8acff4af9f0",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/inter_scan/day2_to_v2.txt",
+      "source": "scan/inter_scan/day2_to_v2.txt",
+      "source_blob": "4be8b9d6411e8d0b08f59ee21821342b08f009ab",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/inter_scan/distance_maps.png",
+      "source": "scan/inter_scan/distance_maps.png",
+      "source_blob": "316c17246b9ed3857668a1652578056aac39628c",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/inter_scan/insert_comparison.png",
+      "source": "scan/inter_scan/insert_comparison.png",
+      "source_blob": "9c0a0e7882aa2fcf76e3aff5f05abdbbfa5acdef",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/inter_scan/metrics.json",
+      "source": "scan/inter_scan/metrics.json",
+      "source_blob": "cd898d112667748bc4b4fd47f6510de5ff4663bb",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/inter_scan/summary.json",
+      "source": "scan/inter_scan/summary.json",
+      "source_blob": "00abd38aee463094fcb65a534e230d3640c7d658",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/source/Mesh_day1_uploaded.ply",
+      "source": "scan/source/Mesh_day1_uploaded.ply",
+      "source_blob": "7e8d0d9d2233c82ed3478531d806ff1ac1d5d6ed",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/v2_quality/README.md",
+      "source": "scan/v2_quality/README.md",
+      "source_blob": "f67e225451b0a2e8e830c4ea6b7c5c6ff72064c9",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/v2_quality/datum_axonometric.png",
+      "source": "scan/v2_quality/datum_axonometric.png",
+      "source_blob": "3900b55196edc7150e2b3947135b2aebe4a2b987",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/v2_quality/datum_orthographic.png",
+      "source": "scan/v2_quality/datum_orthographic.png",
+      "source_blob": "357d3a295b0f9d17ca5e243be3f94160027761a2",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/v2_quality/datum_outline.svg",
+      "source": "scan/v2_quality/datum_outline.svg",
+      "source_blob": "c4ad74605c7b2e92871bf443771123348cd1dbc9",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/v2_quality/exclusion_regions_preliminary.json",
+      "source": "scan/v2_quality/exclusion_regions_preliminary.json",
+      "source_blob": "b866adb3e16881486362b915a2e016baeade119b",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/v2_quality/hole_location.png",
+      "source": "scan/v2_quality/hole_location.png",
+      "source_blob": "7b3fff919a21b09f19be4dc5e48f6e612bcdc28a",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/v2_quality/local_check.json",
+      "source": "scan/v2_quality/local_check.json",
+      "source_blob": "fd9104fbb3d69726167ed8b2dac725f200fcfd6d",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/v2_quality/small_component.png",
+      "source": "scan/v2_quality/small_component.png",
+      "source_blob": "03a1ed4c869d266899f296cb1d1e2fef7e94d1a8",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scan/v2_quality/topology.json",
+      "source": "scan/v2_quality/topology.json",
+      "source_blob": "59aaeaa075c7b3d645e9dad98e23fe89a9277e3d",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scripts/lr3_align_bilateral.py",
+      "source": "scripts/lr3_align_bilateral.py",
+      "source_blob": "44fde14b184ab7200383b3cbbc5b9f24ab160c80",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scripts/lr3_align_mount.py",
+      "source": "scripts/lr3_align_mount.py",
+      "source_blob": "6bd16f8af7f5e4d16c8f8edce397ca974aa7c74f",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scripts/lr3_attach_figures.py",
+      "source": "scripts/lr3_attach_figures.py",
+      "source_blob": "faf72313af1142df7271d8b65742ebc6a6c85a54",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scripts/lr3_attach_final_figures.py",
+      "source": "scripts/lr3_attach_final_figures.py",
+      "source_blob": "ae848d01f7a9d2764853119664d29f9ee5d1d13b",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scripts/lr3_attach_quality_figures.py",
+      "source": "scripts/lr3_attach_quality_figures.py",
+      "source_blob": "2a4dcc5d997b2e9c795a692c95f8eee0b0b2421b",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scripts/lr3_check_and_patch_v2.py",
+      "source": "scripts/lr3_check_and_patch_v2.py",
+      "source_blob": "eef8018c0be74773b6dd7b9c91ae2748a4a08c30",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scripts/lr3_check_final_mesh.py",
+      "source": "scripts/lr3_check_final_mesh.py",
+      "source_blob": "bf43ade4074c6557ea4d718a5c0ace897604c677",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scripts/lr3_check_height.py",
+      "source": "scripts/lr3_check_height.py",
+      "source_blob": "83e3a64cddc5763a43e375475bb0cedc87b72f1c",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scripts/lr3_compare_scans.py",
+      "source": "scripts/lr3_compare_scans.py",
+      "source_blob": "422e86eaddffb03ab25ecd5c94a3bffb57e1a7d9",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scripts/lr3_finalize_mesh.py",
+      "source": "scripts/lr3_finalize_mesh.py",
+      "source_blob": "ac9127ec0fc38843723c489ea17e84a94d771a88",
+      "copy": "identical blob"
+    },
+    {
+      "path": "scripts/lr3_quick_pipeline.py",
+      "source": "scripts/lr3_quick_pipeline.py",
+      "source_blob": "1cf33fcce678b2d4f51ccbeba403310945600f5a",
+      "copy": "identical blob"
+    },
+    {
+      "path": "ЛР3_Воротилов.md",
+      "source": "ЛР3_Воротилов.md",
+      "source_blob": "1da8d97e348c12ab833b48e8a67a82286b84858b",
+      "copy": "Markdown links adjusted"
+    },
+    {
+      "path": "МУ_лабораторная_3.md",
+      "source": "МУ_лабораторная_3.md",
+      "source_blob": "596a5a0e8189b181fa566639b56e8760744b4e97",
+      "copy": "identical blob"
+    },
+    {
+      "path": "Сканы отчетов/IMG_4711.jpeg",
+      "source": "Сканы отчетов/IMG_4711.jpeg",
+      "source_blob": "66d3ce8951d6056902130e6dffd73f6a267c49e0",
+      "copy": "identical blob"
+    },
+    {
+      "path": "Сканы отчетов/IMG_4716.jpeg",
+      "source": "Сканы отчетов/IMG_4716.jpeg",
+      "source_blob": "2cda044395c69b3d4bf82750828ad7613a7065ee",
+      "copy": "identical blob"
+    },
+    {
+      "path": "Сканы отчетов/README.md",
+      "source": "Сканы отчетов/README.md",
+      "source_blob": "f3451c442df7528e4d946fbcd0e89aef1a040850",
+      "copy": "identical blob"
+    }
+  ]
+}

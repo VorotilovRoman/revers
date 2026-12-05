@@ -1,0 +1,39 @@
+{
+  "source": "ЛР3_Воротилов.md; ЛР5_Воротилов_Метелкин.md",
+  "reference_adopted_mm": 55.5,
+  "reference_manual_mean_mm": 55.28,
+  "manual_orientation_interval_mm": [
+    54.28,
+    56.28
+  ],
+  "manual_D6_mm": 140.5,
+  "method": "algebraic uniform rescaling of reported D6; not a new measurement on mesh; manual ±1mm is diagnostic not a formal confidence interval",
+  "rows": [
+    {
+      "name": "P2",
+      "scale_original": 156.52718355,
+      "D6_original": 145.62,
+      "scale_manual_mean": 155.90671543502702,
+      "D6_manual_mean": 145.04276756756758,
+      "delta_manual_mean": 4.54276756756758,
+      "D6_range": [
+        142.41898378378377,
+        147.66655135135136
+      ],
+      "reference_required_for_D6": 53.548619695096825
+    },
+    {
+      "name": "P3",
+      "scale_original": 24.35881456,
+      "D6_original": 149.52,
+      "scale_manual_mean": 24.262257096879278,
+      "D6_manual_mean": 148.92730810810812,
+      "delta_manual_mean": 8.427308108108122,
+      "D6_range": [
+        146.23325405405407,
+        151.62136216216217
+      ],
+      "reference_required_for_D6": 52.151886035313
+    }
+  ]
+}

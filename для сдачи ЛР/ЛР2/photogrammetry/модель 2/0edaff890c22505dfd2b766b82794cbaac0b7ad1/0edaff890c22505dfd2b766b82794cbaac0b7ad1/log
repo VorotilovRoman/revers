@@ -1,0 +1,3598 @@
+[2026-11-24 02:14:12.581778] [0x00004540] [trace]   Embedded OCIO configuration file: 'C:\SOFT\Meshroom-2025.1.0-Windows\Meshroom-2025.1.0\aliceVision/share/aliceVision/config.ocio' found.
+Program called with the following parameters:
+ * bundleAdjustmentMaxOutliers = 50
+ * computeStructureColor = 1
+ * describerTypes = "dspsift"
+ * extraInfoFolder = "C:/Users/prodis/Videos/test_photogram/test_video/MeshroomCache/StructureFromMotion/0edaff890c22505dfd2b766b82794cbaac0b7ad1"
+ * featuresFolders =  = [C:/Users/prodis/Videos/test_photogram/test_video/MeshroomCache/FeatureExtraction/be1f84dff73d3efe02ea90d48476d7222ff63e60]
+ * filterTrackForks = 0
+ * initialPairA = ""
+ * initialPairB = ""
+ * input = "C:/Users/prodis/Videos/test_photogram/test_video/MeshroomCache/CameraInit/56cf03bf9b13587d7059e8406f3b92b2b41f9a12/cameraInit.sfm"
+ * interFileExtension = ".abc"
+ * localBAGraphDistance = 1
+ * localizerEstimator =  Unknown Type "enum aliceVision::robustEstimation::ERobustEstimator"
+ * localizerEstimatorError = 0
+ * localizerEstimatorMaxIterations = 50000
+ * lockAllIntrinsics = 0
+ * lockScenePreviouslyReconstructed = 0
+ * logIntermediateSteps = 0
+ * matchesFolders =  = [C:/Users/prodis/Videos/test_photogram/test_video/MeshroomCache/FeatureMatching/b5020286393b9485c334714a1f4b163c1e010e18]
+ * maxAngleInitialPair = 40
+ * maxCoresAvailable =  Unknown Type "unsigned int" (default)
+ * maxImagesPerGroup = 30
+ * maxMemoryAvailable = 18446744073709551615 (default)
+ * maxNumberOfMatches = 0
+ * maxReprojectionError = 4
+ * minAngleForLandmark = 2
+ * minAngleForTriangulation = 3
+ * minAngleInitialPair = 5
+ * minInputTrackLength = 2
+ * minNbCamerasToRefinePrincipalPoint = 3
+ * minNumberOfMatches = 0
+ * minNumberOfObservationsForTriangulation = 2
+ * nbFirstUnstableCameras = 30
+ * observationConstraint =  Unknown Type "enum aliceVision::sfm::EFeatureConstraint"
+ * output = "C:/Users/prodis/Videos/test_photogram/test_video/MeshroomCache/StructureFromMotion/0edaff890c22505dfd2b766b82794cbaac0b7ad1/sfm.abc"
+ * outputViewsAndPoses = "C:/Users/prodis/Videos/test_photogram/test_video/MeshroomCache/StructureFromMotion/0edaff890c22505dfd2b766b82794cbaac0b7ad1/cameras.sfm"
+ * randomSeed = 5489 (default)
+ * rigMinNbCamerasForCalibration = 20
+ * useAutoTransform = 1
+ * useLocalBA = 1
+ * useOnlyMatchesFromInputFolder = 0
+ * useRigConstraint = 1
+ * verboseLevel = "info"
+
+[02:14:12.589280][info] Hardware:
+[02:14:12.589280][info] 	Detected core count: 24
+[02:14:12.589280][info] 	OpenMP will use 24 cores
+[02:14:12.589280][info] 	Detected available memory: 90063 Mo
+[02:14:12.589280][info] 
+Loading features
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[02:15:04.575570][info] Fuse matches into tracks: 
+	- # tracks: 237334
+	- # images in tracks: 306
+[02:15:04.583576][info] TrackLength, Occurrence
+[02:15:04.583576][info] 	2	160868
+[02:15:04.583576][info] 	3	35581
+[02:15:04.583576][info] 	4	15046
+[02:15:04.583576][info] 	5	7806
+[02:15:04.583576][info] 	6	4684
+[02:15:04.583576][info] 	7	3100
+[02:15:04.583576][info] 	8	2168
+[02:15:04.583576][info] 	9	1635
+[02:15:04.583576][info] 	10	1227
+[02:15:04.583576][info] 	11	900
+[02:15:04.583576][info] 	12	730
+[02:15:04.583576][info] 	13	547
+[02:15:04.583576][info] 	14	448
+[02:15:04.583576][info] 	15	350
+[02:15:04.583576][info] 	16	296
+[02:15:04.583576][info] 	17	222
+[02:15:04.583576][info] 	18	188
+[02:15:04.583576][info] 	19	162
+[02:15:04.583576][info] 	20	139
+[02:15:04.583576][info] 	21	113
+[02:15:04.583576][info] 	22	102
+[02:15:04.583576][info] 	23	97
+[02:15:04.583576][info] 	24	79
+[02:15:04.583576][info] 	25	71
+[02:15:04.583576][info] 	26	65
+[02:15:04.583576][info] 	27	50
+[02:15:04.583576][info] 	28	60
+[02:15:04.583576][info] 	29	42
+[02:15:04.583576][info] 	30	38
+[02:15:04.583576][info] 	31	44
+[02:15:04.583576][info] 	32	39
+[02:15:04.583576][info] 	33	23
+[02:15:04.583576][info] 	34	23
+[02:15:04.583576][info] 	35	15
+[02:15:04.583576][info] 	36	22
+[02:15:04.584576][info] 	37	14
+[02:15:04.584576][info] 	38	19
+[02:15:04.584576][info] 	39	19
+[02:15:04.584576][info] 	40	19
+[02:15:04.584576][info] 	41	18
+[02:15:04.584576][info] 	42	18
+[02:15:04.584576][info] 	43	15
+[02:15:04.584576][info] 	44	9
+[02:15:04.584576][info] 	45	13
+[02:15:04.584576][info] 	46	8
+[02:15:04.584576][info] 	47	10
+[02:15:04.584576][info] 	48	12
+[02:15:04.584576][info] 	49	4
+[02:15:04.584576][info] 	50	8
+[02:15:04.584576][info] 	51	7
+[02:15:04.584576][info] 	52	8
+[02:15:04.584576][info] 	53	2
+[02:15:04.584576][info] 	54	4
+[02:15:04.584576][info] 	55	5
+[02:15:04.584576][info] 	56	1
+[02:15:04.584576][info] 	57	3
+[02:15:04.584576][info] 	58	7
+[02:15:04.584576][info] 	59	4
+[02:15:04.584576][info] 	60	5
+[02:15:04.584576][info] 	61	5
+[02:15:04.584576][info] 	62	5
+[02:15:04.584576][info] 	63	5
+[02:15:04.584576][info] 	64	4
+[02:15:04.584576][info] 	65	3
+[02:15:04.584576][info] 	66	5
+[02:15:04.584576][info] 	67	4
+[02:15:04.584576][info] 	68	4
+[02:15:04.584576][info] 	69	4
+[02:15:04.584576][info] 	70	2
+[02:15:04.584576][info] 	71	3
+[02:15:04.584576][info] 	72	2
+[02:15:04.584576][info] 	73	4
+[02:15:04.584576][info] 	75	1
+[02:15:04.584576][info] 	76	4
+[02:15:04.584576][info] 	77	1
+[02:15:04.584576][info] 	78	3
+[02:15:04.584576][info] 	79	3
+[02:15:04.584576][info] 	80	4
+[02:15:04.584576][info] 	81	1
+[02:15:04.584576][info] 	82	2
+[02:15:04.584576][info] 	83	4
+[02:15:04.584576][info] 	84	1
+[02:15:04.584576][info] 	87	1
+[02:15:04.584576][info] 	88	1
+[02:15:04.584576][info] 	89	2
+[02:15:04.584576][info] 	91	2
+[02:15:04.584576][info] 	92	1
+[02:15:04.584576][info] 	93	3
+[02:15:04.584576][info] 	94	2
+[02:15:04.584576][info] 	95	2
+[02:15:04.584576][info] 	96	1
+[02:15:04.584576][info] 	98	3
+[02:15:04.584576][info] 	99	1
+[02:15:04.584576][info] 	100	1
+[02:15:04.584576][info] 	101	6
+[02:15:04.584576][info] 	103	4
+[02:15:04.584576][info] 	104	1
+[02:15:04.584576][info] 	105	3
+[02:15:04.584576][info] 	106	1
+[02:15:04.584576][info] 	109	1
+[02:15:04.584576][info] 	111	2
+[02:15:04.584576][info] 	114	2
+[02:15:04.584576][info] 	115	1
+[02:15:04.584576][info] 	117	1
+[02:15:04.584576][info] 	118	2
+[02:15:04.584576][info] 	120	2
+[02:15:04.584576][info] 	126	1
+[02:15:04.584576][info] 	132	1
+Automatic selection of an initial pair:
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+**[02:15:04.636011][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 30
+****[02:15:04.859575][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 34
+******[02:15:05.092061][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 27
+*[02:15:05.131061][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 28
+[02:15:05.132063][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 34
+*[02:15:05.154568][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 29
+[02:15:05.159073][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 27
+*[02:15:05.163482][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 25
+[02:15:05.169987][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 27
+[02:15:05.170987][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 34
+*[02:15:05.229264][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 27
+*[02:15:05.260336][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 29
+[02:15:05.284335][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 34
+**[02:15:05.470440][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 32
+*[02:15:05.488441][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 29
+[02:15:05.488441][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 34
+[02:15:05.494901][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 23
+[02:15:05.517903][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 30
+*[02:15:05.538906][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 34
+[02:15:05.541906][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 28
+[02:15:05.542906][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 34
+[02:15:05.549411][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 30
+[02:15:05.550410][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 33
+[02:15:05.567411][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 24
+[02:15:05.568411][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 23
+[02:15:05.568411][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 29
+[02:15:05.569410][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 24
+*[02:15:05.601251][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 26
+**[02:15:05.696914][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 34
+[02:15:05.700914][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 31
+[02:15:05.703914][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 22
+[02:15:05.711914][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 32
+*[02:15:05.746997][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 18
+****[02:15:05.911206][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 25
+[02:15:05.918573][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 33
+*[02:15:05.979712][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 30
+*[02:15:05.986941][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 28
+*[02:15:06.040225][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 23
+*[02:15:06.099789][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 18
+[02:15:06.116789][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 32
+[02:15:06.143792][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 22
+*[02:15:06.155296][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 29
+[02:15:06.179988][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 31
+[02:15:06.193988][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 34
+[02:15:06.198988][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 17
+*[02:15:06.241991][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 32
+*[02:15:06.264595][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 27
+[02:15:06.265595][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 32
+[02:15:06.285597][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 32
+[02:15:06.307036][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 32
+*[02:15:06.330036][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 20
+*[02:15:06.358191][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 34
+**[02:15:06.456358][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 34
+[02:15:06.458358][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 34
+*[02:15:06.527159][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 25
+*[02:15:06.532159][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 32
+[02:15:06.535161][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 24
+**[02:15:06.681251][info] robustRelativePose: no sufficient coverage (the model does not support enough samples): 27
+*******
+[02:15:07.150011][info] Initial pair is:
+	- [A] view id: 330542349, filepath: C:/Users/prodis/Videos/capture_mov_lab2/frame_0027.jpg
+	- [B] view id: 1876520656, filepath: C:/Users/prodis/Videos/capture_mov_lab2/frame_0060.jpg
+[02:15:07.151014][info] 308 matches in the image pair for the initial pose estimation.
+[02:15:07.206816][info] Bundle adjustment start.
+[02:15:07.206816][info] Start bundle adjustment iteration: 0
+[02:15:07.206816][info] BundleAdjustmentCeres::adjust start
+[02:15:07.209925][info] BundleAdjustmentCeres::adjust end
+[02:15:07.210955][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.0025064 s
+	- poses:
+	    - # refined:  2
+	    - # constant: 0
+	    - # ignored:  0
+	- landmarks:
+	    - # refined:  276
+	    - # constant: 0
+	    - # ignored:  0
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 1
+	    - # ignored:  0
+	- # residual blocks: 552
+	- # successful iterations: 3
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.313277
+	- final   RMSE: 0.24516
+[02:15:07.210955][info] Remove outliers: 
+	- # outliers residual error: 0
+	- # outliers angular error: 0
+[02:15:07.211484][info] Bundle adjustment iteration: 0 took 4 msec.
+[02:15:07.211484][info] Bundle adjustment with 1 iterations took 4 msec.
+[02:15:07.211484][info] Initial pair is: 330542349, 1876520656
+[02:15:07.211484][info] Begin Incremental Reconstruction:
+	- mode: SfM augmentation
+	- # images in input: 306
+	- # landmarks in input: 138
+	- # cameras already calibrated: 2
+[02:15:07.211484][info] Incremental Reconstruction start iteration 0:
+	- # number of resection groups: 1
+	- # number of poses: 2
+	- # number of landmarks: 138
+[02:15:07.212581][info] Update Reconstruction:
+	- resection id: 1
+	- # images in the resection group: 1
+	- # images remaining: 304
+[02:15:07.212581][info] [3/306] Robust Resection of view: 329409221
+[02:15:07.270648][info] BundleAdjustmentCeres::adjust start
+[02:15:07.271673][info] BundleAdjustmentCeres::adjust end
+[02:15:07.275586][info] Bundle adjustment start.
+[02:15:07.275586][info] Start bundle adjustment iteration: 0
+[02:15:07.275586][info] BundleAdjustmentCeres::adjust start
+[02:15:07.354386][info] BundleAdjustmentCeres::adjust end
+[02:15:07.356389][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.0780442 s
+	- poses:
+	    - # refined:  3
+	    - # constant: 0
+	    - # ignored:  0
+	- landmarks:
+	    - # refined:  916
+	    - # constant: 0
+	    - # ignored:  0
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 0
+	    - # ignored:  0
+	- # residual blocks: 1832
+	- # successful iterations: 31
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.443595
+	- final   RMSE: 0.356991
+[02:15:07.356389][info] Remove outliers: 
+	- # outliers residual error: 0
+	- # outliers angular error: 0
+[02:15:07.356389][info] Bundle adjustment iteration: 0 took 81 msec.
+[02:15:07.356389][info] Bundle adjustment with 1 iterations took 81 msec.
+[02:15:07.358893][info] Update Reconstruction:
+	- resection id: 2
+	- # images in the resection group: 1
+	- # images remaining: 303
+[02:15:07.358893][info] [4/306] Robust Resection of view: 1560239079
+[02:15:07.485862][info] BundleAdjustmentCeres::adjust start
+[02:15:07.489860][info] BundleAdjustmentCeres::adjust end
+[02:15:07.497428][info] Bundle adjustment start.
+[02:15:07.497428][info] Start bundle adjustment iteration: 0
+[02:15:07.497428][info] BundleAdjustmentCeres::adjust start
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+W20261124 02:15:07.615539 17728 levenberg_marquardt_strategy.cc:123] Linear solver failure. Failed to compute a step: Eigen failure. Unable to perform dense Cholesky factorization.
+W20261124 02:15:07.619605 17728 levenberg_marquardt_strategy.cc:123] Linear solver failure. Failed to compute a step: Eigen failure. Unable to perform dense Cholesky factorization.
+W20261124 02:15:07.623828 17728 levenberg_marquardt_strategy.cc:123] Linear solver failure. Failed to compute a step: Eigen failure. Unable to perform dense Cholesky factorization.
+[02:15:07.626054][info] BundleAdjustmentCeres::adjust end
+[02:15:07.627058][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.126563 s
+	- poses:
+	    - # refined:  4
+	    - # constant: 0
+	    - # ignored:  0
+	- landmarks:
+	    - # refined:  1188
+	    - # constant: 0
+	    - # ignored:  0
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 0
+	    - # ignored:  0
+	- # residual blocks: 2376
+	- # successful iterations: 32
+	- # unsuccessful iterations: 3
+	- initial RMSE: 0.616806
+	- final   RMSE: 0.456595
+[02:15:07.627058][info] Remove outliers: 
+	- # outliers residual error: 6
+	- # outliers angular error: 0
+[02:15:07.627058][info] Bundle adjustment iteration: 0 took 130 msec.
+[02:15:07.627058][info] Bundle adjustment with 1 iterations took 130 msec.
+[02:15:07.629613][info] Update Reconstruction:
+	- resection id: 3
+	- # images in the resection group: 1
+	- # images remaining: 302
+[02:15:07.629613][info] [5/306] Robust Resection of view: 1597181342
+[02:15:07.806167][info] BundleAdjustmentCeres::adjust start
+[02:15:07.807168][info] BundleAdjustmentCeres::adjust end
+[02:15:07.812167][info] Bundle adjustment start.
+[02:15:07.812167][info] Start bundle adjustment iteration: 0
+[02:15:07.812167][info] BundleAdjustmentCeres::adjust start
+[02:15:07.872707][info] BundleAdjustmentCeres::adjust end
+[02:15:07.874789][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.0575671 s
+	- poses:
+	    - # refined:  5
+	    - # constant: 0
+	    - # ignored:  0
+	- landmarks:
+	    - # refined:  2647
+	    - # constant: 0
+	    - # ignored:  0
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 0
+	    - # ignored:  0
+	- # residual blocks: 5294
+	- # successful iterations: 8
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.524884
+	- final   RMSE: 0.414386
+[02:15:07.875303][info] Remove outliers: 
+	- # outliers residual error: 6
+	- # outliers angular error: 1
+[02:15:07.875820][info] Bundle adjustment iteration: 0 took 63 msec.
+[02:15:07.875820][info] Bundle adjustment with 1 iterations took 63 msec.
+[02:15:07.879154][info] Update Reconstruction:
+	- resection id: 4
+	- # images in the resection group: 1
+	- # images remaining: 301
+[02:15:07.880192][info] [6/306] Robust Resection of view: 1498634905
+[02:15:08.384700][info] BundleAdjustmentCeres::adjust start
+[02:15:08.386756][info] BundleAdjustmentCeres::adjust end
+[02:15:08.397954][info] Bundle adjustment start.
+[02:15:08.398954][info] Start bundle adjustment iteration: 0
+[02:15:08.398954][info] BundleAdjustmentCeres::adjust start
+[02:15:08.460249][info] BundleAdjustmentCeres::adjust end
+[02:15:08.462774][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.0575839 s
+	- poses:
+	    - # refined:  6
+	    - # constant: 0
+	    - # ignored:  0
+	- landmarks:
+	    - # refined:  3715
+	    - # constant: 0
+	    - # ignored:  0
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 0
+	    - # ignored:  0
+	- # residual blocks: 7430
+	- # successful iterations: 6
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.431487
+	- final   RMSE: 0.373812
+[02:15:08.463777][info] Remove outliers: 
+	- # outliers residual error: 4
+	- # outliers angular error: 0
+[02:15:08.463777][info] Bundle adjustment iteration: 0 took 65 msec.
+[02:15:08.463777][info] Bundle adjustment with 1 iterations took 65 msec.
+[02:15:08.466281][info] Update Reconstruction:
+	- resection id: 5
+	- # images in the resection group: 1
+	- # images remaining: 300
+[02:15:08.467281][info] [7/306] Robust Resection of view: 1544541966
+[02:15:08.795041][info] BundleAdjustmentCeres::adjust start
+[02:15:08.796608][info] BundleAdjustmentCeres::adjust end
+[02:15:08.803622][info] Bundle adjustment start.
+[02:15:08.803622][info] Start bundle adjustment iteration: 0
+[02:15:08.803622][info] BundleAdjustmentCeres::adjust start
+[02:15:08.895594][info] BundleAdjustmentCeres::adjust end
+[02:15:08.897647][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.0866497 s
+	- poses:
+	    - # refined:  7
+	    - # constant: 0
+	    - # ignored:  0
+	- landmarks:
+	    - # refined:  4814
+	    - # constant: 0
+	    - # ignored:  0
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 0
+	    - # ignored:  0
+	- # residual blocks: 9628
+	- # successful iterations: 7
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.428642
+	- final   RMSE: 0.377957
+[02:15:08.898670][info] Remove outliers: 
+	- # outliers residual error: 5
+	- # outliers angular error: 1
+[02:15:08.898670][info] Bundle adjustment iteration: 0 took 94 msec.
+[02:15:08.898670][info] Bundle adjustment with 1 iterations took 95 msec.
+[02:15:08.901201][info] Update Reconstruction:
+	- resection id: 6
+	- # images in the resection group: 1
+	- # images remaining: 299
+[02:15:08.901714][info] [8/306] Robust Resection of view: 1548515414
+[02:15:09.150926][info] BundleAdjustmentCeres::adjust start
+[02:15:09.151981][info] BundleAdjustmentCeres::adjust end
+[02:15:09.161041][info] Bundle adjustment start.
+[02:15:09.161559][info] Start bundle adjustment iteration: 0
+[02:15:09.161559][info] BundleAdjustmentCeres::adjust start
+[02:15:09.251417][info] BundleAdjustmentCeres::adjust end
+[02:15:09.253417][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.0841711 s
+	- poses:
+	    - # refined:  8
+	    - # constant: 0
+	    - # ignored:  0
+	- landmarks:
+	    - # refined:  5512
+	    - # constant: 0
+	    - # ignored:  0
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 0
+	    - # ignored:  0
+	- # residual blocks: 11024
+	- # successful iterations: 6
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.475498
+	- final   RMSE: 0.437268
+[02:15:09.254419][info] Remove outliers: 
+	- # outliers residual error: 20
+	- # outliers angular error: 1
+[02:15:09.254419][info] Bundle adjustment iteration: 0 took 93 msec.
+[02:15:09.254419][info] Bundle adjustment with 1 iterations took 93 msec.
+[02:15:09.257418][info] Update Reconstruction:
+	- resection id: 7
+	- # images in the resection group: 1
+	- # images remaining: 298
+[02:15:09.258417][info] [9/306] Robust Resection of view: 1195607974
+[02:15:09.604862][info] BundleAdjustmentCeres::adjust start
+[02:15:09.606866][info] BundleAdjustmentCeres::adjust end
+[02:15:09.615618][info] Bundle adjustment start.
+[02:15:09.616137][info] Start bundle adjustment iteration: 0
+[02:15:09.616137][info] BundleAdjustmentCeres::adjust start
+[02:15:09.722287][info] BundleAdjustmentCeres::adjust end
+[02:15:09.724288][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.0993872 s
+	- poses:
+	    - # refined:  9
+	    - # constant: 0
+	    - # ignored:  0
+	- landmarks:
+	    - # refined:  6505
+	    - # constant: 0
+	    - # ignored:  0
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 0
+	    - # ignored:  0
+	- # residual blocks: 13010
+	- # successful iterations: 6
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.46116
+	- final   RMSE: 0.425179
+[02:15:09.726290][info] Remove outliers: 
+	- # outliers residual error: 10
+	- # outliers angular error: 1
+[02:15:09.726290][info] Bundle adjustment iteration: 0 took 110 msec.
+[02:15:09.726290][info] Bundle adjustment with 1 iterations took 110 msec.
+[02:15:09.729288][info] Update Reconstruction:
+	- resection id: 8
+	- # images in the resection group: 1
+	- # images remaining: 297
+[02:15:09.730288][info] [10/306] Robust Resection of view: 1880371197
+[02:15:10.069375][info] BundleAdjustmentCeres::adjust start
+[02:15:10.071370][info] BundleAdjustmentCeres::adjust end
+[02:15:10.079420][info] Bundle adjustment start.
+[02:15:10.080421][info] Start bundle adjustment iteration: 0
+[02:15:10.080421][info] BundleAdjustmentCeres::adjust start
+[02:15:10.199584][info] BundleAdjustmentCeres::adjust end
+[02:15:10.202584][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.112079 s
+	- poses:
+	    - # refined:  10
+	    - # constant: 0
+	    - # ignored:  0
+	- landmarks:
+	    - # refined:  7497
+	    - # constant: 0
+	    - # ignored:  0
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 0
+	    - # ignored:  0
+	- # residual blocks: 14994
+	- # successful iterations: 6
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.491304
+	- final   RMSE: 0.446407
+[02:15:10.203583][info] Remove outliers: 
+	- # outliers residual error: 15
+	- # outliers angular error: 0
+[02:15:10.203583][info] Bundle adjustment iteration: 0 took 123 msec.
+[02:15:10.203583][info] Bundle adjustment with 1 iterations took 124 msec.
+[02:15:10.207583][info] Update Reconstruction:
+	- resection id: 9
+	- # images in the resection group: 1
+	- # images remaining: 296
+[02:15:10.207583][info] [11/306] Robust Resection of view: 2142513240
+[02:15:10.625783][info] BundleAdjustmentCeres::adjust start
+[02:15:10.627783][info] BundleAdjustmentCeres::adjust end
+[02:15:10.637237][info] Bundle adjustment start.
+[02:15:10.637747][info] Start bundle adjustment iteration: 0
+[02:15:10.637747][info] BundleAdjustmentCeres::adjust start
+[02:15:10.771562][info] BundleAdjustmentCeres::adjust end
+[02:15:10.774562][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.125428 s
+	- poses:
+	    - # refined:  11
+	    - # constant: 0
+	    - # ignored:  0
+	- landmarks:
+	    - # refined:  8341
+	    - # constant: 0
+	    - # ignored:  0
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 0
+	    - # ignored:  0
+	- # residual blocks: 16682
+	- # successful iterations: 6
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.51264
+	- final   RMSE: 0.481428
+[02:15:10.776561][info] Remove outliers: 
+	- # outliers residual error: 36
+	- # outliers angular error: 0
+[02:15:10.776561][info] Bundle adjustment iteration: 0 took 139 msec.
+[02:15:10.776561][info] Bundle adjustment with 1 iterations took 139 msec.
+[02:15:10.780561][info] Update Reconstruction:
+	- resection id: 10
+	- # images in the resection group: 1
+	- # images remaining: 295
+[02:15:10.781560][info] [12/306] Robust Resection of view: 38658678
+[02:15:11.222669][info] BundleAdjustmentCeres::adjust start
+[02:15:11.224663][info] BundleAdjustmentCeres::adjust end
+[02:15:11.235661][info] Bundle adjustment start.
+[02:15:11.235661][info] Start bundle adjustment iteration: 0
+[02:15:11.235661][info] BundleAdjustmentCeres::adjust start
+[02:15:11.392064][info] BundleAdjustmentCeres::adjust end
+[02:15:11.396068][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.146615 s
+	- poses:
+	    - # refined:  12
+	    - # constant: 0
+	    - # ignored:  0
+	- landmarks:
+	    - # refined:  9553
+	    - # constant: 0
+	    - # ignored:  0
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 0
+	    - # ignored:  0
+	- # residual blocks: 19106
+	- # successful iterations: 6
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.507657
+	- final   RMSE: 0.463154
+[02:15:11.398075][info] Remove outliers: 
+	- # outliers residual error: 20
+	- # outliers angular error: 0
+[02:15:11.398075][info] Bundle adjustment iteration: 0 took 162 msec.
+[02:15:11.398075][info] Bundle adjustment with 1 iterations took 162 msec.
+[02:15:11.402067][info] Update Reconstruction:
+	- resection id: 11
+	- # images in the resection group: 1
+	- # images remaining: 294
+[02:15:11.403067][info] [13/306] Robust Resection of view: 1915102783
+[02:15:11.904557][info] BundleAdjustmentCeres::adjust start
+[02:15:11.907061][info] BundleAdjustmentCeres::adjust end
+[02:15:11.920223][info] Bundle adjustment start.
+[02:15:11.921223][info] Start bundle adjustment iteration: 0
+[02:15:11.921223][info] BundleAdjustmentCeres::adjust start
+[02:15:12.095391][info] BundleAdjustmentCeres::adjust end
+[02:15:12.098395][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.16329 s
+	- poses:
+	    - # refined:  13
+	    - # constant: 0
+	    - # ignored:  0
+	- landmarks:
+	    - # refined:  10392
+	    - # constant: 0
+	    - # ignored:  0
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 0
+	    - # ignored:  0
+	- # residual blocks: 20784
+	- # successful iterations: 5
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.490097
+	- final   RMSE: 0.462386
+[02:15:12.100403][info] Remove outliers: 
+	- # outliers residual error: 17
+	- # outliers angular error: 0
+[02:15:12.101394][info] Bundle adjustment iteration: 0 took 179 msec.
+[02:15:12.101394][info] Bundle adjustment with 1 iterations took 180 msec.
+[02:15:12.104394][info] Update Reconstruction:
+	- resection id: 12
+	- # images in the resection group: 1
+	- # images remaining: 293
+[02:15:12.105394][info] [14/306] Robust Resection of view: 1915963769
+[02:15:12.611428][info] BundleAdjustmentCeres::adjust start
+[02:15:12.614429][info] BundleAdjustmentCeres::adjust end
+[02:15:12.630428][info] Bundle adjustment start.
+[02:15:12.631428][info] Start bundle adjustment iteration: 0
+[02:15:12.631428][info] BundleAdjustmentCeres::adjust start
+[02:15:12.807270][info] BundleAdjustmentCeres::adjust end
+[02:15:12.812272][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.164959 s
+	- poses:
+	    - # refined:  14
+	    - # constant: 0
+	    - # ignored:  0
+	- landmarks:
+	    - # refined:  11239
+	    - # constant: 0
+	    - # ignored:  0
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 0
+	    - # ignored:  0
+	- # residual blocks: 22478
+	- # successful iterations: 6
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.490542
+	- final   RMSE: 0.462905
+[02:15:12.814628][info] Remove outliers: 
+	- # outliers residual error: 8
+	- # outliers angular error: 0
+[02:15:12.815267][info] Bundle adjustment iteration: 0 took 183 msec.
+[02:15:12.815267][info] Bundle adjustment with 1 iterations took 184 msec.
+[02:15:12.819266][info] Update Reconstruction:
+	- resection id: 13
+	- # images in the resection group: 1
+	- # images remaining: 292
+[02:15:12.819266][info] [15/306] Robust Resection of view: 1597917909
+[02:15:13.181171][info] BundleAdjustmentCeres::adjust start
+[02:15:13.183154][info] BundleAdjustmentCeres::adjust end
+[02:15:13.200438][info] Bundle adjustment start.
+[02:15:13.200438][info] Start bundle adjustment iteration: 0
+[02:15:13.200438][info] BundleAdjustmentCeres::adjust start
+[02:15:13.401263][info] BundleAdjustmentCeres::adjust end
+[02:15:13.405263][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.18783 s
+	- poses:
+	    - # refined:  15
+	    - # constant: 0
+	    - # ignored:  0
+	- landmarks:
+	    - # refined:  12282
+	    - # constant: 0
+	    - # ignored:  0
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 0
+	    - # ignored:  0
+	- # residual blocks: 24564
+	- # successful iterations: 6
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.534601
+	- final   RMSE: 0.506187
+[02:15:13.407306][info] Remove outliers: 
+	- # outliers residual error: 53
+	- # outliers angular error: 1
+[02:15:13.408309][info] Bundle adjustment iteration: 0 took 207 msec.
+[02:15:13.408309][info] Start bundle adjustment iteration: 1
+[02:15:13.408309][info] BundleAdjustmentCeres::adjust start
+[02:15:13.597357][info] BundleAdjustmentCeres::adjust end
+[02:15:13.600350][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.176368 s
+	- poses:
+	    - # refined:  15
+	    - # constant: 0
+	    - # ignored:  0
+	- landmarks:
+	    - # refined:  12219
+	    - # constant: 0
+	    - # ignored:  0
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 0
+	    - # ignored:  0
+	- # residual blocks: 24438
+	- # successful iterations: 6
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.463848
+	- final   RMSE: 0.458896
+[02:15:13.603357][info] Remove outliers: 
+	- # outliers residual error: 3
+	- # outliers angular error: 0
+[02:15:13.603357][info] Bundle adjustment iteration: 1 took 195 msec.
+[02:15:13.603357][info] Bundle adjustment with 2 iterations took 403 msec.
+[02:15:13.607350][info] Update Reconstruction:
+	- resection id: 14
+	- # images in the resection group: 1
+	- # images remaining: 291
+[02:15:13.608349][info] [16/306] Robust Resection of view: 61272734
+[02:15:14.122709][info] BundleAdjustmentCeres::adjust start
+[02:15:14.125709][info] BundleAdjustmentCeres::adjust end
+[02:15:14.143712][info] Bundle adjustment start.
+[02:15:14.144712][info] Start bundle adjustment iteration: 0
+[02:15:14.144712][info] BundleAdjustmentCeres::adjust start
+[02:15:14.354322][info] BundleAdjustmentCeres::adjust end
+[02:15:14.358137][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.195387 s
+	- poses:
+	    - # refined:  16
+	    - # constant: 0
+	    - # ignored:  0
+	- landmarks:
+	    - # refined:  13560
+	    - # constant: 0
+	    - # ignored:  0
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 0
+	    - # ignored:  0
+	- # residual blocks: 27120
+	- # successful iterations: 6
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.511188
+	- final   RMSE: 0.485722
+[02:15:14.360812][info] Remove outliers: 
+	- # outliers residual error: 31
+	- # outliers angular error: 0
+[02:15:14.361376][info] Bundle adjustment iteration: 0 took 216 msec.
+[02:15:14.361376][info] Bundle adjustment with 1 iterations took 217 msec.
+[02:15:14.365546][info] Update Reconstruction:
+	- resection id: 15
+	- # images in the resection group: 1
+	- # images remaining: 290
+[02:15:14.366579][info] [17/306] Robust Resection of view: 1883895175
+[02:15:14.892062][info] BundleAdjustmentCeres::adjust start
+[02:15:14.894230][info] BundleAdjustmentCeres::adjust end
+[02:15:14.917820][info] Bundle adjustment start.
+[02:15:14.917820][info] Start bundle adjustment iteration: 0
+[02:15:14.917820][info] BundleAdjustmentCeres::adjust start
+[02:15:15.127544][info] BundleAdjustmentCeres::adjust end
+[02:15:15.132536][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.194045 s
+	- poses:
+	    - # refined:  17
+	    - # constant: 0
+	    - # ignored:  0
+	- landmarks:
+	    - # refined:  14585
+	    - # constant: 0
+	    - # ignored:  0
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 0
+	    - # ignored:  0
+	- # residual blocks: 29170
+	- # successful iterations: 5
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.531564
+	- final   RMSE: 0.497781
+[02:15:15.135545][info] Remove outliers: 
+	- # outliers residual error: 29
+	- # outliers angular error: 0
+[02:15:15.135545][info] Bundle adjustment iteration: 0 took 217 msec.
+[02:15:15.135545][info] Bundle adjustment with 1 iterations took 218 msec.
+[02:15:15.139536][info] Update Reconstruction:
+	- resection id: 16
+	- # images in the resection group: 1
+	- # images remaining: 289
+[02:15:15.140541][info] [18/306] Robust Resection of view: 1885761644
+[02:15:15.711138][info] BundleAdjustmentCeres::adjust start
+[02:15:15.713130][info] BundleAdjustmentCeres::adjust end
+[02:15:15.738173][info] Bundle adjustment start.
+[02:15:15.738173][info] Start bundle adjustment iteration: 0
+[02:15:15.738173][info] BundleAdjustmentCeres::adjust start
+[02:15:15.943786][info] BundleAdjustmentCeres::adjust end
+[02:15:15.948785][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.189448 s
+	- poses:
+	    - # refined:  18
+	    - # constant: 0
+	    - # ignored:  0
+	- landmarks:
+	    - # refined:  15594
+	    - # constant: 0
+	    - # ignored:  0
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 0
+	    - # ignored:  0
+	- # residual blocks: 31188
+	- # successful iterations: 5
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.50912
+	- final   RMSE: 0.487173
+[02:15:15.951794][info] Remove outliers: 
+	- # outliers residual error: 26
+	- # outliers angular error: 0
+[02:15:15.951794][info] Bundle adjustment iteration: 0 took 213 msec.
+[02:15:15.951794][info] Bundle adjustment with 1 iterations took 214 msec.
+[02:15:15.956289][info] Update Reconstruction:
+	- resection id: 17
+	- # images in the resection group: 1
+	- # images remaining: 288
+[02:15:15.957295][info] [19/306] Robust Resection of view: 66396461
+[02:15:16.464679][info] BundleAdjustmentCeres::adjust start
+[02:15:16.466670][info] BundleAdjustmentCeres::adjust end
+[02:15:16.486670][info] Bundle adjustment start.
+[02:15:16.487670][info] Start bundle adjustment iteration: 0
+[02:15:16.487670][info] BundleAdjustmentCeres::adjust start
+[02:15:16.743202][info] BundleAdjustmentCeres::adjust end
+[02:15:16.748000][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.238344 s
+	- poses:
+	    - # refined:  19
+	    - # constant: 0
+	    - # ignored:  0
+	- landmarks:
+	    - # refined:  16729
+	    - # constant: 0
+	    - # ignored:  0
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 0
+	    - # ignored:  0
+	- # residual blocks: 33458
+	- # successful iterations: 6
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.518273
+	- final   RMSE: 0.498112
+[02:15:16.751696][info] Remove outliers: 
+	- # outliers residual error: 37
+	- # outliers angular error: 0
+[02:15:16.751696][info] Bundle adjustment iteration: 0 took 264 msec.
+[02:15:16.751696][info] Bundle adjustment with 1 iterations took 264 msec.
+[02:15:16.755809][info] Update Reconstruction:
+	- resection id: 18
+	- # images in the resection group: 1
+	- # images remaining: 287
+[02:15:16.757453][info] [20/306] Robust Resection of view: 1204865399
+[02:15:17.340636][info] BundleAdjustmentCeres::adjust start
+[02:15:17.342627][info] BundleAdjustmentCeres::adjust end
+[02:15:17.365297][info] Bundle adjustment start.
+[02:15:17.366298][info] Start bundle adjustment iteration: 0
+[02:15:17.366298][info] BundleAdjustmentCeres::adjust start
+[02:15:17.655617][info] BundleAdjustmentCeres::adjust end
+[02:15:17.660667][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.270888 s
+	- poses:
+	    - # refined:  20
+	    - # constant: 0
+	    - # ignored:  0
+	- landmarks:
+	    - # refined:  17953
+	    - # constant: 0
+	    - # ignored:  0
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 0
+	    - # ignored:  0
+	- # residual blocks: 35906
+	- # successful iterations: 6
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.526298
+	- final   RMSE: 0.500526
+[02:15:17.664666][info] Remove outliers: 
+	- # outliers residual error: 32
+	- # outliers angular error: 0
+[02:15:17.664666][info] Bundle adjustment iteration: 0 took 298 msec.
+[02:15:17.664666][info] Bundle adjustment with 1 iterations took 299 msec.
+[02:15:17.668666][info] Update Reconstruction:
+	- resection id: 19
+	- # images in the resection group: 1
+	- # images remaining: 286
+[02:15:17.669666][info] [21/306] Robust Resection of view: 1203412446
+[02:15:18.398367][info] BundleAdjustmentCeres::adjust start
+[02:15:18.401020][info] BundleAdjustmentCeres::adjust end
+[02:15:18.427335][info] Bundle adjustment start.
+[02:15:18.428384][info] Start bundle adjustment iteration: 0
+[02:15:18.428384][info] BundleAdjustmentCeres::adjust start
+[02:15:18.686647][info] BundleAdjustmentCeres::adjust end
+[02:15:18.691915][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.237773 s
+	- poses:
+	    - # refined:  21
+	    - # constant: 0
+	    - # ignored:  0
+	- landmarks:
+	    - # refined:  19578
+	    - # constant: 0
+	    - # ignored:  0
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 0
+	    - # ignored:  0
+	- # residual blocks: 39156
+	- # successful iterations: 5
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.518301
+	- final   RMSE: 0.489582
+[02:15:18.696619][info] Remove outliers: 
+	- # outliers residual error: 19
+	- # outliers angular error: 0
+[02:15:18.697133][info] Bundle adjustment iteration: 0 took 268 msec.
+[02:15:18.697133][info] Bundle adjustment with 1 iterations took 269 msec.
+[02:15:18.702311][info] Update Reconstruction:
+	- resection id: 20
+	- # images in the resection group: 1
+	- # images remaining: 285
+[02:15:18.703866][info] [22/306] Robust Resection of view: 2131451430
+[02:15:19.663056][info] BundleAdjustmentCeres::adjust start
+[02:15:19.666056][info] BundleAdjustmentCeres::adjust end
+[02:15:19.699046][info] Bundle adjustment start.
+[02:15:19.700047][info] Start bundle adjustment iteration: 0
+[02:15:19.700047][info] BundleAdjustmentCeres::adjust start
+[02:15:19.938923][info] BundleAdjustmentCeres::adjust end
+[02:15:19.944950][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.217847 s
+	- poses:
+	    - # refined:  22
+	    - # constant: 0
+	    - # ignored:  0
+	- landmarks:
+	    - # refined:  21150
+	    - # constant: 0
+	    - # ignored:  0
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 0
+	    - # ignored:  0
+	- # residual blocks: 42300
+	- # successful iterations: 4
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.519192
+	- final   RMSE: 0.491518
+[02:15:19.949966][info] Remove outliers: 
+	- # outliers residual error: 18
+	- # outliers angular error: 0
+[02:15:19.949966][info] Bundle adjustment iteration: 0 took 250 msec.
+[02:15:19.949966][info] Bundle adjustment with 1 iterations took 251 msec.
+[02:15:19.955952][info] Update Reconstruction:
+	- resection id: 21
+	- # images in the resection group: 1
+	- # images remaining: 284
+[02:15:19.956956][info] [23/306] Robust Resection of view: 1142497646
+[02:15:20.594732][info] BundleAdjustmentCeres::adjust start
+[02:15:20.596873][info] BundleAdjustmentCeres::adjust end
+[02:15:20.619251][info] Bundle adjustment start.
+[02:15:20.620251][info] Start bundle adjustment iteration: 0
+[02:15:20.620251][info] BundleAdjustmentCeres::adjust start
+[02:15:20.991882][info] BundleAdjustmentCeres::adjust end
+[02:15:20.997883][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.347761 s
+	- poses:
+	    - # refined:  23
+	    - # constant: 0
+	    - # ignored:  0
+	- landmarks:
+	    - # refined:  22880
+	    - # constant: 0
+	    - # ignored:  0
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 0
+	    - # ignored:  0
+	- # residual blocks: 45760
+	- # successful iterations: 6
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.508589
+	- final   RMSE: 0.487793
+[02:15:21.002979][info] Remove outliers: 
+	- # outliers residual error: 29
+	- # outliers angular error: 0
+[02:15:21.003775][info] Bundle adjustment iteration: 0 took 383 msec.
+[02:15:21.003775][info] Bundle adjustment with 1 iterations took 384 msec.
+[02:15:21.011545][info] Update Reconstruction:
+	- resection id: 22
+	- # images in the resection group: 1
+	- # images remaining: 283
+[02:15:21.012545][info] [24/306] Robust Resection of view: 896892380
+[02:15:21.675735][info] BundleAdjustmentCeres::adjust start
+[02:15:21.677727][info] BundleAdjustmentCeres::adjust end
+[02:15:21.708727][info] Bundle adjustment start.
+[02:15:21.709728][info] Start bundle adjustment iteration: 0
+[02:15:21.709728][info] BundleAdjustmentCeres::adjust start
+[02:15:22.048448][info] BundleAdjustmentCeres::adjust end
+[02:15:22.054448][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.311428 s
+	- poses:
+	    - # refined:  24
+	    - # constant: 0
+	    - # ignored:  0
+	- landmarks:
+	    - # refined:  24172
+	    - # constant: 0
+	    - # ignored:  0
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 0
+	    - # ignored:  0
+	- # residual blocks: 48344
+	- # successful iterations: 5
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.504127
+	- final   RMSE: 0.484909
+[02:15:22.059447][info] Remove outliers: 
+	- # outliers residual error: 16
+	- # outliers angular error: 0
+[02:15:22.060441][info] Bundle adjustment iteration: 0 took 350 msec.
+[02:15:22.060441][info] Bundle adjustment with 1 iterations took 351 msec.
+[02:15:22.068949][info] Update Reconstruction:
+	- resection id: 23
+	- # images in the resection group: 1
+	- # images remaining: 282
+[02:15:22.069947][info] [25/306] Robust Resection of view: 1200452342
+[02:15:22.692010][info] BundleAdjustmentCeres::adjust start
+[02:15:22.694181][info] BundleAdjustmentCeres::adjust end
+[02:15:22.726726][info] Bundle adjustment start.
+[02:15:22.727727][info] Start bundle adjustment iteration: 0
+[02:15:22.727727][info] BundleAdjustmentCeres::adjust start
+[02:15:23.090082][info] BundleAdjustmentCeres::adjust end
+[02:15:23.097712][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.333252 s
+	- poses:
+	    - # refined:  25
+	    - # constant: 0
+	    - # ignored:  0
+	- landmarks:
+	    - # refined:  25816
+	    - # constant: 0
+	    - # ignored:  0
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 0
+	    - # ignored:  0
+	- # residual blocks: 51632
+	- # successful iterations: 5
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.520083
+	- final   RMSE: 0.499753
+[02:15:23.102944][info] Remove outliers: 
+	- # outliers residual error: 40
+	- # outliers angular error: 0
+[02:15:23.104002][info] Bundle adjustment iteration: 0 took 376 msec.
+[02:15:23.104002][info] Bundle adjustment with 1 iterations took 377 msec.
+[02:15:23.112902][info] Update Reconstruction:
+	- resection id: 24
+	- # images in the resection group: 1
+	- # images remaining: 281
+[02:15:23.115007][info] [26/306] Robust Resection of view: 1202598421
+[02:15:23.924477][info] BundleAdjustmentCeres::adjust start
+[02:15:23.928492][info] BundleAdjustmentCeres::adjust end
+[02:15:23.979554][info] Bundle adjustment start.
+[02:15:23.981062][info] Start bundle adjustment iteration: 0
+[02:15:23.981062][info] BundleAdjustmentCeres::adjust start
+[02:15:24.389000][info] BundleAdjustmentCeres::adjust end
+[02:15:24.398019][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.376229 s
+	- poses:
+	    - # refined:  26
+	    - # constant: 0
+	    - # ignored:  0
+	- landmarks:
+	    - # refined:  28003
+	    - # constant: 0
+	    - # ignored:  0
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 0
+	    - # ignored:  0
+	- # residual blocks: 56006
+	- # successful iterations: 5
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.523549
+	- final   RMSE: 0.502581
+[02:15:24.404011][info] Remove outliers: 
+	- # outliers residual error: 53
+	- # outliers angular error: 0
+[02:15:24.404011][info] Bundle adjustment iteration: 0 took 423 msec.
+[02:15:24.404011][info] Start bundle adjustment iteration: 1
+[02:15:24.404011][info] BundleAdjustmentCeres::adjust start
+[02:15:24.794143][info] BundleAdjustmentCeres::adjust end
+[02:15:24.803135][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.357092 s
+	- poses:
+	    - # refined:  26
+	    - # constant: 0
+	    - # ignored:  0
+	- landmarks:
+	    - # refined:  27940
+	    - # constant: 0
+	    - # ignored:  0
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 0
+	    - # ignored:  0
+	- # residual blocks: 55880
+	- # successful iterations: 5
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.489172
+	- final   RMSE: 0.488365
+[02:15:24.809135][info] Remove outliers: 
+	- # outliers residual error: 6
+	- # outliers angular error: 0
+[02:15:24.810135][info] Bundle adjustment iteration: 1 took 405 msec.
+[02:15:24.810135][info] Bundle adjustment with 2 iterations took 830 msec.
+[02:15:24.816135][info] Update Reconstruction:
+	- resection id: 25
+	- # images in the resection group: 1
+	- # images remaining: 280
+[02:15:24.817135][info] [27/306] Robust Resection of view: 1190472540
+[02:15:25.532384][info] BundleAdjustmentCeres::adjust start
+[02:15:25.534374][info] BundleAdjustmentCeres::adjust end
+[02:15:25.571971][info] Bundle adjustment start.
+[02:15:25.573979][info] Start bundle adjustment iteration: 0
+[02:15:25.573979][info] BundleAdjustmentCeres::adjust start
+[02:15:26.086154][info] BundleAdjustmentCeres::adjust end
+[02:15:26.096146][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.478032 s
+	- poses:
+	    - # refined:  27
+	    - # constant: 0
+	    - # ignored:  0
+	- landmarks:
+	    - # refined:  29823
+	    - # constant: 0
+	    - # ignored:  0
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 0
+	    - # ignored:  0
+	- # residual blocks: 59646
+	- # successful iterations: 5
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.522907
+	- final   RMSE: 0.504357
+[02:15:26.102146][info] Remove outliers: 
+	- # outliers residual error: 58
+	- # outliers angular error: 0
+[02:15:26.102146][info] Bundle adjustment iteration: 0 took 528 msec.
+[02:15:26.102146][info] Start bundle adjustment iteration: 1
+[02:15:26.102146][info] BundleAdjustmentCeres::adjust start
+[02:15:26.448647][info] BundleAdjustmentCeres::adjust end
+[02:15:26.458661][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.311211 s
+	- poses:
+	    - # refined:  27
+	    - # constant: 0
+	    - # ignored:  0
+	- landmarks:
+	    - # refined:  29760
+	    - # constant: 0
+	    - # ignored:  0
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 0
+	    - # ignored:  0
+	- # residual blocks: 59520
+	- # successful iterations: 4
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.490825
+	- final   RMSE: 0.489928
+[02:15:26.464654][info] Remove outliers: 
+	- # outliers residual error: 2
+	- # outliers angular error: 0
+[02:15:26.465653][info] Bundle adjustment iteration: 1 took 362 msec.
+[02:15:26.465653][info] Bundle adjustment with 2 iterations took 892 msec.
+[02:15:26.471159][info] Update Reconstruction:
+	- resection id: 26
+	- # images in the resection group: 1
+	- # images remaining: 279
+[02:15:26.472159][info] [28/306] Robust Resection of view: 1020807552
+[02:15:27.105022][info] BundleAdjustmentCeres::adjust start
+[02:15:27.107646][info] BundleAdjustmentCeres::adjust end
+[02:15:27.141123][info] Bundle adjustment start.
+[02:15:27.142659][info] Start bundle adjustment iteration: 0
+[02:15:27.142659][info] BundleAdjustmentCeres::adjust start
+[02:15:27.702344][info] BundleAdjustmentCeres::adjust end
+[02:15:27.712336][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.524587 s
+	- poses:
+	    - # refined:  28
+	    - # constant: 0
+	    - # ignored:  0
+	- landmarks:
+	    - # refined:  31057
+	    - # constant: 0
+	    - # ignored:  0
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 0
+	    - # ignored:  0
+	- # residual blocks: 62114
+	- # successful iterations: 5
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.517969
+	- final   RMSE: 0.50506
+[02:15:27.718352][info] Remove outliers: 
+	- # outliers residual error: 47
+	- # outliers angular error: 0
+[02:15:27.719335][info] Bundle adjustment iteration: 0 took 576 msec.
+[02:15:27.719335][info] Bundle adjustment with 1 iterations took 578 msec.
+[02:15:27.725335][info] Update Reconstruction:
+	- resection id: 27
+	- # images in the resection group: 1
+	- # images remaining: 278
+[02:15:27.727335][info] [29/306] Robust Resection of view: 892809033
+[02:15:28.529793][info] BundleAdjustmentCeres::adjust start
+[02:15:28.532798][info] BundleAdjustmentCeres::adjust end
+[02:15:28.569574][info] Bundle adjustment start.
+[02:15:28.571574][info] Start bundle adjustment iteration: 0
+[02:15:28.571574][info] BundleAdjustmentCeres::adjust start
+[02:15:29.016499][info] BundleAdjustmentCeres::adjust end
+[02:15:29.027568][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.408668 s
+	- poses:
+	    - # refined:  29
+	    - # constant: 0
+	    - # ignored:  0
+	- landmarks:
+	    - # refined:  32673
+	    - # constant: 0
+	    - # ignored:  0
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 0
+	    - # ignored:  0
+	- # residual blocks: 65346
+	- # successful iterations: 5
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.51441
+	- final   RMSE: 0.499266
+[02:15:29.034295][info] Remove outliers: 
+	- # outliers residual error: 25
+	- # outliers angular error: 0
+[02:15:29.035040][info] Bundle adjustment iteration: 0 took 463 msec.
+[02:15:29.035040][info] Bundle adjustment with 1 iterations took 464 msec.
+[02:15:29.041750][info] Update Reconstruction:
+	- resection id: 28
+	- # images in the resection group: 1
+	- # images remaining: 277
+[02:15:29.043808][info] [30/306] Robust Resection of view: 1020191228
+[02:15:29.944991][info] BundleAdjustmentCeres::adjust start
+[02:15:29.946982][info] BundleAdjustmentCeres::adjust end
+[02:15:29.951981][info] Update Reconstruction:
+	- resection id: 28
+	- # images in the resection group: 30
+	- # images remaining: 276
+[02:15:29.952991][info] [31/306] Robust Resection of view: 366207360
+[02:15:29.952991][info] [31/306] Robust Resection of view: 514505069
+[02:15:29.953982][info] [31/306] Robust Resection of view: 653293516
+[02:15:29.953982][info] [31/306] Robust Resection of view: 377721127
+[02:15:29.953982][info] [31/306] Robust Resection of view: 342421603
+[02:15:29.953982][info] [31/306] Robust Resection of view: 319912864
+[02:15:29.953982][info] [31/306] Robust Resection of view: 1007222759
+[02:15:29.953982][info] [31/306] Robust Resection of view: 1021566334
+[02:15:29.953982][info] [31/306] Robust Resection of view: 364275400
+[02:15:29.953982][info] [31/306] Robust Resection of view: 506757873
+[02:15:29.953982][info] [31/306] Robust Resection of view: 1867112780
+[02:15:29.953982][info] [31/306] Robust Resection of view: 319072483
+[02:15:29.953982][info] [31/306] Robust Resection of view: 507845180
+[02:15:29.953982][info] [31/306] Robust Resection of view: 648976886
+[02:15:29.953982][info] [31/306] Robust Resection of view: 1016196322
+[02:15:29.953982][info] [31/306] Robust Resection of view: 1828710600
+[02:15:29.953982][info] [31/306] Robust Resection of view: 927622958
+[02:15:29.953982][info] [31/306] Robust Resection of view: 1013384679
+[02:15:29.953982][info] [31/306] Robust Resection of view: 1820466216
+[02:15:29.953982][info] [31/306] Robust Resection of view: 454658732
+[02:15:29.953982][info] [31/306] Robust Resection of view: 644345965
+[02:15:29.953982][info] [31/306] Robust Resection of view: 339010121
+[02:15:29.954985][info] [31/306] Robust Resection of view: 485916628
+[02:15:29.953982][info] [31/306] Robust Resection of view: 1557284909
+[02:15:30.086545][info] BundleAdjustmentCeres::adjust start
+[02:15:30.087546][info] BundleAdjustmentCeres::adjust end
+[02:15:30.108546][info] BundleAdjustmentCeres::adjust start
+[02:15:30.109547][info] BundleAdjustmentCeres::adjust end
+[02:15:30.112546][info] BundleAdjustmentCeres::adjust start
+[02:15:30.114546][info] BundleAdjustmentCeres::adjust end
+[02:15:30.120544][info] BundleAdjustmentCeres::adjust start
+[02:15:30.122546][info] BundleAdjustmentCeres::adjust end
+[02:15:30.134544][info] BundleAdjustmentCeres::adjust start
+[02:15:30.135545][info] BundleAdjustmentCeres::adjust end
+[02:15:30.139548][info] BundleAdjustmentCeres::adjust start
+[02:15:30.140547][info] BundleAdjustmentCeres::adjust end
+[02:15:30.144552][info] BundleAdjustmentCeres::adjust start
+[02:15:30.145552][info] BundleAdjustmentCeres::adjust start
+[02:15:30.146553][info] BundleAdjustmentCeres::adjust end
+[02:15:30.146553][info] BundleAdjustmentCeres::adjust end
+[02:15:30.162740][info] BundleAdjustmentCeres::adjust start
+[02:15:30.163763][info] BundleAdjustmentCeres::adjust start
+[02:15:30.163763][info] BundleAdjustmentCeres::adjust start
+[02:15:30.164313][info] BundleAdjustmentCeres::adjust end
+[02:15:30.165343][info] BundleAdjustmentCeres::adjust end
+[02:15:30.165343][info] BundleAdjustmentCeres::adjust end
+[02:15:30.186609][info] BundleAdjustmentCeres::adjust start
+[02:15:30.187611][info] BundleAdjustmentCeres::adjust end
+[02:15:30.188610][info] BundleAdjustmentCeres::adjust start
+[02:15:30.189610][info] BundleAdjustmentCeres::adjust end
+[02:15:30.192610][info] BundleAdjustmentCeres::adjust start
+[02:15:30.193610][info] BundleAdjustmentCeres::adjust end
+[02:15:30.242609][info] BundleAdjustmentCeres::adjust start
+[02:15:30.244610][info] BundleAdjustmentCeres::adjust end
+[02:15:30.278658][info] BundleAdjustmentCeres::adjust start
+[02:15:30.280658][info] BundleAdjustmentCeres::adjust end
+[02:15:30.296658][info] BundleAdjustmentCeres::adjust start
+[02:15:30.297657][info] BundleAdjustmentCeres::adjust end
+[02:15:30.372991][info] BundleAdjustmentCeres::adjust start
+[02:15:30.372991][info] BundleAdjustmentCeres::adjust start
+[02:15:30.374990][info] BundleAdjustmentCeres::adjust end
+[02:15:30.374990][info] BundleAdjustmentCeres::adjust end
+[02:15:30.378990][info] [50/306] Robust Resection of view: 393408966
+[02:15:30.378990][info] [50/306] Robust Resection of view: 2146997950
+[02:15:30.413308][info] BundleAdjustmentCeres::adjust start
+[02:15:30.414894][info] BundleAdjustmentCeres::adjust end
+[02:15:30.475340][info] BundleAdjustmentCeres::adjust start
+[02:15:30.477476][info] BundleAdjustmentCeres::adjust end
+[02:15:30.480668][info] [52/306] Robust Resection of view: 1191329184
+[02:15:30.515190][info] BundleAdjustmentCeres::adjust start
+[02:15:30.517190][info] BundleAdjustmentCeres::adjust end
+[02:15:30.520191][info] [53/306] Robust Resection of view: 345390906
+[02:15:30.704784][info] BundleAdjustmentCeres::adjust start
+[02:15:30.706776][info] BundleAdjustmentCeres::adjust end
+[02:15:30.763346][info] BundleAdjustmentCeres::adjust start
+[02:15:30.766346][info] BundleAdjustmentCeres::adjust end
+[02:15:30.768346][info] [55/306] Robust Resection of view: 1886458019
+[02:15:30.789855][info] BundleAdjustmentCeres::adjust start
+[02:15:30.792853][info] BundleAdjustmentCeres::adjust end
+[02:15:30.796860][info] [56/306] Robust Resection of view: 378826281
+[02:15:30.828852][info] BundleAdjustmentCeres::adjust start
+[02:15:30.830852][info] BundleAdjustmentCeres::adjust end
+[02:15:30.962861][info] BundleAdjustmentCeres::adjust start
+[02:15:30.964860][info] BundleAdjustmentCeres::adjust end
+[02:15:31.009234][info] BundleAdjustmentCeres::adjust start
+[02:15:31.011224][info] BundleAdjustmentCeres::adjust end
+[02:15:31.376899][info] BundleAdjustmentCeres::adjust start
+[02:15:31.379889][info] BundleAdjustmentCeres::adjust end
+[02:15:31.645047][info] BundleAdjustmentCeres::adjust start
+[02:15:31.647038][info] BundleAdjustmentCeres::adjust end
+[02:15:31.917938][info] Bundle adjustment start.
+[02:15:31.929936][info] Start bundle adjustment iteration: 0
+[02:15:31.929936][info] BundleAdjustmentCeres::adjust start
+[02:15:33.576323][info] BundleAdjustmentCeres::adjust end
+[02:15:33.599854][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 1.56425 s
+	- poses:
+	    - # refined:  60
+	    - # constant: 0
+	    - # ignored:  0
+	- landmarks:
+	    - # refined:  67066
+	    - # constant: 0
+	    - # ignored:  0
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 0
+	    - # ignored:  0
+	- # residual blocks: 134132
+	- # successful iterations: 9
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.753563
+	- final   RMSE: 0.67934
+[02:15:33.614213][info] Remove outliers: 
+	- # outliers residual error: 1131
+	- # outliers angular error: 3
+[02:15:33.615213][info] Bundle adjustment iteration: 0 took 1685 msec.
+[02:15:33.616213][info] Start bundle adjustment iteration: 1
+[02:15:33.616213][info] BundleAdjustmentCeres::adjust start
+[02:15:34.443017][info] BundleAdjustmentCeres::adjust end
+[02:15:34.462027][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.738735 s
+	- poses:
+	    - # refined:  60
+	    - # constant: 0
+	    - # ignored:  0
+	- landmarks:
+	    - # refined:  65759
+	    - # constant: 0
+	    - # ignored:  0
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 0
+	    - # ignored:  0
+	- # residual blocks: 131518
+	- # successful iterations: 4
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.526012
+	- final   RMSE: 0.520682
+[02:15:34.475764][info] Remove outliers: 
+	- # outliers residual error: 37
+	- # outliers angular error: 2
+[02:15:34.477819][info] Bundle adjustment iteration: 1 took 861 msec.
+[02:15:34.477819][info] Bundle adjustment with 2 iterations took 2559 msec.
+[02:15:34.514268][info] Update Reconstruction:
+	- resection id: 29
+	- # images in the resection group: 30
+	- # images remaining: 246
+[02:15:34.516266][info] [61/306] Robust Resection of view: 1560256588
+[02:15:34.516266][info] [61/306] Robust Resection of view: 1553725116
+[02:15:34.516266][info] [61/306] Robust Resection of view: 62188633
+[02:15:34.516266][info] [61/306] Robust Resection of view: 1092411986
+[02:15:34.516266][info] [61/306] Robust Resection of view: 1711912063
+[02:15:34.516266][info] [61/306] Robust Resection of view: 577897107
+[02:15:34.516266][info] [61/306] Robust Resection of view: 577880029
+[02:15:34.517266][info] [61/306] Robust Resection of view: 584798751
+[02:15:34.517266][info] [61/306] Robust Resection of view: 1867398704
+[02:15:34.517266][info] [61/306] Robust Resection of view: 571467752
+[02:15:34.517266][info] [61/306] Robust Resection of view: 595841675
+[02:15:34.517266][info] [61/306] Robust Resection of view: 56786277
+[02:15:34.517266][info] [61/306] Robust Resection of view: 1599669439
+[02:15:34.517266][info] [61/306] Robust Resection of view: 591243803
+[02:15:34.517266][info] [61/306] Robust Resection of view: 1325016805
+[02:15:34.517266][info] [61/306] Robust Resection of view: 60169356
+[02:15:34.517266][info] [61/306] Robust Resection of view: 928764955
+[02:15:34.517266][info] [61/306] Robust Resection of view: 597490179
+[02:15:34.517266][info] [61/306] Robust Resection of view: 807444149
+[02:15:34.517266][info] [61/306] Robust Resection of view: 598682079
+[02:15:34.517266][info] [61/306] Robust Resection of view: 634600914
+[02:15:34.517266][info] [61/306] Robust Resection of view: 641723764
+[02:15:34.517266][info] [61/306] Robust Resection of view: 1714356317
+[02:15:34.516266][info] [61/306] Robust Resection of view: 1101162403
+[02:15:34.609135][info] BundleAdjustmentCeres::adjust start
+[02:15:34.611134][info] BundleAdjustmentCeres::adjust end
+[02:15:34.618135][info] BundleAdjustmentCeres::adjust start
+[02:15:34.620135][info] BundleAdjustmentCeres::adjust end
+[02:15:34.629135][info] BundleAdjustmentCeres::adjust start
+[02:15:34.631137][info] BundleAdjustmentCeres::adjust end
+[02:15:34.632136][info] BundleAdjustmentCeres::adjust start
+[02:15:34.633136][info] BundleAdjustmentCeres::adjust end
+[02:15:34.641138][info] BundleAdjustmentCeres::adjust start
+[02:15:34.642137][info] BundleAdjustmentCeres::adjust start
+[02:15:34.642137][info] BundleAdjustmentCeres::adjust end
+[02:15:34.643141][info] BundleAdjustmentCeres::adjust end
+[02:15:34.643141][info] BundleAdjustmentCeres::adjust start
+[02:15:34.645141][info] BundleAdjustmentCeres::adjust start
+[02:15:34.645141][info] BundleAdjustmentCeres::adjust end
+[02:15:34.646143][info] BundleAdjustmentCeres::adjust end
+[02:15:34.655140][info] BundleAdjustmentCeres::adjust start
+[02:15:34.655140][info] BundleAdjustmentCeres::adjust start
+[02:15:34.656142][info] BundleAdjustmentCeres::adjust end
+[02:15:34.656142][info] BundleAdjustmentCeres::adjust end
+[02:15:34.667178][info] BundleAdjustmentCeres::adjust start
+[02:15:34.667178][info] BundleAdjustmentCeres::adjust start
+[02:15:34.668179][info] BundleAdjustmentCeres::adjust end
+[02:15:34.668179][info] BundleAdjustmentCeres::adjust end
+[02:15:34.671179][info] BundleAdjustmentCeres::adjust start
+[02:15:34.671682][info] BundleAdjustmentCeres::adjust end
+[02:15:34.674685][info] BundleAdjustmentCeres::adjust start
+[02:15:34.675685][info] BundleAdjustmentCeres::adjust end
+[02:15:34.691685][info] BundleAdjustmentCeres::adjust start
+[02:15:34.691685][info] BundleAdjustmentCeres::adjust start
+[02:15:34.692685][info] BundleAdjustmentCeres::adjust end
+[02:15:34.692685][info] BundleAdjustmentCeres::adjust start
+[02:15:34.693686][info] BundleAdjustmentCeres::adjust end
+[02:15:34.694685][info] BundleAdjustmentCeres::adjust end
+[02:15:34.698685][info] [78/306] Robust Resection of view: 589797560
+[02:15:34.705686][info] BundleAdjustmentCeres::adjust start
+[02:15:34.706685][info] BundleAdjustmentCeres::adjust end
+[02:15:34.712687][info] BundleAdjustmentCeres::adjust start
+[02:15:34.713685][info] BundleAdjustmentCeres::adjust end
+[02:15:34.783730][info] BundleAdjustmentCeres::adjust start
+[02:15:34.785729][info] BundleAdjustmentCeres::adjust end
+[02:15:34.788729][info] [81/306] Robust Resection of view: 934956672
+[02:15:34.797729][info] BundleAdjustmentCeres::adjust start
+[02:15:34.798729][info] BundleAdjustmentCeres::adjust end
+[02:15:34.802730][info] [82/306] Robust Resection of view: 925495945
+[02:15:34.834729][info] BundleAdjustmentCeres::adjust start
+[02:15:34.835730][info] BundleAdjustmentCeres::adjust end
+[02:15:34.839732][info] [83/306] Robust Resection of view: 337071731
+[02:15:34.890251][info] BundleAdjustmentCeres::adjust start
+[02:15:34.892251][info] BundleAdjustmentCeres::adjust end
+[02:15:35.021385][info] BundleAdjustmentCeres::adjust start
+[02:15:35.023378][info] BundleAdjustmentCeres::adjust end
+[02:15:35.028378][info] [85/306] Robust Resection of view: 642427262
+[02:15:35.035384][info] BundleAdjustmentCeres::adjust start
+[02:15:35.036376][info] BundleAdjustmentCeres::adjust end
+[02:15:35.045377][info] BundleAdjustmentCeres::adjust start
+[02:15:35.047377][info] BundleAdjustmentCeres::adjust end
+[02:15:35.051383][info] [87/306] Robust Resection of view: 365685696
+[02:15:35.066389][info] BundleAdjustmentCeres::adjust start
+[02:15:35.068382][info] BundleAdjustmentCeres::adjust end
+[02:15:35.097906][info] BundleAdjustmentCeres::adjust start
+[02:15:35.099897][info] BundleAdjustmentCeres::adjust end
+[02:15:35.385190][info] BundleAdjustmentCeres::adjust start
+[02:15:35.387181][info] BundleAdjustmentCeres::adjust end
+[02:15:35.535179][info] BundleAdjustmentCeres::adjust start
+[02:15:35.537181][info] BundleAdjustmentCeres::adjust end
+[02:15:35.751791][info] Bundle adjustment start.
+[02:15:35.763823][info] Start bundle adjustment iteration: 0
+[02:15:35.763823][info] BundleAdjustmentCeres::adjust start
+[02:15:38.037103][info] BundleAdjustmentCeres::adjust end
+[02:15:38.062118][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 2.15989 s
+	- poses:
+	    - # refined:  90
+	    - # constant: 0
+	    - # ignored:  0
+	- landmarks:
+	    - # refined:  91589
+	    - # constant: 0
+	    - # ignored:  0
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 0
+	    - # ignored:  0
+	- # residual blocks: 183178
+	- # successful iterations: 9
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.734517
+	- final   RMSE: 0.663474
+[02:15:38.080641][info] Remove outliers: 
+	- # outliers residual error: 994
+	- # outliers angular error: 4
+[02:15:38.082641][info] Bundle adjustment iteration: 0 took 2319 msec.
+[02:15:38.082641][info] Start bundle adjustment iteration: 1
+[02:15:38.082641][info] BundleAdjustmentCeres::adjust start
+[02:15:39.408640][info] BundleAdjustmentCeres::adjust end
+[02:15:39.434178][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 1.2031 s
+	- poses:
+	    - # refined:  90
+	    - # constant: 0
+	    - # ignored:  0
+	- landmarks:
+	    - # refined:  90466
+	    - # constant: 0
+	    - # ignored:  0
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 0
+	    - # ignored:  0
+	- # residual blocks: 180932
+	- # successful iterations: 5
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.524396
+	- final   RMSE: 0.516247
+[02:15:39.452703][info] Remove outliers: 
+	- # outliers residual error: 48
+	- # outliers angular error: 1
+[02:15:39.455695][info] Bundle adjustment iteration: 1 took 1372 msec.
+[02:15:39.455695][info] Bundle adjustment with 2 iterations took 3703 msec.
+[02:15:39.492138][info] Update Reconstruction:
+	- resection id: 30
+	- # images in the resection group: 30
+	- # images remaining: 216
+[02:15:39.495893][info] [91/306] Robust Resection of view: 1130793621
+[02:15:39.495893][info] [91/306] Robust Resection of view: 437943249
+[02:15:39.495893][info] [91/306] Robust Resection of view: 155530585
+[02:15:39.495893][info] [91/306] Robust Resection of view: 314266543
+[02:15:39.495893][info] [91/306] Robust Resection of view: 293203946
+[02:15:39.495893][info] [91/306] Robust Resection of view: 594222757
+[02:15:39.495893][info] [91/306] Robust Resection of view: 468412301
+[02:15:39.495893][info] [91/306] Robust Resection of view: 590014978
+[02:15:39.495893][info] [91/306] Robust Resection of view: 587574874
+[02:15:39.495893][info] [91/306] Robust Resection of view: 1102594888
+[02:15:39.495893][info] [91/306] Robust Resection of view: 321340165
+[02:15:39.495893][info] [91/306] Robust Resection of view: 318989659
+[02:15:39.495893][info] [91/306] Robust Resection of view: 316650833
+[02:15:39.495893][info] [91/306] Robust Resection of view: 437362182
+[02:15:39.495893][info] [91/306] Robust Resection of view: 697457862
+[02:15:39.495893][info] [91/306] Robust Resection of view: 597446439
+[02:15:39.495893][info] [91/306] Robust Resection of view: 592065583
+[02:15:39.495893][info] [91/306] Robust Resection of view: 1101262331
+[02:15:39.495893][info] [91/306] Robust Resection of view: 1105132126
+[02:15:39.495893][info] [91/306] Robust Resection of view: 590319717
+[02:15:39.496893][info] [91/306] Robust Resection of view: 1100491939
+[02:15:39.496893][info] [91/306] Robust Resection of view: 702313063
+[02:15:39.495893][info] [91/306] Robust Resection of view: 1099692968
+[02:15:39.495893][info] [91/306] Robust Resection of view: 699801762
+[02:15:39.546301][info] BundleAdjustmentCeres::adjust start
+[02:15:39.547301][info] BundleAdjustmentCeres::adjust end
+[02:15:39.609849][info] BundleAdjustmentCeres::adjust start
+[02:15:39.611849][info] BundleAdjustmentCeres::adjust end
+[02:15:39.632149][info] BundleAdjustmentCeres::adjust start
+[02:15:39.633149][info] BundleAdjustmentCeres::adjust end
+[02:15:39.637149][info] BundleAdjustmentCeres::adjust start
+[02:15:39.638149][info] BundleAdjustmentCeres::adjust end
+[02:15:39.640655][info] BundleAdjustmentCeres::adjust start
+[02:15:39.641655][info] BundleAdjustmentCeres::adjust end
+[02:15:39.651657][info] BundleAdjustmentCeres::adjust start
+[02:15:39.652657][info] BundleAdjustmentCeres::adjust end
+[02:15:39.658170][info] BundleAdjustmentCeres::adjust start
+[02:15:39.659707][info] BundleAdjustmentCeres::adjust end
+[02:15:39.690435][info] BundleAdjustmentCeres::adjust start
+[02:15:39.691432][info] BundleAdjustmentCeres::adjust end
+[02:15:39.703935][info] BundleAdjustmentCeres::adjust start
+[02:15:39.705937][info] BundleAdjustmentCeres::adjust end
+[02:15:39.723443][info] BundleAdjustmentCeres::adjust start
+[02:15:39.725442][info] BundleAdjustmentCeres::adjust end
+[02:15:39.732946][info] BundleAdjustmentCeres::adjust start
+[02:15:39.733946][info] BundleAdjustmentCeres::adjust end
+[02:15:39.750987][info] BundleAdjustmentCeres::adjust start
+[02:15:39.752988][info] BundleAdjustmentCeres::adjust end
+[02:15:39.784997][info] BundleAdjustmentCeres::adjust start
+[02:15:39.785997][info] BundleAdjustmentCeres::adjust end
+[02:15:39.791541][info] BundleAdjustmentCeres::adjust start
+[02:15:39.792541][info] BundleAdjustmentCeres::adjust end
+[02:15:39.798543][info] BundleAdjustmentCeres::adjust start
+[02:15:39.798543][info] BundleAdjustmentCeres::adjust start
+[02:15:39.800543][info] BundleAdjustmentCeres::adjust end
+[02:15:39.800543][info] BundleAdjustmentCeres::adjust end
+[02:15:39.807543][info] BundleAdjustmentCeres::adjust start
+[02:15:39.808544][info] BundleAdjustmentCeres::adjust end
+[02:15:39.812588][info] BundleAdjustmentCeres::adjust start
+[02:15:39.814592][info] BundleAdjustmentCeres::adjust end
+[02:15:39.816591][info] BundleAdjustmentCeres::adjust start
+[02:15:39.817591][info] BundleAdjustmentCeres::adjust end
+[02:15:39.822593][info] [110/306] Robust Resection of view: 1093185855
+[02:15:39.837591][info] BundleAdjustmentCeres::adjust start
+[02:15:39.839593][info] BundleAdjustmentCeres::adjust end
+[02:15:39.844592][info] [111/306] Robust Resection of view: 1104528704
+[02:15:39.869594][info] BundleAdjustmentCeres::adjust start
+[02:15:39.870594][info] BundleAdjustmentCeres::adjust end
+[02:15:39.875595][info] [112/306] Robust Resection of view: 593567301
+[02:15:39.934373][info] BundleAdjustmentCeres::adjust start
+[02:15:39.936373][info] BundleAdjustmentCeres::adjust end
+[02:15:39.941373][info] [113/306] Robust Resection of view: 1100598396
+[02:15:39.988888][info] BundleAdjustmentCeres::adjust start
+[02:15:39.990940][info] BundleAdjustmentCeres::adjust end
+[02:15:39.995943][info] [114/306] Robust Resection of view: 577192448
+[02:15:40.004946][info] BundleAdjustmentCeres::adjust start
+[02:15:40.006947][info] BundleAdjustmentCeres::adjust end
+[02:15:40.010946][info] [115/306] Robust Resection of view: 1555848510
+[02:15:40.027036][info] BundleAdjustmentCeres::adjust start
+[02:15:40.029036][info] BundleAdjustmentCeres::adjust end
+[02:15:40.057038][info] BundleAdjustmentCeres::adjust start
+[02:15:40.059036][info] BundleAdjustmentCeres::adjust end
+[02:15:40.164133][info] BundleAdjustmentCeres::adjust start
+[02:15:40.165693][info] BundleAdjustmentCeres::adjust end
+[02:15:40.171572][info] BundleAdjustmentCeres::adjust start
+[02:15:40.172564][info] BundleAdjustmentCeres::adjust end
+[02:15:40.416658][info] BundleAdjustmentCeres::adjust start
+[02:15:40.418801][info] BundleAdjustmentCeres::adjust end
+[02:15:40.504792][info] BundleAdjustmentCeres::adjust start
+[02:15:40.506784][info] BundleAdjustmentCeres::adjust end
+[02:15:40.755881][info] Bundle adjustment start.
+[02:15:40.780409][info] Start bundle adjustment iteration: 0
+[02:15:40.780409][info] BundleAdjustmentCeres::adjust start
+[02:15:43.387895][info] BundleAdjustmentCeres::adjust end
+[02:15:43.425041][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 2.44009 s
+	- poses:
+	    - # refined:  120
+	    - # constant: 0
+	    - # ignored:  0
+	- landmarks:
+	    - # refined:  128184
+	    - # constant: 0
+	    - # ignored:  0
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 1
+	    - # ignored:  0
+	- # residual blocks: 256368
+	- # successful iterations: 21
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.71775
+	- final   RMSE: 0.670454
+[02:15:43.451034][info] Remove outliers: 
+	- # outliers residual error: 1377
+	- # outliers angular error: 4
+[02:15:43.454033][info] Bundle adjustment iteration: 0 took 2673 msec.
+[02:15:43.454033][info] Start bundle adjustment iteration: 1
+[02:15:43.454033][info] BundleAdjustmentCeres::adjust start
+[02:15:44.283214][info] BundleAdjustmentCeres::adjust end
+[02:15:44.319124][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.659501 s
+	- poses:
+	    - # refined:  120
+	    - # constant: 0
+	    - # ignored:  0
+	- landmarks:
+	    - # refined:  126649
+	    - # constant: 0
+	    - # ignored:  0
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 1
+	    - # ignored:  0
+	- # residual blocks: 253298
+	- # successful iterations: 4
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.518256
+	- final   RMSE: 0.513021
+[02:15:44.346109][info] Remove outliers: 
+	- # outliers residual error: 57
+	- # outliers angular error: 1
+[02:15:44.350108][info] Bundle adjustment iteration: 1 took 895 msec.
+[02:15:44.350108][info] Start bundle adjustment iteration: 2
+[02:15:44.350108][info] BundleAdjustmentCeres::adjust start
+[02:15:45.089400][info] BundleAdjustmentCeres::adjust end
+[02:15:45.126561][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.570321 s
+	- poses:
+	    - # refined:  120
+	    - # constant: 0
+	    - # ignored:  0
+	- landmarks:
+	    - # refined:  126556
+	    - # constant: 0
+	    - # ignored:  0
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 1
+	    - # ignored:  0
+	- # residual blocks: 253112
+	- # successful iterations: 3
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.510296
+	- final   RMSE: 0.510085
+[02:15:45.152563][info] Remove outliers: 
+	- # outliers residual error: 7
+	- # outliers angular error: 0
+[02:15:45.155564][info] Bundle adjustment iteration: 2 took 805 msec.
+[02:15:45.155564][info] Bundle adjustment with 3 iterations took 4400 msec.
+[02:15:45.196112][info] Update Reconstruction:
+	- resection id: 31
+	- # images in the resection group: 16
+	- # images remaining: 186
+[02:15:45.200113][info] [121/306] Robust Resection of view: 1451804713
+[02:15:45.200113][info] [121/306] Robust Resection of view: 1363688148
+[02:15:45.200113][info] [121/306] Robust Resection of view: 1445229127
+[02:15:45.200113][info] [121/306] Robust Resection of view: 1450858775
+[02:15:45.201113][info] [121/306] Robust Resection of view: 1443447021
+[02:15:45.201113][info] [121/306] Robust Resection of view: 1444534060
+[02:15:45.201113][info] [121/306] Robust Resection of view: 1086831608
+[02:15:45.201113][info] [121/306] Robust Resection of view: 484285740
+[02:15:45.201113][info] [121/306] Robust Resection of view: 483886758
+[02:15:45.201113][info] [121/306] Robust Resection of view: 1088303439
+[02:15:45.201113][info] [121/306] Robust Resection of view: 1591614083
+[02:15:45.201113][info] [121/306] Robust Resection of view: 1584859144
+[02:15:45.201113][info] [121/306] Robust Resection of view: 1089294011
+[02:15:45.201113][info] [121/306] Robust Resection of view: 1078551072
+[02:15:45.201113][info] [121/306] Robust Resection of view: 1088090385
+[02:15:45.201113][info] [121/306] Robust Resection of view: 1083539939
+[02:15:45.274115][info] BundleAdjustmentCeres::adjust start
+[02:15:45.275116][info] BundleAdjustmentCeres::adjust end
+[02:15:45.291186][info] BundleAdjustmentCeres::adjust start
+[02:15:45.291186][info] BundleAdjustmentCeres::adjust start
+[02:15:45.293232][info] BundleAdjustmentCeres::adjust end
+[02:15:45.293232][info] BundleAdjustmentCeres::adjust end
+[02:15:45.294739][info] BundleAdjustmentCeres::adjust start
+[02:15:45.295743][info] BundleAdjustmentCeres::adjust end
+[02:15:45.295743][info] BundleAdjustmentCeres::adjust start
+[02:15:45.296743][info] BundleAdjustmentCeres::adjust end
+[02:15:45.304743][info] BundleAdjustmentCeres::adjust start
+[02:15:45.305745][info] BundleAdjustmentCeres::adjust end
+[02:15:45.308743][info] BundleAdjustmentCeres::adjust start
+[02:15:45.309743][info] BundleAdjustmentCeres::adjust end
+[02:15:45.310743][info] BundleAdjustmentCeres::adjust start
+[02:15:45.311743][info] BundleAdjustmentCeres::adjust end
+[02:15:45.314742][info] BundleAdjustmentCeres::adjust start
+[02:15:45.315742][info] BundleAdjustmentCeres::adjust end
+[02:15:45.322743][info] BundleAdjustmentCeres::adjust start
+[02:15:45.323743][info] BundleAdjustmentCeres::adjust end
+[02:15:45.329742][info] BundleAdjustmentCeres::adjust start
+[02:15:45.330742][info] BundleAdjustmentCeres::adjust end
+[02:15:45.349142][info] BundleAdjustmentCeres::adjust start
+[02:15:45.350143][info] BundleAdjustmentCeres::adjust end
+[02:15:45.357146][info] BundleAdjustmentCeres::adjust start
+[02:15:45.358143][info] BundleAdjustmentCeres::adjust end
+[02:15:45.385295][info] BundleAdjustmentCeres::adjust start
+[02:15:45.386329][info] BundleAdjustmentCeres::adjust end
+[02:15:45.414701][info] BundleAdjustmentCeres::adjust start
+[02:15:45.416701][info] BundleAdjustmentCeres::adjust end
+[02:15:45.433980][info] BundleAdjustmentCeres::adjust start
+[02:15:45.435058][info] BundleAdjustmentCeres::adjust end
+[02:15:45.581741][info] Bundle adjustment start.
+[02:15:45.601754][info] Start bundle adjustment iteration: 0
+[02:15:45.601754][info] BundleAdjustmentCeres::adjust start
+[02:15:46.290394][info] BundleAdjustmentCeres::adjust end
+[02:15:46.313525][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.581337 s
+	- poses:
+	    - # refined:  52
+	    - # constant: 79
+	    - # ignored:  5
+	- landmarks:
+	    - # refined:  92220
+	    - # constant: 0
+	    - # ignored:  17167
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 1
+	    - # ignored:  0
+	- # residual blocks: 184440
+	- # successful iterations: 6
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.59576
+	- final   RMSE: 0.557449
+[02:15:46.343873][info] Remove outliers: 
+	- # outliers residual error: 504
+	- # outliers angular error: 1
+[02:15:46.347873][info] Bundle adjustment iteration: 0 took 746 msec.
+[02:15:46.347873][info] Start bundle adjustment iteration: 1
+[02:15:46.347873][info] BundleAdjustmentCeres::adjust start
+[02:15:46.807293][info] BundleAdjustmentCeres::adjust end
+[02:15:46.833382][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.335004 s
+	- poses:
+	    - # refined:  52
+	    - # constant: 79
+	    - # ignored:  5
+	- landmarks:
+	    - # refined:  91649
+	    - # constant: 0
+	    - # ignored:  17167
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 1
+	    - # ignored:  0
+	- # residual blocks: 183298
+	- # successful iterations: 4
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.497351
+	- final   RMSE: 0.493546
+[02:15:46.862841][info] Remove outliers: 
+	- # outliers residual error: 22
+	- # outliers angular error: 0
+[02:15:46.867495][info] Bundle adjustment iteration: 1 took 518 msec.
+[02:15:46.867495][info] Bundle adjustment with 2 iterations took 1285 msec.
+[02:15:46.896753][info] Update Reconstruction:
+	- resection id: 32
+	- # images in the resection group: 18
+	- # images remaining: 170
+[02:15:46.901436][info] [137/306] Robust Resection of view: 1758639540
+[02:15:46.901436][info] [137/306] Robust Resection of view: 1210336535
+[02:15:46.901436][info] [137/306] Robust Resection of view: 904367191
+[02:15:46.901436][info] [137/306] Robust Resection of view: 865275519
+[02:15:46.901436][info] [137/306] Robust Resection of view: 1758456852
+[02:15:46.901436][info] [137/306] Robust Resection of view: 851055753
+[02:15:46.901436][info] [137/306] Robust Resection of view: 1671178083
+[02:15:46.901436][info] [137/306] Robust Resection of view: 256668298
+[02:15:46.901436][info] [137/306] Robust Resection of view: 861410348
+[02:15:46.901436][info] [137/306] Robust Resection of view: 1650391849
+[02:15:46.901436][info] [137/306] Robust Resection of view: 246003609
+[02:15:46.901436][info] [137/306] Robust Resection of view: 1457968312
+[02:15:46.901436][info] [137/306] Robust Resection of view: 875657173
+[02:15:46.901436][info] [137/306] Robust Resection of view: 1651011881
+[02:15:46.901436][info] [137/306] Robust Resection of view: 1217996456
+[02:15:46.901436][info] [137/306] Robust Resection of view: 1468934011
+[02:15:46.901436][info] [137/306] Robust Resection of view: 1472027168
+[02:15:46.901436][info] [137/306] Robust Resection of view: 1448950574
+[02:15:46.969975][info] BundleAdjustmentCeres::adjust start
+[02:15:46.970975][info] BundleAdjustmentCeres::adjust start
+[02:15:46.971976][info] BundleAdjustmentCeres::adjust end
+[02:15:46.971976][info] BundleAdjustmentCeres::adjust end
+[02:15:46.982103][info] BundleAdjustmentCeres::adjust start
+[02:15:46.983605][info] BundleAdjustmentCeres::adjust end
+[02:15:46.986608][info] BundleAdjustmentCeres::adjust start
+[02:15:46.987608][info] BundleAdjustmentCeres::adjust end
+[02:15:46.988609][info] BundleAdjustmentCeres::adjust start
+[02:15:46.989610][info] BundleAdjustmentCeres::adjust end
+[02:15:46.989610][info] BundleAdjustmentCeres::adjust start
+[02:15:46.990610][info] BundleAdjustmentCeres::adjust end
+[02:15:46.993610][info] BundleAdjustmentCeres::adjust start
+[02:15:46.994614][info] BundleAdjustmentCeres::adjust end
+[02:15:46.995614][info] BundleAdjustmentCeres::adjust start
+[02:15:46.996615][info] BundleAdjustmentCeres::adjust end
+[02:15:47.000615][info] BundleAdjustmentCeres::adjust start
+[02:15:47.001616][info] BundleAdjustmentCeres::adjust end
+[02:15:47.002615][info] BundleAdjustmentCeres::adjust start
+[02:15:47.003613][info] BundleAdjustmentCeres::adjust start
+[02:15:47.003613][info] BundleAdjustmentCeres::adjust end
+[02:15:47.004613][info] BundleAdjustmentCeres::adjust end
+[02:15:47.008612][info] BundleAdjustmentCeres::adjust start
+[02:15:47.009677][info] BundleAdjustmentCeres::adjust end
+[02:15:47.038145][info] BundleAdjustmentCeres::adjust start
+[02:15:47.039746][info] BundleAdjustmentCeres::adjust end
+[02:15:47.091537][info] BundleAdjustmentCeres::adjust start
+[02:15:47.092586][info] BundleAdjustmentCeres::adjust end
+[02:15:47.253396][info] BundleAdjustmentCeres::adjust start
+[02:15:47.255386][info] BundleAdjustmentCeres::adjust end
+[02:15:47.373059][info] BundleAdjustmentCeres::adjust start
+[02:15:47.373631][info] BundleAdjustmentCeres::adjust start
+[02:15:47.374635][info] BundleAdjustmentCeres::adjust end
+[02:15:47.375635][info] BundleAdjustmentCeres::adjust end
+[02:15:47.401273][info] BundleAdjustmentCeres::adjust start
+[02:15:47.403265][info] BundleAdjustmentCeres::adjust end
+[02:15:47.503274][info] Bundle adjustment start.
+[02:15:47.525301][info] Start bundle adjustment iteration: 0
+[02:15:47.525301][info] BundleAdjustmentCeres::adjust start
+[02:15:47.955322][info] BundleAdjustmentCeres::adjust end
+[02:15:47.963315][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.395166 s
+	- poses:
+	    - # refined:  29
+	    - # constant: 14
+	    - # ignored:  111
+	- landmarks:
+	    - # refined:  29254
+	    - # constant: 0
+	    - # ignored:  37958
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 1
+	    - # ignored:  0
+	- # residual blocks: 58508
+	- # successful iterations: 17
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.808138
+	- final   RMSE: 0.652179
+[02:15:47.995860][info] Remove outliers: 
+	- # outliers residual error: 394
+	- # outliers angular error: 1
+[02:15:47.999859][info] Bundle adjustment iteration: 0 took 474 msec.
+[02:15:47.999859][info] Start bundle adjustment iteration: 1
+[02:15:47.999859][info] BundleAdjustmentCeres::adjust start
+[02:15:48.160614][info] BundleAdjustmentCeres::adjust end
+[02:15:48.168605][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.127981 s
+	- poses:
+	    - # refined:  29
+	    - # constant: 14
+	    - # ignored:  111
+	- landmarks:
+	    - # refined:  28796
+	    - # constant: 0
+	    - # ignored:  37958
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 1
+	    - # ignored:  0
+	- # residual blocks: 57592
+	- # successful iterations: 5
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.502378
+	- final   RMSE: 0.49219
+[02:15:48.200143][info] Remove outliers: 
+	- # outliers residual error: 21
+	- # outliers angular error: 0
+[02:15:48.204143][info] Bundle adjustment iteration: 1 took 204 msec.
+[02:15:48.204143][info] Bundle adjustment with 2 iterations took 701 msec.
+[02:15:48.224143][info] Update Reconstruction:
+	- resection id: 33
+	- # images in the resection group: 16
+	- # images remaining: 152
+[02:15:48.229143][info] [155/306] Robust Resection of view: 244276622
+[02:15:48.229143][info] [155/306] Robust Resection of view: 248170179
+[02:15:48.229143][info] [155/306] Robust Resection of view: 242271826
+[02:15:48.229143][info] [155/306] Robust Resection of view: 237277074
+[02:15:48.229143][info] [155/306] Robust Resection of view: 243310094
+[02:15:48.230143][info] [155/306] Robust Resection of view: 839672347
+[02:15:48.229143][info] [155/306] Robust Resection of view: 1214248476
+[02:15:48.230143][info] [155/306] Robust Resection of view: 829317901
+[02:15:48.230143][info] [155/306] Robust Resection of view: 1700817102
+[02:15:48.230143][info] [155/306] Robust Resection of view: 1223461080
+[02:15:48.230143][info] [155/306] Robust Resection of view: 925799335
+[02:15:48.230143][info] [155/306] Robust Resection of view: 1799000486
+[02:15:48.230143][info] [155/306] Robust Resection of view: 815463436
+[02:15:48.230143][info] [155/306] Robust Resection of view: 1754875808
+[02:15:48.230143][info] [155/306] Robust Resection of view: 824931173
+[02:15:48.230143][info] [155/306] Robust Resection of view: 1755953907
+[02:15:48.339192][info] BundleAdjustmentCeres::adjust start
+[02:15:48.340193][info] BundleAdjustmentCeres::adjust end
+[02:15:48.340193][info] BundleAdjustmentCeres::adjust start
+[02:15:48.341192][info] BundleAdjustmentCeres::adjust end
+[02:15:48.352908][info] BundleAdjustmentCeres::adjust start
+[02:15:48.353948][info] BundleAdjustmentCeres::adjust end
+[02:15:48.367181][info] BundleAdjustmentCeres::adjust start
+[02:15:48.368181][info] BundleAdjustmentCeres::adjust end
+[02:15:48.377186][info] BundleAdjustmentCeres::adjust start
+[02:15:48.377186][info] BundleAdjustmentCeres::adjust start
+[02:15:48.378186][info] BundleAdjustmentCeres::adjust end
+[02:15:48.379185][info] BundleAdjustmentCeres::adjust end
+[02:15:48.381185][info] BundleAdjustmentCeres::adjust start
+[02:15:48.382184][info] BundleAdjustmentCeres::adjust end
+[02:15:48.386689][info] BundleAdjustmentCeres::adjust start
+[02:15:48.387689][info] BundleAdjustmentCeres::adjust end
+[02:15:48.391689][info] BundleAdjustmentCeres::adjust start
+[02:15:48.392692][info] BundleAdjustmentCeres::adjust end
+[02:15:48.407196][info] BundleAdjustmentCeres::adjust start
+[02:15:48.407737][info] BundleAdjustmentCeres::adjust end
+[02:15:48.460740][info] BundleAdjustmentCeres::adjust start
+[02:15:48.461739][info] BundleAdjustmentCeres::adjust end
+[02:15:48.463740][info] BundleAdjustmentCeres::adjust start
+[02:15:48.464739][info] BundleAdjustmentCeres::adjust end
+[02:15:48.554249][info] BundleAdjustmentCeres::adjust start
+[02:15:48.556242][info] BundleAdjustmentCeres::adjust end
+[02:15:48.630266][info] BundleAdjustmentCeres::adjust start
+[02:15:48.631257][info] BundleAdjustmentCeres::adjust end
+[02:15:48.652278][info] BundleAdjustmentCeres::adjust start
+[02:15:48.654269][info] BundleAdjustmentCeres::adjust end
+[02:15:48.827144][info] BundleAdjustmentCeres::adjust start
+[02:15:48.829133][info] BundleAdjustmentCeres::adjust end
+[02:15:48.914291][info] Bundle adjustment start.
+[02:15:48.942995][info] Start bundle adjustment iteration: 0
+[02:15:48.942995][info] BundleAdjustmentCeres::adjust start
+[02:15:49.181258][info] BundleAdjustmentCeres::adjust end
+[02:15:49.190777][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.192941 s
+	- poses:
+	    - # refined:  40
+	    - # constant: 11
+	    - # ignored:  119
+	- landmarks:
+	    - # refined:  36712
+	    - # constant: 0
+	    - # ignored:  40270
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 1
+	    - # ignored:  0
+	- # residual blocks: 73424
+	- # successful iterations: 5
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.76172
+	- final   RMSE: 0.672897
+[02:15:49.226776][info] Remove outliers: 
+	- # outliers residual error: 556
+	- # outliers angular error: 7
+[02:15:49.231776][info] Bundle adjustment iteration: 0 took 288 msec.
+[02:15:49.231776][info] Start bundle adjustment iteration: 1
+[02:15:49.231776][info] BundleAdjustmentCeres::adjust start
+[02:15:49.459559][info] BundleAdjustmentCeres::adjust end
+[02:15:49.468552][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.185398 s
+	- poses:
+	    - # refined:  40
+	    - # constant: 11
+	    - # ignored:  119
+	- landmarks:
+	    - # refined:  36083
+	    - # constant: 0
+	    - # ignored:  40270
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 1
+	    - # ignored:  0
+	- # residual blocks: 72166
+	- # successful iterations: 5
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.516098
+	- final   RMSE: 0.507278
+[02:15:49.503335][info] Remove outliers: 
+	- # outliers residual error: 25
+	- # outliers angular error: 0
+[02:15:49.509121][info] Bundle adjustment iteration: 1 took 276 msec.
+[02:15:49.509121][info] Bundle adjustment with 2 iterations took 594 msec.
+[02:15:49.526817][info] Update Reconstruction:
+	- resection id: 34
+	- # images in the resection group: 10
+	- # images remaining: 136
+[02:15:49.531815][info] [171/306] Robust Resection of view: 876826739
+[02:15:49.531815][info] [171/306] Robust Resection of view: 918561645
+[02:15:49.531815][info] [171/306] Robust Resection of view: 240369301
+[02:15:49.531815][info] [171/306] Robust Resection of view: 241265975
+[02:15:49.531815][info] [171/306] Robust Resection of view: 922042191
+[02:15:49.531815][info] [171/306] Robust Resection of view: 934468398
+[02:15:49.531815][info] [171/306] Robust Resection of view: 932597521
+[02:15:49.531815][info] [171/306] Robust Resection of view: 836211211
+[02:15:49.531815][info] [171/306] Robust Resection of view: 834809132
+[02:15:49.531815][info] [171/306] Robust Resection of view: 834930422
+[02:15:49.620365][info] BundleAdjustmentCeres::adjust start
+[02:15:49.621366][info] BundleAdjustmentCeres::adjust end
+[02:15:49.629366][info] BundleAdjustmentCeres::adjust start
+[02:15:49.630365][info] BundleAdjustmentCeres::adjust end
+[02:15:49.635365][info] BundleAdjustmentCeres::adjust start
+[02:15:49.636366][info] BundleAdjustmentCeres::adjust end
+[02:15:49.642369][info] BundleAdjustmentCeres::adjust start
+[02:15:49.643369][info] BundleAdjustmentCeres::adjust end
+[02:15:49.660426][info] BundleAdjustmentCeres::adjust start
+[02:15:49.661426][info] BundleAdjustmentCeres::adjust end
+[02:15:49.705937][info] BundleAdjustmentCeres::adjust start
+[02:15:49.707972][info] BundleAdjustmentCeres::adjust end
+[02:15:49.764483][info] BundleAdjustmentCeres::adjust start
+[02:15:49.765483][info] BundleAdjustmentCeres::adjust end
+[02:15:49.779494][info] BundleAdjustmentCeres::adjust start
+[02:15:49.780487][info] BundleAdjustmentCeres::adjust end
+[02:15:49.834859][info] BundleAdjustmentCeres::adjust start
+[02:15:49.835858][info] BundleAdjustmentCeres::adjust end
+[02:15:49.847671][info] BundleAdjustmentCeres::adjust start
+[02:15:49.849173][info] BundleAdjustmentCeres::adjust end
+[02:15:49.912026][info] Bundle adjustment start.
+[02:15:49.935401][info] Start bundle adjustment iteration: 0
+[02:15:49.935401][info] BundleAdjustmentCeres::adjust start
+[02:15:50.259918][info] BundleAdjustmentCeres::adjust end
+[02:15:50.271975][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.274798 s
+	- poses:
+	    - # refined:  46
+	    - # constant: 13
+	    - # ignored:  121
+	- landmarks:
+	    - # refined:  43409
+	    - # constant: 0
+	    - # ignored:  40821
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 1
+	    - # ignored:  0
+	- # residual blocks: 86818
+	- # successful iterations: 6
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.645062
+	- final   RMSE: 0.607221
+[02:15:50.309012][info] Remove outliers: 
+	- # outliers residual error: 398
+	- # outliers angular error: 1
+[02:15:50.315033][info] Bundle adjustment iteration: 0 took 379 msec.
+[02:15:50.315033][info] Start bundle adjustment iteration: 1
+[02:15:50.315033][info] BundleAdjustmentCeres::adjust start
+[02:15:50.604887][info] BundleAdjustmentCeres::adjust end
+[02:15:50.617387][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.238835 s
+	- poses:
+	    - # refined:  46
+	    - # constant: 13
+	    - # ignored:  121
+	- landmarks:
+	    - # refined:  42970
+	    - # constant: 0
+	    - # ignored:  40821
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 1
+	    - # ignored:  0
+	- # residual blocks: 85940
+	- # successful iterations: 6
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.515097
+	- final   RMSE: 0.509315
+[02:15:50.655576][info] Remove outliers: 
+	- # outliers residual error: 13
+	- # outliers angular error: 0
+[02:15:50.662640][info] Bundle adjustment iteration: 1 took 348 msec.
+[02:15:50.662640][info] Bundle adjustment with 2 iterations took 751 msec.
+[02:15:50.679242][info] Update Reconstruction:
+	- resection id: 35
+	- # images in the resection group: 6
+	- # images remaining: 126
+[02:15:50.684254][info] [181/306] Robust Resection of view: 920930216
+[02:15:50.684254][info] [181/306] Robust Resection of view: 906240949
+[02:15:50.684254][info] [181/306] Robust Resection of view: 205761273
+[02:15:50.684254][info] [181/306] Robust Resection of view: 205680959
+[02:15:50.684254][info] [181/306] Robust Resection of view: 1119813151
+[02:15:50.684254][info] [181/306] Robust Resection of view: 210576688
+[02:15:50.796651][info] BundleAdjustmentCeres::adjust start
+[02:15:50.796651][info] BundleAdjustmentCeres::adjust end
+[02:15:50.856536][info] BundleAdjustmentCeres::adjust start
+[02:15:50.856536][info] BundleAdjustmentCeres::adjust start
+[02:15:50.858050][info] BundleAdjustmentCeres::adjust end
+[02:15:50.858050][info] BundleAdjustmentCeres::adjust end
+[02:15:50.871101][info] BundleAdjustmentCeres::adjust start
+[02:15:50.871101][info] BundleAdjustmentCeres::adjust end
+[02:15:50.918252][info] BundleAdjustmentCeres::adjust start
+[02:15:50.919754][info] BundleAdjustmentCeres::adjust end
+[02:15:51.015991][info] BundleAdjustmentCeres::adjust start
+[02:15:51.017493][info] BundleAdjustmentCeres::adjust end
+[02:15:51.031005][info] Update Reconstruction:
+	- resection id: 35
+	- # images in the resection group: 1
+	- # images remaining: 120
+[02:15:51.036520][info] [187/306] Robust Resection of view: 216764208
+[02:15:51.135356][info] BundleAdjustmentCeres::adjust start
+[02:15:51.137338][info] BundleAdjustmentCeres::adjust end
+[02:15:51.147340][info] Update Reconstruction:
+	- resection id: 35
+	- # images in the resection group: 1
+	- # images remaining: 119
+[02:15:51.152340][info] [188/306] Robust Resection of view: 210382053
+[02:15:51.227905][info] BundleAdjustmentCeres::adjust start
+[02:15:51.228906][info] BundleAdjustmentCeres::adjust end
+[02:15:51.238903][info] Update Reconstruction:
+	- resection id: 35
+	- # images in the resection group: 1
+	- # images remaining: 118
+[02:15:51.244904][info] [189/306] Robust Resection of view: 205413111
+[02:15:51.299411][info] BundleAdjustmentCeres::adjust start
+[02:15:51.300411][info] BundleAdjustmentCeres::adjust end
+[02:15:51.310418][info] Update Reconstruction:
+	- resection id: 35
+	- # images in the resection group: 1
+	- # images remaining: 117
+[02:15:51.315416][info] [190/306] Robust Resection of view: 2086650649
+[02:15:51.344487][info] BundleAdjustmentCeres::adjust start
+[02:15:51.345487][info] BundleAdjustmentCeres::adjust end
+[02:15:51.396042][info] Bundle adjustment start.
+[02:15:51.419758][info] Start bundle adjustment iteration: 0
+[02:15:51.419758][info] BundleAdjustmentCeres::adjust start
+[02:15:51.583178][info] BundleAdjustmentCeres::adjust end
+[02:15:51.592695][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.122048 s
+	- poses:
+	    - # refined:  33
+	    - # constant: 32
+	    - # ignored:  125
+	- landmarks:
+	    - # refined:  36409
+	    - # constant: 0
+	    - # ignored:  45965
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 1
+	    - # ignored:  0
+	- # residual blocks: 72818
+	- # successful iterations: 4
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.599118
+	- final   RMSE: 0.549908
+[02:15:51.631413][info] Remove outliers: 
+	- # outliers residual error: 140
+	- # outliers angular error: 0
+[02:15:51.635413][info] Bundle adjustment iteration: 0 took 216 msec.
+[02:15:51.635413][info] Start bundle adjustment iteration: 1
+[02:15:51.635413][info] BundleAdjustmentCeres::adjust start
+[02:15:51.805144][info] BundleAdjustmentCeres::adjust end
+[02:15:51.814660][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.127274 s
+	- poses:
+	    - # refined:  33
+	    - # constant: 32
+	    - # ignored:  125
+	- landmarks:
+	    - # refined:  36250
+	    - # constant: 0
+	    - # ignored:  45965
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 1
+	    - # ignored:  0
+	- # residual blocks: 72500
+	- # successful iterations: 4
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.51398
+	- final   RMSE: 0.510448
+[02:15:51.852509][info] Remove outliers: 
+	- # outliers residual error: 3
+	- # outliers angular error: 0
+[02:15:51.857508][info] Bundle adjustment iteration: 1 took 221 msec.
+[02:15:51.857508][info] Bundle adjustment with 2 iterations took 461 msec.
+[02:15:51.873515][info] Update Reconstruction:
+	- resection id: 36
+	- # images in the resection group: 24
+	- # images remaining: 116
+[02:15:51.881514][info] [191/306] Robust Resection of view: 2082146039
+[02:15:51.881514][info] [191/306] Robust Resection of view: 2112098813
+[02:15:51.881514][info] [191/306] Robust Resection of view: 2060077002
+[02:15:51.881514][info] [191/306] Robust Resection of view: 1362809795
+[02:15:51.881514][info] [191/306] Robust Resection of view: 2084689298
+[02:15:51.882514][info] [191/306] Robust Resection of view: 2059719563
+[02:15:51.882514][info] [191/306] Robust Resection of view: 2087478388
+[02:15:51.882514][info] [191/306] Robust Resection of view: 2131175811
+[02:15:51.882514][info] [191/306] Robust Resection of view: 1364589462
+[02:15:51.882514][info] [191/306] Robust Resection of view: 1344668655
+[02:15:51.882514][info] [191/306] Robust Resection of view: 592705337
+[02:15:51.882514][info] [191/306] Robust Resection of view: 1399294756
+[02:15:51.882514][info] [191/306] Robust Resection of view: 2057898629
+[02:15:51.883515][info] [191/306] Robust Resection of view: 1856823980
+[02:15:51.883515][info] [191/306] Robust Resection of view: 2061481583
+[02:15:51.883515][info] [191/306] Robust Resection of view: 1360850798
+[02:15:51.883515][info] [191/306] Robust Resection of view: 1361319998
+[02:15:51.883515][info] [191/306] Robust Resection of view: 1843531380
+[02:15:51.883515][info] [191/306] Robust Resection of view: 1374317388
+[02:15:51.883515][info] [191/306] Robust Resection of view: 594574470
+[02:15:51.883515][info] [191/306] Robust Resection of view: 593875745
+[02:15:51.883515][info] [191/306] Robust Resection of view: 593742547
+[02:15:51.883515][info] [191/306] Robust Resection of view: 1819687382
+[02:15:51.883515][info] [191/306] Robust Resection of view: 602477789
+[02:15:51.928956][info] BundleAdjustmentCeres::adjust start
+[02:15:51.929953][info] BundleAdjustmentCeres::adjust end
+[02:15:51.983814][info] BundleAdjustmentCeres::adjust start
+[02:15:51.984814][info] BundleAdjustmentCeres::adjust end
+[02:15:51.984814][info] BundleAdjustmentCeres::adjust start
+[02:15:51.986814][info] BundleAdjustmentCeres::adjust end
+[02:15:51.991903][info] BundleAdjustmentCeres::adjust start
+[02:15:51.992904][info] BundleAdjustmentCeres::adjust end
+[02:15:51.992904][info] BundleAdjustmentCeres::adjust start
+[02:15:51.992904][info] BundleAdjustmentCeres::adjust start
+[02:15:51.994903][info] BundleAdjustmentCeres::adjust end
+[02:15:51.994903][info] BundleAdjustmentCeres::adjust end
+[02:15:51.994903][info] BundleAdjustmentCeres::adjust start
+[02:15:51.996904][info] BundleAdjustmentCeres::adjust end
+[02:15:51.998904][info] BundleAdjustmentCeres::adjust start
+[02:15:51.999904][info] BundleAdjustmentCeres::adjust end
+[02:15:52.006904][info] BundleAdjustmentCeres::adjust start
+[02:15:52.007905][info] BundleAdjustmentCeres::adjust end
+[02:15:52.019903][info] BundleAdjustmentCeres::adjust start
+[02:15:52.021905][info] BundleAdjustmentCeres::adjust end
+[02:15:52.031903][info] BundleAdjustmentCeres::adjust start
+[02:15:52.032904][info] BundleAdjustmentCeres::adjust end
+[02:15:52.040905][info] BundleAdjustmentCeres::adjust start
+[02:15:52.042905][info] BundleAdjustmentCeres::adjust end
+[02:15:52.042905][info] BundleAdjustmentCeres::adjust start
+[02:15:52.043905][info] BundleAdjustmentCeres::adjust end
+[02:15:52.054903][info] BundleAdjustmentCeres::adjust start
+[02:15:52.055905][info] BundleAdjustmentCeres::adjust start
+[02:15:52.055905][info] BundleAdjustmentCeres::adjust end
+[02:15:52.057904][info] BundleAdjustmentCeres::adjust end
+[02:15:52.061903][info] BundleAdjustmentCeres::adjust start
+[02:15:52.062903][info] BundleAdjustmentCeres::adjust end
+[02:15:52.066903][info] BundleAdjustmentCeres::adjust start
+[02:15:52.067904][info] BundleAdjustmentCeres::adjust end
+[02:15:52.073909][info] BundleAdjustmentCeres::adjust start
+[02:15:52.075910][info] BundleAdjustmentCeres::adjust end
+[02:15:52.083909][info] BundleAdjustmentCeres::adjust start
+[02:15:52.084908][info] BundleAdjustmentCeres::adjust start
+[02:15:52.084908][info] BundleAdjustmentCeres::adjust end
+[02:15:52.086908][info] BundleAdjustmentCeres::adjust end
+[02:15:52.127425][info] BundleAdjustmentCeres::adjust start
+[02:15:52.128417][info] BundleAdjustmentCeres::adjust end
+[02:15:52.151924][info] BundleAdjustmentCeres::adjust start
+[02:15:52.153925][info] BundleAdjustmentCeres::adjust end
+[02:15:52.164950][info] BundleAdjustmentCeres::adjust start
+[02:15:52.166950][info] BundleAdjustmentCeres::adjust end
+[02:15:52.175458][info] BundleAdjustmentCeres::adjust start
+[02:15:52.177458][info] BundleAdjustmentCeres::adjust end
+[02:15:52.329473][info] Bundle adjustment start.
+[02:15:52.366211][info] Start bundle adjustment iteration: 0
+[02:15:52.366211][info] BundleAdjustmentCeres::adjust start
+[02:15:52.930272][info] BundleAdjustmentCeres::adjust end
+[02:15:52.940789][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.517935 s
+	- poses:
+	    - # refined:  32
+	    - # constant: 12
+	    - # ignored:  170
+	- landmarks:
+	    - # refined:  37335
+	    - # constant: 0
+	    - # ignored:  54449
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 1
+	    - # ignored:  0
+	- # residual blocks: 74670
+	- # successful iterations: 15
+	- # unsuccessful iterations: 0
+	- initial RMSE: 1.0154
+	- final   RMSE: 0.881818
+[02:15:52.986018][info] Remove outliers: 
+	- # outliers residual error: 1063
+	- # outliers angular error: 5
+[02:15:52.993523][info] Bundle adjustment iteration: 0 took 626 msec.
+[02:15:52.993523][info] Start bundle adjustment iteration: 1
+[02:15:52.993523][info] BundleAdjustmentCeres::adjust start
+[02:15:53.212469][info] BundleAdjustmentCeres::adjust end
+[02:15:53.222461][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.176001 s
+	- poses:
+	    - # refined:  32
+	    - # constant: 12
+	    - # ignored:  170
+	- landmarks:
+	    - # refined:  36144
+	    - # constant: 0
+	    - # ignored:  54449
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 1
+	    - # ignored:  0
+	- # residual blocks: 72288
+	- # successful iterations: 5
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.543845
+	- final   RMSE: 0.527582
+[02:15:53.266928][info] Remove outliers: 
+	- # outliers residual error: 50
+	- # outliers angular error: 0
+[02:15:53.272931][info] Bundle adjustment iteration: 1 took 279 msec.
+[02:15:53.272931][info] Bundle adjustment with 2 iterations took 943 msec.
+[02:15:53.302932][info] Update Reconstruction:
+	- resection id: 37
+	- # images in the resection group: 30
+	- # images remaining: 92
+[02:15:53.312545][info] [215/306] Robust Resection of view: 193579858
+[02:15:53.312545][info] [215/306] Robust Resection of view: 204247842
+[02:15:53.312545][info] [215/306] Robust Resection of view: 208228229
+[02:15:53.312545][info] [215/306] Robust Resection of view: 2102669718
+[02:15:53.313544][info] [215/306] Robust Resection of view: 211780214
+[02:15:53.313544][info] [215/306] Robust Resection of view: 231644494
+[02:15:53.313544][info] [215/306] Robust Resection of view: 1660284670
+[02:15:53.313544][info] [215/306] Robust Resection of view: 1659021221
+[02:15:53.313544][info] [215/306] Robust Resection of view: 1612274235
+[02:15:53.313544][info] [215/306] Robust Resection of view: 1657062414
+[02:15:53.313544][info] [215/306] Robust Resection of view: 1670941404
+[02:15:53.314544][info] [215/306] Robust Resection of view: 2100313638
+[02:15:53.314544][info] [215/306] Robust Resection of view: 206311355
+[02:15:53.314544][info] [215/306] Robust Resection of view: 1840030326
+[02:15:53.314544][info] [215/306] Robust Resection of view: 1817252635
+[02:15:53.314544][info] [215/306] Robust Resection of view: 1655121358
+[02:15:53.314544][info] [215/306] Robust Resection of view: 1837975348
+[02:15:53.314544][info] [215/306] Robust Resection of view: 599035172
+[02:15:53.314544][info] [215/306] Robust Resection of view: 1814089725
+[02:15:53.314544][info] [215/306] Robust Resection of view: 201856102
+[02:15:53.314544][info] [215/306] Robust Resection of view: 608871253
+[02:15:53.314544][info] [215/306] Robust Resection of view: 2115645464
+[02:15:53.314544][info] [215/306] Robust Resection of view: 201859795
+[02:15:53.314544][info] [215/306] Robust Resection of view: 1658579754
+[02:15:53.404097][info] BundleAdjustmentCeres::adjust start
+[02:15:53.405097][info] BundleAdjustmentCeres::adjust start
+[02:15:53.406099][info] BundleAdjustmentCeres::adjust end
+[02:15:53.407602][info] BundleAdjustmentCeres::adjust end
+[02:15:53.411476][info] BundleAdjustmentCeres::adjust start
+[02:15:53.411979][info] BundleAdjustmentCeres::adjust end
+[02:15:53.416982][info] BundleAdjustmentCeres::adjust start
+[02:15:53.417982][info] BundleAdjustmentCeres::adjust end
+[02:15:53.418986][info] BundleAdjustmentCeres::adjust start
+[02:15:53.419982][info] BundleAdjustmentCeres::adjust end
+[02:15:53.432982][info] BundleAdjustmentCeres::adjust start
+[02:15:53.434982][info] BundleAdjustmentCeres::adjust end
+[02:15:53.435982][info] BundleAdjustmentCeres::adjust start
+[02:15:53.436983][info] BundleAdjustmentCeres::adjust end
+[02:15:53.436983][info] BundleAdjustmentCeres::adjust start
+[02:15:53.437982][info] BundleAdjustmentCeres::adjust start
+[02:15:53.437982][info] BundleAdjustmentCeres::adjust end
+[02:15:53.438983][info] BundleAdjustmentCeres::adjust end
+[02:15:53.441983][info] BundleAdjustmentCeres::adjust start
+[02:15:53.442983][info] BundleAdjustmentCeres::adjust end
+[02:15:53.446982][info] BundleAdjustmentCeres::adjust start
+[02:15:53.447982][info] BundleAdjustmentCeres::adjust end
+[02:15:53.450982][info] BundleAdjustmentCeres::adjust start
+[02:15:53.451982][info] BundleAdjustmentCeres::adjust start
+[02:15:53.451982][info] BundleAdjustmentCeres::adjust end
+[02:15:53.452982][info] BundleAdjustmentCeres::adjust end
+[02:15:53.463982][info] BundleAdjustmentCeres::adjust start
+[02:15:53.464982][info] BundleAdjustmentCeres::adjust end
+[02:15:53.467982][info] BundleAdjustmentCeres::adjust start
+[02:15:53.468982][info] BundleAdjustmentCeres::adjust end
+[02:15:53.469982][info] BundleAdjustmentCeres::adjust start
+[02:15:53.470982][info] BundleAdjustmentCeres::adjust end
+[02:15:53.481985][info] BundleAdjustmentCeres::adjust start
+[02:15:53.482985][info] BundleAdjustmentCeres::adjust end
+[02:15:53.512705][info] BundleAdjustmentCeres::adjust start
+[02:15:53.513724][info] BundleAdjustmentCeres::adjust end
+[02:15:53.524329][info] BundleAdjustmentCeres::adjust start
+[02:15:53.524329][info] BundleAdjustmentCeres::adjust start
+[02:15:53.525330][info] BundleAdjustmentCeres::adjust end
+[02:15:53.525330][info] BundleAdjustmentCeres::adjust end
+[02:15:53.536330][info] [235/306] Robust Resection of view: 1617264433
+[02:15:53.536330][info] [235/306] Robust Resection of view: 1673540367
+[02:15:53.559339][info] BundleAdjustmentCeres::adjust start
+[02:15:53.560332][info] BundleAdjustmentCeres::adjust end
+[02:15:53.570372][info] [236/306] Robust Resection of view: 606445451
+[02:15:53.609071][info] BundleAdjustmentCeres::adjust start
+[02:15:53.610952][info] BundleAdjustmentCeres::adjust end
+[02:15:53.621060][info] [237/306] Robust Resection of view: 810291718
+[02:15:53.626167][info] BundleAdjustmentCeres::adjust start
+[02:15:53.627166][info] BundleAdjustmentCeres::adjust end
+[02:15:53.637172][info] [238/306] Robust Resection of view: 594819097
+[02:15:53.655167][info] BundleAdjustmentCeres::adjust start
+[02:15:53.657169][info] BundleAdjustmentCeres::adjust end
+[02:15:53.666888][info] [239/306] Robust Resection of view: 824276742
+[02:15:53.668887][info] BundleAdjustmentCeres::adjust start
+[02:15:53.669887][info] BundleAdjustmentCeres::adjust end
+[02:15:53.733297][info] BundleAdjustmentCeres::adjust start
+[02:15:53.735281][info] BundleAdjustmentCeres::adjust end
+[02:15:53.789972][info] BundleAdjustmentCeres::adjust start
+[02:15:53.791972][info] BundleAdjustmentCeres::adjust end
+[02:15:53.898522][info] BundleAdjustmentCeres::adjust start
+[02:15:53.900521][info] BundleAdjustmentCeres::adjust end
+[02:15:53.934675][info] BundleAdjustmentCeres::adjust start
+[02:15:53.936666][info] BundleAdjustmentCeres::adjust end
+[02:15:53.997866][info] BundleAdjustmentCeres::adjust start
+[02:15:53.999857][info] BundleAdjustmentCeres::adjust end
+[02:15:54.133034][info] Bundle adjustment start.
+[02:15:54.178608][info] Start bundle adjustment iteration: 0
+[02:15:54.178608][info] BundleAdjustmentCeres::adjust start
+[02:15:54.688360][info] BundleAdjustmentCeres::adjust end
+[02:15:54.706382][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.433121 s
+	- poses:
+	    - # refined:  55
+	    - # constant: 10
+	    - # ignored:  179
+	- landmarks:
+	    - # refined:  66336
+	    - # constant: 0
+	    - # ignored:  56023
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 1
+	    - # ignored:  0
+	- # residual blocks: 132672
+	- # successful iterations: 7
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.794142
+	- final   RMSE: 0.68053
+[02:15:54.760394][info] Remove outliers: 
+	- # outliers residual error: 937
+	- # outliers angular error: 2
+[02:15:54.768394][info] Bundle adjustment iteration: 0 took 589 msec.
+[02:15:54.768394][info] Start bundle adjustment iteration: 1
+[02:15:54.768394][info] BundleAdjustmentCeres::adjust start
+[02:15:55.171614][info] BundleAdjustmentCeres::adjust end
+[02:15:55.188737][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.325731 s
+	- poses:
+	    - # refined:  55
+	    - # constant: 10
+	    - # ignored:  179
+	- landmarks:
+	    - # refined:  65270
+	    - # constant: 0
+	    - # ignored:  56023
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 1
+	    - # ignored:  0
+	- # residual blocks: 130540
+	- # successful iterations: 5
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.521738
+	- final   RMSE: 0.510406
+[02:15:55.241242][info] Remove outliers: 
+	- # outliers residual error: 50
+	- # outliers angular error: 0
+[02:15:55.249747][info] Bundle adjustment iteration: 1 took 481 msec.
+[02:15:55.249747][info] Bundle adjustment with 2 iterations took 1117 msec.
+[02:15:55.284255][info] Update Reconstruction:
+	- resection id: 38
+	- # images in the resection group: 8
+	- # images remaining: 62
+[02:15:55.293273][info] [245/306] Robust Resection of view: 1370565835
+[02:15:55.293273][info] [245/306] Robust Resection of view: 1369093188
+[02:15:55.293273][info] [245/306] Robust Resection of view: 1346960505
+[02:15:55.293273][info] [245/306] Robust Resection of view: 1342469447
+[02:15:55.293273][info] [245/306] Robust Resection of view: 1370388528
+[02:15:55.293273][info] [245/306] Robust Resection of view: 1368862737
+[02:15:55.293273][info] [245/306] Robust Resection of view: 1370873453
+[02:15:55.294273][info] [245/306] Robust Resection of view: 1660463151
+[02:15:55.382505][info] BundleAdjustmentCeres::adjust start
+[02:15:55.384508][info] BundleAdjustmentCeres::adjust end
+[02:15:55.385508][info] BundleAdjustmentCeres::adjust start
+[02:15:55.386508][info] BundleAdjustmentCeres::adjust end
+[02:15:55.387508][info] BundleAdjustmentCeres::adjust start
+[02:15:55.389011][info] BundleAdjustmentCeres::adjust end
+[02:15:55.435583][info] BundleAdjustmentCeres::adjust start
+[02:15:55.436100][info] BundleAdjustmentCeres::adjust end
+[02:15:55.487945][info] BundleAdjustmentCeres::adjust start
+[02:15:55.489452][info] BundleAdjustmentCeres::adjust end
+[02:15:55.505042][info] BundleAdjustmentCeres::adjust start
+[02:15:55.507042][info] BundleAdjustmentCeres::adjust end
+[02:15:55.539645][info] BundleAdjustmentCeres::adjust start
+[02:15:55.541648][info] BundleAdjustmentCeres::adjust end
+[02:15:55.919930][info] BundleAdjustmentCeres::adjust start
+[02:15:55.923451][info] BundleAdjustmentCeres::adjust end
+[02:15:55.941224][info] Update Reconstruction:
+	- resection id: 38
+	- # images in the resection group: 1
+	- # images remaining: 54
+[02:15:55.949313][info] [253/306] Robust Resection of view: 1193786321
+[02:15:56.015394][info] BundleAdjustmentCeres::adjust start
+[02:15:56.016394][info] BundleAdjustmentCeres::adjust end
+[02:15:56.029900][info] Update Reconstruction:
+	- resection id: 38
+	- # images in the resection group: 1
+	- # images remaining: 53
+[02:15:56.037405][info] [254/306] Robust Resection of view: 1054867578
+[02:15:56.078432][info] BundleAdjustmentCeres::adjust start
+[02:15:56.079432][info] BundleAdjustmentCeres::adjust end
+[02:15:56.178023][info] Bundle adjustment start.
+[02:15:56.213559][info] Start bundle adjustment iteration: 0
+[02:15:56.213559][info] BundleAdjustmentCeres::adjust start
+[02:15:57.161210][info] BundleAdjustmentCeres::adjust end
+[02:15:57.178543][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.880575 s
+	- poses:
+	    - # refined:  46
+	    - # constant: 26
+	    - # ignored:  182
+	- landmarks:
+	    - # refined:  57822
+	    - # constant: 0
+	    - # ignored:  62528
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 1
+	    - # ignored:  0
+	- # residual blocks: 115644
+	- # successful iterations: 18
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.741166
+	- final   RMSE: 0.689014
+[02:15:57.236419][info] Remove outliers: 
+	- # outliers residual error: 571
+	- # outliers angular error: 0
+[02:15:57.246980][info] Bundle adjustment iteration: 0 took 1033 msec.
+[02:15:57.246980][info] Start bundle adjustment iteration: 1
+[02:15:57.246980][info] BundleAdjustmentCeres::adjust start
+[02:15:57.602041][info] BundleAdjustmentCeres::adjust end
+[02:15:57.618700][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.286171 s
+	- poses:
+	    - # refined:  46
+	    - # constant: 26
+	    - # ignored:  182
+	- landmarks:
+	    - # refined:  57195
+	    - # constant: 0
+	    - # ignored:  62528
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 1
+	    - # ignored:  0
+	- # residual blocks: 114390
+	- # successful iterations: 4
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.50815
+	- final   RMSE: 0.501565
+[02:15:57.681439][info] Remove outliers: 
+	- # outliers residual error: 30
+	- # outliers angular error: 0
+[02:15:57.694625][info] Bundle adjustment iteration: 1 took 448 msec.
+[02:15:57.694625][info] Bundle adjustment with 2 iterations took 1516 msec.
+[02:15:57.716211][info] Update Reconstruction:
+	- resection id: 39
+	- # images in the resection group: 19
+	- # images remaining: 52
+[02:15:57.726259][info] [255/306] Robust Resection of view: 1062819050
+[02:15:57.726259][info] [255/306] Robust Resection of view: 1043192865
+[02:15:57.727273][info] [255/306] Robust Resection of view: 1854273664
+[02:15:57.727787][info] [255/306] Robust Resection of view: 1025992093
+[02:15:57.727787][info] [255/306] Robust Resection of view: 1049100389
+[02:15:57.727787][info] [255/306] Robust Resection of view: 479842410
+[02:15:57.730305][info] [255/306] Robust Resection of view: 1187862736
+[02:15:57.730305][info] [255/306] Robust Resection of view: 798925857
+[02:15:57.726259][info] [255/306] Robust Resection of view: 485112590
+[02:15:57.732304][info] [255/306] Robust Resection of view: 1194999319
+[02:15:57.732304][info] [255/306] Robust Resection of view: 1869505241
+[02:15:57.735304][info] [255/306] Robust Resection of view: 1073015106
+[02:15:57.735304][info] [255/306] Robust Resection of view: 1054543988
+[02:15:57.735304][info] [255/306] Robust Resection of view: 1061383358
+[02:15:57.735806][info] [255/306] Robust Resection of view: 1055527832
+[02:15:57.735806][info] [255/306] Robust Resection of view: 1596408701
+[02:15:57.736808][info] [255/306] Robust Resection of view: 1052047008
+[02:15:57.736808][info] [255/306] Robust Resection of view: 797651855
+[02:15:57.736808][info] [255/306] Robust Resection of view: 1868066559
+[02:15:57.777670][info] BundleAdjustmentCeres::adjust start
+[02:15:57.778184][info] BundleAdjustmentCeres::adjust end
+[02:15:57.778184][info] BundleAdjustmentCeres::adjust start
+[02:15:57.778749][info] BundleAdjustmentCeres::adjust end
+[02:15:57.790260][info] BundleAdjustmentCeres::adjust start
+[02:15:57.791763][info] BundleAdjustmentCeres::adjust start
+[02:15:57.791763][info] BundleAdjustmentCeres::adjust end
+[02:15:57.792769][info] BundleAdjustmentCeres::adjust end
+[02:15:57.796272][info] BundleAdjustmentCeres::adjust start
+[02:15:57.797309][info] BundleAdjustmentCeres::adjust end
+[02:15:57.797825][info] BundleAdjustmentCeres::adjust start
+[02:15:57.798334][info] BundleAdjustmentCeres::adjust end
+[02:15:57.802338][info] BundleAdjustmentCeres::adjust start
+[02:15:57.803337][info] BundleAdjustmentCeres::adjust end
+[02:15:57.804337][info] BundleAdjustmentCeres::adjust start
+[02:15:57.805337][info] BundleAdjustmentCeres::adjust end
+[02:15:57.807339][info] BundleAdjustmentCeres::adjust start
+[02:15:57.807339][info] BundleAdjustmentCeres::adjust start
+[02:15:57.808338][info] BundleAdjustmentCeres::adjust end
+[02:15:57.808338][info] BundleAdjustmentCeres::adjust start
+[02:15:57.808338][info] BundleAdjustmentCeres::adjust start
+[02:15:57.808338][info] BundleAdjustmentCeres::adjust end
+[02:15:57.809339][info] BundleAdjustmentCeres::adjust end
+[02:15:57.809339][info] BundleAdjustmentCeres::adjust end
+[02:15:57.810848][info] BundleAdjustmentCeres::adjust start
+[02:15:57.810848][info] BundleAdjustmentCeres::adjust end
+[02:15:57.825395][info] BundleAdjustmentCeres::adjust start
+[02:15:57.826395][info] BundleAdjustmentCeres::adjust end
+[02:15:57.844406][info] BundleAdjustmentCeres::adjust start
+[02:15:57.845407][info] BundleAdjustmentCeres::adjust end
+[02:15:57.849918][info] BundleAdjustmentCeres::adjust start
+[02:15:57.850917][info] BundleAdjustmentCeres::adjust end
+[02:15:57.883418][info] BundleAdjustmentCeres::adjust start
+[02:15:57.884420][info] BundleAdjustmentCeres::adjust end
+[02:15:58.030169][info] BundleAdjustmentCeres::adjust start
+[02:15:58.031671][info] BundleAdjustmentCeres::adjust end
+[02:15:58.043054][info] BundleAdjustmentCeres::adjust start
+[02:15:58.044244][info] BundleAdjustmentCeres::adjust end
+[02:15:58.204315][info] Bundle adjustment start.
+[02:15:58.253150][info] Start bundle adjustment iteration: 0
+[02:15:58.253150][info] BundleAdjustmentCeres::adjust start
+[02:15:58.693431][info] BundleAdjustmentCeres::adjust end
+[02:15:58.703422][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.392992 s
+	- poses:
+	    - # refined:  29
+	    - # constant: 23
+	    - # ignored:  221
+	- landmarks:
+	    - # refined:  39721
+	    - # constant: 0
+	    - # ignored:  74707
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 1
+	    - # ignored:  0
+	- # residual blocks: 79442
+	- # successful iterations: 12
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.956755
+	- final   RMSE: 0.797852
+[02:15:58.763913][info] Remove outliers: 
+	- # outliers residual error: 832
+	- # outliers angular error: 5
+[02:15:58.774915][info] Bundle adjustment iteration: 0 took 521 msec.
+[02:15:58.774915][info] Start bundle adjustment iteration: 1
+[02:15:58.774915][info] BundleAdjustmentCeres::adjust start
+[02:15:59.002156][info] BundleAdjustmentCeres::adjust end
+[02:15:59.013101][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.180101 s
+	- poses:
+	    - # refined:  29
+	    - # constant: 23
+	    - # ignored:  221
+	- landmarks:
+	    - # refined:  38783
+	    - # constant: 0
+	    - # ignored:  74707
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 1
+	    - # ignored:  0
+	- # residual blocks: 77566
+	- # successful iterations: 5
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.519529
+	- final   RMSE: 0.499712
+[02:15:59.073163][info] Remove outliers: 
+	- # outliers residual error: 41
+	- # outliers angular error: 1
+[02:15:59.084166][info] Bundle adjustment iteration: 1 took 309 msec.
+[02:15:59.084166][info] Bundle adjustment with 2 iterations took 879 msec.
+[02:15:59.113674][info] Update Reconstruction:
+	- resection id: 40
+	- # images in the resection group: 1
+	- # images remaining: 33
+[02:15:59.124600][info] [274/306] Robust Resection of view: 1008177574
+[02:15:59.812614][info] BundleAdjustmentCeres::adjust start
+[02:15:59.814666][info] BundleAdjustmentCeres::adjust end
+[02:15:59.830084][info] Update Reconstruction:
+	- resection id: 40
+	- # images in the resection group: 1
+	- # images remaining: 32
+[02:15:59.839037][info] [275/306] Robust Resection of view: 1547224655
+[02:15:59.852184][info] Resection of view 1547224655 failed.
+[02:15:59.865185][info] Update Reconstruction:
+	- resection id: 40
+	- # images in the resection group: 1
+	- # images remaining: 31
+[02:15:59.875187][info] [275/306] Robust Resection of view: 1561517395
+[02:15:59.888186][info] Resection of view 1561517395 failed.
+[02:15:59.900693][info] Update Reconstruction:
+	- resection id: 40
+	- # images in the resection group: 1
+	- # images remaining: 30
+[02:15:59.911740][info] [275/306] Robust Resection of view: 1409703891
+[02:15:59.920938][info] Resection of view 1409703891 failed.
+[02:15:59.935727][info] Update Reconstruction:
+	- resection id: 40
+	- # images in the resection group: 1
+	- # images remaining: 29
+[02:15:59.945707][info] [275/306] Robust Resection of view: 1690470884
+[02:15:59.954368][info] Resection of view 1690470884 failed.
+[02:15:59.967368][info] Update Reconstruction:
+	- resection id: 40
+	- # images in the resection group: 1
+	- # images remaining: 28
+[02:15:59.977370][info] [275/306] Robust Resection of view: 1410115233
+[02:15:59.986373][info] Resection of view 1410115233 failed.
+[02:15:59.998886][info] Update Reconstruction:
+	- resection id: 40
+	- # images in the resection group: 1
+	- # images remaining: 27
+[02:16:00.008885][info] [275/306] Robust Resection of view: 1419754034
+[02:16:00.017893][info] Resection of view 1419754034 failed.
+[02:16:00.030412][info] Update Reconstruction:
+	- resection id: 40
+	- # images in the resection group: 1
+	- # images remaining: 26
+[02:16:00.040412][info] [275/306] Robust Resection of view: 1679985292
+[02:16:00.047409][info] Resection of view 1679985292 failed.
+[02:16:00.059411][info] Update Reconstruction:
+	- resection id: 40
+	- # images in the resection group: 1
+	- # images remaining: 25
+[02:16:00.068409][info] [275/306] Robust Resection of view: 1720084845
+[02:16:00.076410][info] Resection of view 1720084845 failed.
+[02:16:00.088412][info] Update Reconstruction:
+	- resection id: 40
+	- # images in the resection group: 1
+	- # images remaining: 24
+[02:16:00.097919][info] [275/306] Robust Resection of view: 1723592796
+[02:16:00.103918][info] Resection of view 1723592796 failed.
+[02:16:00.115920][info] Update Reconstruction:
+	- resection id: 40
+	- # images in the resection group: 1
+	- # images remaining: 23
+[02:16:00.124920][info] [275/306] Robust Resection of view: 1694254024
+[02:16:00.132918][info] Resection of view 1694254024 failed.
+[02:16:00.144921][info] Update Reconstruction:
+	- resection id: 40
+	- # images in the resection group: 1
+	- # images remaining: 22
+[02:16:00.153920][info] [275/306] Robust Resection of view: 1581422096
+[02:16:00.160951][info] Resection of view 1581422096 failed.
+[02:16:00.172954][info] Update Reconstruction:
+	- resection id: 40
+	- # images in the resection group: 1
+	- # images remaining: 21
+[02:16:00.182522][info] [275/306] Robust Resection of view: 1581074959
+[02:16:00.189255][info] Resection of view 1581074959 failed.
+[02:16:00.202003][info] Update Reconstruction:
+	- resection id: 40
+	- # images in the resection group: 1
+	- # images remaining: 20
+[02:16:00.211005][info] [275/306] Robust Resection of view: 1703762518
+[02:16:00.217538][info] Resection of view 1703762518 failed.
+[02:16:00.230064][info] Update Reconstruction:
+	- resection id: 40
+	- # images in the resection group: 1
+	- # images remaining: 19
+[02:16:00.238063][info] [275/306] Robust Resection of view: 1680102324
+[02:16:00.245348][info] Resection of view 1680102324 failed.
+[02:16:00.257093][info] Update Reconstruction:
+	- resection id: 40
+	- # images in the resection group: 1
+	- # images remaining: 18
+[02:16:00.266093][info] [275/306] Robust Resection of view: 1709383982
+[02:16:00.273095][info] Resection of view 1709383982 failed.
+[02:16:00.285098][info] Update Reconstruction:
+	- resection id: 40
+	- # images in the resection group: 1
+	- # images remaining: 17
+[02:16:00.294604][info] [275/306] Robust Resection of view: 1600888480
+[02:16:00.300603][info] Resection of view 1600888480 failed.
+[02:16:00.313604][info] Update Reconstruction:
+	- resection id: 40
+	- # images in the resection group: 1
+	- # images remaining: 16
+[02:16:00.322606][info] [275/306] Robust Resection of view: 1263946261
+[02:16:00.328931][info] Resection of view 1263946261 failed.
+[02:16:00.341190][info] Update Reconstruction:
+	- resection id: 40
+	- # images in the resection group: 1
+	- # images remaining: 15
+[02:16:00.350187][info] [275/306] Robust Resection of view: 1678841831
+[02:16:00.356189][info] Resection of view 1678841831 failed.
+[02:16:00.368911][info] Update Reconstruction:
+	- resection id: 40
+	- # images in the resection group: 1
+	- # images remaining: 14
+[02:16:00.378635][info] [275/306] Robust Resection of view: 1684378456
+[02:16:00.383635][info] Resection of view 1684378456 failed.
+[02:16:00.396994][info] Update Reconstruction:
+	- resection id: 40
+	- # images in the resection group: 1
+	- # images remaining: 13
+[02:16:00.404993][info] [275/306] Robust Resection of view: 1697173155
+[02:16:00.404993][info] Resection of view 1697173155 failed.
+[02:16:00.416536][info] Update Reconstruction:
+	- resection id: 40
+	- # images in the resection group: 1
+	- # images remaining: 12
+[02:16:00.426558][info] [275/306] Robust Resection of view: 1683035643
+[02:16:00.426558][info] Resection of view 1683035643 failed.
+[02:16:00.437558][info] Update Reconstruction:
+	- resection id: 40
+	- # images in the resection group: 1
+	- # images remaining: 11
+[02:16:00.447558][info] [275/306] Robust Resection of view: 1103827286
+[02:16:00.447558][info] Resection of view 1103827286 failed.
+[02:16:00.458559][info] Update Reconstruction:
+	- resection id: 40
+	- # images in the resection group: 1
+	- # images remaining: 10
+[02:16:00.467558][info] [275/306] Robust Resection of view: 1583524436
+[02:16:00.467558][info] Resection of view 1583524436 failed.
+[02:16:00.478565][info] Update Reconstruction:
+	- resection id: 40
+	- # images in the resection group: 1
+	- # images remaining: 9
+[02:16:00.486563][info] [275/306] Robust Resection of view: 1073887429
+[02:16:00.486563][info] Resection of view 1073887429 failed.
+[02:16:00.498069][info] Update Reconstruction:
+	- resection id: 40
+	- # images in the resection group: 1
+	- # images remaining: 8
+[02:16:00.507068][info] [275/306] Robust Resection of view: 1103023086
+[02:16:00.507068][info] Resection of view 1103023086 failed.
+[02:16:00.518068][info] Update Reconstruction:
+	- resection id: 40
+	- # images in the resection group: 1
+	- # images remaining: 7
+[02:16:00.527068][info] [275/306] Robust Resection of view: 1683097450
+[02:16:00.527068][info] Resection of view 1683097450 failed.
+[02:16:00.539070][info] Update Reconstruction:
+	- resection id: 40
+	- # images in the resection group: 1
+	- # images remaining: 6
+[02:16:00.548068][info] [275/306] Robust Resection of view: 1107249133
+[02:16:00.548068][info] Resection of view 1107249133 failed.
+[02:16:00.560068][info] Update Reconstruction:
+	- resection id: 40
+	- # images in the resection group: 1
+	- # images remaining: 5
+[02:16:00.569068][info] [275/306] Robust Resection of view: 1736666752
+[02:16:00.569068][info] Resection of view 1736666752 failed.
+[02:16:00.580072][info] Update Reconstruction:
+	- resection id: 40
+	- # images in the resection group: 1
+	- # images remaining: 4
+[02:16:00.589073][info] [275/306] Robust Resection of view: 1707902444
+[02:16:00.589073][info] Resection of view 1707902444 failed.
+[02:16:00.600972][info] Update Reconstruction:
+	- resection id: 40
+	- # images in the resection group: 1
+	- # images remaining: 3
+[02:16:00.610235][info] [275/306] Robust Resection of view: 1740242742
+[02:16:00.610235][info] Resection of view 1740242742 failed.
+[02:16:00.621294][info] Update Reconstruction:
+	- resection id: 40
+	- # images in the resection group: 1
+	- # images remaining: 2
+[02:16:00.632294][info] [275/306] Robust Resection of view: 1695155456
+[02:16:00.632294][info] Resection of view 1695155456 failed.
+[02:16:00.644300][info] Update Reconstruction:
+	- resection id: 40
+	- # images in the resection group: 1
+	- # images remaining: 1
+[02:16:00.652987][info] [275/306] Robust Resection of view: 1739385058
+[02:16:00.653510][info] Resection of view 1739385058 failed.
+[02:16:00.684775][info] Bundle adjustment start.
+[02:16:00.719284][info] Start bundle adjustment iteration: 0
+[02:16:00.719284][info] BundleAdjustmentCeres::adjust start
+[02:16:00.871420][info] BundleAdjustmentCeres::adjust end
+[02:16:00.878412][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.121482 s
+	- poses:
+	    - # refined:  18
+	    - # constant: 11
+	    - # ignored:  245
+	- landmarks:
+	    - # refined:  24092
+	    - # constant: 0
+	    - # ignored:  79767
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 1
+	    - # ignored:  0
+	- # residual blocks: 48184
+	- # successful iterations: 4
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.530414
+	- final   RMSE: 0.503301
+[02:16:00.938480][info] Remove outliers: 
+	- # outliers residual error: 37
+	- # outliers angular error: 0
+[02:16:00.949478][info] Bundle adjustment iteration: 0 took 229 msec.
+[02:16:00.949478][info] Bundle adjustment with 1 iterations took 264 msec.
+[02:16:00.951478][info] Incremental Reconstruction start iteration 1:
+	- # number of resection groups: 41
+	- # number of poses: 274
+	- # number of landmarks: 86696
+[02:16:00.963482][info] Update Reconstruction:
+	- resection id: 41
+	- # images in the resection group: 1
+	- # images remaining: 32
+[02:16:00.972479][info] [275/306] Robust Resection of view: 1547224655
+[02:16:00.986480][info] Resection of view 1547224655 failed.
+[02:16:00.998987][info] Update Reconstruction:
+	- resection id: 41
+	- # images in the resection group: 1
+	- # images remaining: 31
+[02:16:01.008891][info] [275/306] Robust Resection of view: 1561517395
+[02:16:01.024697][info] BundleAdjustmentCeres::adjust start
+[02:16:01.025701][info] BundleAdjustmentCeres::adjust end
+[02:16:01.039700][info] Update Reconstruction:
+	- resection id: 41
+	- # images in the resection group: 1
+	- # images remaining: 30
+[02:16:01.049432][info] [276/306] Robust Resection of view: 1409703891
+[02:16:01.058815][info] Resection of view 1409703891 failed.
+[02:16:01.071885][info] Update Reconstruction:
+	- resection id: 41
+	- # images in the resection group: 1
+	- # images remaining: 29
+[02:16:01.082364][info] [276/306] Robust Resection of view: 1690470884
+[02:16:01.091445][info] Resection of view 1690470884 failed.
+[02:16:01.104455][info] Update Reconstruction:
+	- resection id: 41
+	- # images in the resection group: 1
+	- # images remaining: 28
+[02:16:01.114184][info] [276/306] Robust Resection of view: 1410115233
+[02:16:01.122187][info] Resection of view 1410115233 failed.
+[02:16:01.136699][info] Update Reconstruction:
+	- resection id: 41
+	- # images in the resection group: 1
+	- # images remaining: 27
+[02:16:01.147195][info] [276/306] Robust Resection of view: 1419754034
+[02:16:01.156200][info] Resection of view 1419754034 failed.
+[02:16:01.169782][info] Update Reconstruction:
+	- resection id: 41
+	- # images in the resection group: 1
+	- # images remaining: 26
+[02:16:01.179788][info] [276/306] Robust Resection of view: 1679985292
+[02:16:01.186788][info] Resection of view 1679985292 failed.
+[02:16:01.199821][info] Update Reconstruction:
+	- resection id: 41
+	- # images in the resection group: 1
+	- # images remaining: 25
+[02:16:01.210155][info] [276/306] Robust Resection of view: 1720084845
+[02:16:01.217662][info] Resection of view 1720084845 failed.
+[02:16:01.230670][info] Update Reconstruction:
+	- resection id: 41
+	- # images in the resection group: 1
+	- # images remaining: 24
+[02:16:01.241367][info] [276/306] Robust Resection of view: 1723592796
+[02:16:01.247466][info] Resection of view 1723592796 failed.
+[02:16:01.261532][info] Update Reconstruction:
+	- resection id: 41
+	- # images in the resection group: 1
+	- # images remaining: 23
+[02:16:01.269616][info] [276/306] Robust Resection of view: 1694254024
+[02:16:01.277123][info] Resection of view 1694254024 failed.
+[02:16:01.290127][info] Update Reconstruction:
+	- resection id: 41
+	- # images in the resection group: 1
+	- # images remaining: 22
+[02:16:01.301155][info] [276/306] Robust Resection of view: 1581422096
+[02:16:01.308070][info] Resection of view 1581422096 failed.
+[02:16:01.320546][info] Update Reconstruction:
+	- resection id: 41
+	- # images in the resection group: 1
+	- # images remaining: 21
+[02:16:01.331129][info] [276/306] Robust Resection of view: 1703762518
+[02:16:01.337320][info] Resection of view 1703762518 failed.
+[02:16:01.350818][info] Update Reconstruction:
+	- resection id: 41
+	- # images in the resection group: 1
+	- # images remaining: 20
+[02:16:01.360939][info] [276/306] Robust Resection of view: 1581074959
+[02:16:01.367612][info] Resection of view 1581074959 failed.
+[02:16:01.381066][info] Update Reconstruction:
+	- resection id: 41
+	- # images in the resection group: 1
+	- # images remaining: 19
+[02:16:01.390719][info] [276/306] Robust Resection of view: 1680102324
+[02:16:01.397230][info] Resection of view 1680102324 failed.
+[02:16:01.409739][info] Update Reconstruction:
+	- resection id: 41
+	- # images in the resection group: 1
+	- # images remaining: 18
+[02:16:01.418780][info] [276/306] Robust Resection of view: 1684378456
+[02:16:01.425808][info] Resection of view 1684378456 failed.
+[02:16:01.438235][info] Update Reconstruction:
+	- resection id: 41
+	- # images in the resection group: 1
+	- # images remaining: 17
+[02:16:01.447843][info] [276/306] Robust Resection of view: 1600888480
+[02:16:01.454354][info] Resection of view 1600888480 failed.
+[02:16:01.467348][info] Update Reconstruction:
+	- resection id: 41
+	- # images in the resection group: 1
+	- # images remaining: 16
+[02:16:01.477813][info] [276/306] Robust Resection of view: 1709383982
+[02:16:01.484076][info] Resection of view 1709383982 failed.
+[02:16:01.507320][info] Update Reconstruction:
+	- resection id: 41
+	- # images in the resection group: 1
+	- # images remaining: 15
+[02:16:01.517866][info] [276/306] Robust Resection of view: 1263946261
+[02:16:01.524487][info] Resection of view 1263946261 failed.
+[02:16:01.538619][info] Update Reconstruction:
+	- resection id: 41
+	- # images in the resection group: 1
+	- # images remaining: 14
+[02:16:01.550696][info] [276/306] Robust Resection of view: 1678841831
+[02:16:01.556803][info] Resection of view 1678841831 failed.
+[02:16:01.570386][info] Update Reconstruction:
+	- resection id: 41
+	- # images in the resection group: 1
+	- # images remaining: 13
+[02:16:01.580519][info] [276/306] Robust Resection of view: 1697173155
+[02:16:01.580519][info] Resection of view 1697173155 failed.
+[02:16:01.593160][info] Update Reconstruction:
+	- resection id: 41
+	- # images in the resection group: 1
+	- # images remaining: 12
+[02:16:01.602188][info] [276/306] Robust Resection of view: 1683035643
+[02:16:01.603192][info] Resection of view 1683035643 failed.
+[02:16:01.617818][info] Update Reconstruction:
+	- resection id: 41
+	- # images in the resection group: 1
+	- # images remaining: 11
+[02:16:01.630416][info] [276/306] Robust Resection of view: 1103827286
+[02:16:01.630416][info] Resection of view 1103827286 failed.
+[02:16:01.642478][info] Update Reconstruction:
+	- resection id: 41
+	- # images in the resection group: 1
+	- # images remaining: 10
+[02:16:01.652475][info] [276/306] Robust Resection of view: 1583524436
+[02:16:01.652475][info] Resection of view 1583524436 failed.
+[02:16:01.664339][info] Update Reconstruction:
+	- resection id: 41
+	- # images in the resection group: 1
+	- # images remaining: 9
+[02:16:01.674846][info] [276/306] Robust Resection of view: 1073887429
+[02:16:01.674846][info] Resection of view 1073887429 failed.
+[02:16:01.687571][info] Update Reconstruction:
+	- resection id: 41
+	- # images in the resection group: 1
+	- # images remaining: 8
+[02:16:01.697076][info] [276/306] Robust Resection of view: 1103023086
+[02:16:01.697076][info] Resection of view 1103023086 failed.
+[02:16:01.710387][info] Update Reconstruction:
+	- resection id: 41
+	- # images in the resection group: 1
+	- # images remaining: 7
+[02:16:01.720391][info] [276/306] Robust Resection of view: 1683097450
+[02:16:01.720391][info] Resection of view 1683097450 failed.
+[02:16:01.732898][info] Update Reconstruction:
+	- resection id: 41
+	- # images in the resection group: 1
+	- # images remaining: 6
+[02:16:01.743899][info] [276/306] Robust Resection of view: 1707902444
+[02:16:01.743899][info] Resection of view 1707902444 failed.
+[02:16:01.756408][info] Update Reconstruction:
+	- resection id: 41
+	- # images in the resection group: 1
+	- # images remaining: 5
+[02:16:01.765906][info] [276/306] Robust Resection of view: 1107249133
+[02:16:01.765906][info] Resection of view 1107249133 failed.
+[02:16:01.779710][info] Update Reconstruction:
+	- resection id: 41
+	- # images in the resection group: 1
+	- # images remaining: 4
+[02:16:01.788221][info] [276/306] Robust Resection of view: 1736666752
+[02:16:01.789219][info] Resection of view 1736666752 failed.
+[02:16:01.800685][info] Update Reconstruction:
+	- resection id: 41
+	- # images in the resection group: 1
+	- # images remaining: 3
+[02:16:01.811196][info] [276/306] Robust Resection of view: 1740242742
+[02:16:01.811196][info] Resection of view 1740242742 failed.
+[02:16:01.823225][info] Update Reconstruction:
+	- resection id: 41
+	- # images in the resection group: 1
+	- # images remaining: 2
+[02:16:01.833246][info] [276/306] Robust Resection of view: 1695155456
+[02:16:01.833246][info] Resection of view 1695155456 failed.
+[02:16:01.845816][info] Update Reconstruction:
+	- resection id: 41
+	- # images in the resection group: 1
+	- # images remaining: 1
+[02:16:01.854321][info] [276/306] Robust Resection of view: 1739385058
+[02:16:01.854321][info] Resection of view 1739385058 failed.
+[02:16:01.859327][info] Bundle adjustment start.
+[02:16:01.894929][info] Start bundle adjustment iteration: 0
+[02:16:01.894929][info] BundleAdjustmentCeres::adjust start
+[02:16:02.034277][info] BundleAdjustmentCeres::adjust end
+[02:16:02.039784][info] Bundle Adjustment Statistics:
+	- local strategy enabled: no
+	- adjustment duration: 0.113652 s
+	- poses:
+	    - # refined:  11
+	    - # constant: 11
+	    - # ignored:  253
+	- landmarks:
+	    - # refined:  20721
+	    - # constant: 0
+	    - # ignored:  81093
+	- intrinsics:
+	    - # refined:  1
+	    - # constant: 1
+	    - # ignored:  0
+	- # residual blocks: 41442
+	- # successful iterations: 7
+	- # unsuccessful iterations: 0
+	- initial RMSE: 0.533048
+	- final   RMSE: 0.512471
+[02:16:02.100313][info] Remove outliers: 
+	- # outliers residual error: 32
+	- # outliers angular error: 0
+[02:16:02.135421][info] Bundle adjustment iteration: 0 took 239 msec.
+[02:16:02.135421][info] Bundle adjustment with 1 iterations took 276 msec.
+[02:16:02.136421][info] Incremental Reconstruction completed with 2 iterations:
+	- # number of resection groups: 42
+	- # number of poses: 274
+	- # number of landmarks: 86693
+[02:16:02.192357][info] Structure from Motion statistics:
+	- # input images: 306
+	- # cameras calibrated: 274
+	- # poses: 274
+	- # landmarks: 86693
+	- elapsed time: 54.924
+	- residual RMSE: 2.25266
+[02:16:02.209369][info]  - # dspsift: 86693
+[02:16:02.288021][info] Histogram of residuals:
+
+0	|	1.1e+04
+0.2	|	1.5e+04
+0.4	|	1.7e+04
+0.6	|	1.7e+04
+0.8	|	1.7e+04
+1	|	1.6e+04
+1.2	|	1.5e+04
+1.4	|	1.4e+04
+1.6	|	1.3e+04
+1.8	|	1.2e+04
+2	|	1.1e+04
+2.2	|	1.1e+04
+2.4	|	9.6e+03
+2.6	|	9e+03
+2.8	|	8.3e+03
+3	|	7.7e+03
+3.2	|	7e+03
+3.4	|	6.5e+03
+3.6	|	6.2e+03
+3.8	|	5.5e+03
+4	|	5.3e+03
+4.2	|	4.8e+03
+4.4	|	4.3e+03
+4.6	|	4.1e+03
+4.8	|	3.8e+03
+5	|	3.5e+03
+5.2	|	3.1e+03
+5.4	|	2.9e+03
+5.6	|	2.7e+03
+5.8	|	2.4e+03
+6	|	2.2e+03
+6.2	|	2e+03
+6.4	|	1.8e+03
+6.6	|	1.7e+03
+6.8	|	1.4e+03
+7	|	1.2e+03
+7.2	|	1e+03
+7.4	|	9.2e+02
+7.6	|	8.3e+02
+7.8	|	6.7e+02
+8	|	5.4e+02
+8.2	|	5.2e+02
+8.4	|	4.3e+02
+8.6	|	4.1e+02
+8.8	|	3.5e+02
+9	|	3.1e+02
+9.2	|	2.4e+02
+9.4	|	2.1e+02
+9.6	|	1.9e+02
+9.8	|	1.6e+02
+10	|	1.5e+02
+10	|	1.2e+02
+10	|	93
+11	|	79
+11	|	73
+11	|	70
+11	|	59
+11	|	51
+12	|	54
+12	|	48
+12	|	42
+12	|	40
+12	|	31
+13	|	36
+13	|	28
+13	|	15
+13	|	19
+13	|	19
+14	|	13
+14	|	13
+14	|	13
+14	|	4
+14	|	11
+15	|	9
+15	|	10
+15	|	6
+15	|	5
+15	|	13
+16	|	10
+16	|	7
+16	|	4
+16	|	12
+16	|	6
+17	|	3
+17	|	11
+17	|	7
+17	|	8
+17	|	6
+18	|	4
+18	|	7
+18	|	1
+18	|	7
+18	|	4
+19	|	2
+19	|	5
+19	|	7
+19	|	4
+19	|	3
+20	|	2
+20	|	2
+20	|	3
+20	|	5
+20	|	4
+21	|	4
+21	|	0
+21	|	3
+21	|	2
+21	|	0
+22	|	1
+22	|	1
+22	|	3
+22	|	0
+22	|	0
+23	|	1
+23	|	0
+23	|	0
+23	|	1
+23	|	1
+24	|	1
+24	|	1
+24	|	1
+24	|	0
+24	|	0
+25	|	1
+25	|	1
+25	|	2
+25	|	1
+25	|	1
+26	|	1
+26	|	0
+26	|	1
+26	|	0
+26	|	2
+27	|	1
+27	|	0
+27	|	0
+27	|	0
+27	|	0
+28	|	1
+28	|	0
+28	|	0
+28	|	0
+28	|	1
+29	|	0
+29	|	0
+29	|	1
+29	|	0
+29	|	0
+30	|	0
+30	|	0
+30
+[02:16:02.294020][info] # landmarks: 86693
+[02:16:02.294020][info] # overall observations: 285605
+[02:16:02.294020][info] Landmarks observations length min: 2, mean: 3.29444, median: 2, max: 103
+[02:16:02.294020][info] Histogram of observations length:
+
+0	|	0
+1	|	0
+2	|	52787
+3	|	14409
+4	|	6690
+5	|	3731
+6	|	2405
+7	|	1607
+8	|	1158
+9	|	767
+10	|	600
+11	|	474
+12	|	402
+13	|	277
+14	|	230
+15	|	182
+16	|	133
+17	|	100
+18	|	92
+19	|	76
+20	|	62
+21	|	67
+22	|	60
+23	|	40
+24	|	34
+25	|	31
+26	|	20
+27	|	24
+28	|	19
+29	|	25
+30	|	20
+31	|	15
+32	|	13
+33	|	13
+34	|	7
+35	|	10
+36	|	11
+37	|	8
+38	|	8
+39	|	10
+40	|	5
+41	|	3
+42	|	5
+43	|	5
+44	|	3
+45	|	2
+46	|	2
+47	|	3
+48	|	2
+49	|	1
+50	|	4
+51	|	1
+52	|	3
+53	|	2
+54	|	1
+55	|	3
+56	|	2
+57	|	1
+58	|	3
+59	|	0
+60	|	0
+61	|	4
+62	|	0
+63	|	2
+64	|	1
+65	|	2
+66	|	1
+67	|	2
+68	|	0
+69	|	1
+70	|	0
+71	|	0
+72	|	1
+73	|	1
+74	|	0
+75	|	0
+76	|	3
+77	|	3
+78	|	0
+79	|	0
+80	|	0
+81	|	0
+82	|	0
+83	|	0
+84	|	1
+85	|	0
+86	|	0
+87	|	0
+88	|	0
+89	|	0
+90	|	0
+91	|	0
+92	|	1
+93	|	0
+94	|	0
+95	|	0
+96	|	0
+97	|	0
+98	|	0
+99	|	0
+100	|	1
+101	|	0
+102	|	0
+103	|	1
+104
+[02:16:02.298273][info] Landmarks per view min: 0, mean: 0, median: 0, max: 0
+[02:16:02.298273][info] Histogram of nb landmarks per view:
+
+0	|	0
+0	|	0
+0	|	0
+0	|	0
+0	|	0
+0	|	0
+0	|	0
+0	|	0
+0	|	0
+0	|	0
+1
+[02:16:02.304809][info] X axis rotation:
+  0.999614  0.0269393 0.00685331
+-0.0269393   0.878068   0.477776
+0.00685331  -0.477776   0.878455
+[02:16:02.304809][info] Initial point cloud center: -0.664763 -0.464361   1.82095
+[02:16:02.304809][info] Initial point cloud scale: 3.20263
+[02:16:02.304809][info] No GPS information available to use it.
+
+Compute scene structure color
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+[02:16:05.878490][info] Structure from motion took (s): 62.385000
+[02:16:05.878490][info] Generating HTML report...
+[02:16:05.968207][info] Export SfMData to disk: C:/Users/prodis/Videos/test_photogram/test_video/MeshroomCache/StructureFromMotion/0edaff890c22505dfd2b766b82794cbaac0b7ad1/sfm.abc
+[02:16:06.198855][info] Structure from Motion results:
+	- # input images: 306
+	- # cameras calibrated: 274
+	- # poses: 274
+	- # landmarks: 86693

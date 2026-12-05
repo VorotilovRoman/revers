@@ -1,0 +1,2 @@
+scan/final/scan_final.stl filter=lfs diff=lfs merge=lfs -text
+scan/alignment_v2/scan_aligned_full_v2.stl filter=lfs diff=lfs merge=lfs -text
