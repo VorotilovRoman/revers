@@ -1,7 +1,7 @@
 {
   "README.md": {
-    "sha256": "6af9dae2eb93aaa20eeb4b17d8af89b31484367cb8a977b908ca2bb71a4219b1",
-    "bytes": 4348
+    "sha256": "adb42e9fcd8a67bb940038a449815271f5f6cd7e6dfbbdf1d58b69d50e9e8ef9",
+    "bytes": 4521
   },
   "audit/LR6_v55_final_acceptance.md": {
     "sha256": "27ec41b1b1d78b6970a3d82d672f3944696e9cc123e7042e859850b78e3ef528",
@@ -16,8 +16,8 @@
     "bytes": 7253
   },
   "drawings/README.md": {
-    "sha256": "80d6e5a00109c47fad8d0a706600b3f3d1dcb75a537225beb6395c341be3df0f",
-    "bytes": 4843
+    "sha256": "eddd8ed7ac7d7215a02a6c10f17a0e242c4b6a8a3ea64dcadbe9774c9c387dc0",
+    "bytes": 5273
   },
   "drawings/V55_assembly.svg": {
     "sha256": "9b4445c860047e86916e260bd651a867c82d37b4b3e1c838625e3f23e01bc78f",
@@ -50,6 +50,18 @@
   "export/STEP/KD-01_OCCT_same_drawing.step": {
     "sha256": "920334a22d167757c55632cd8f8da7441d7254048fcd4fda3b8a699e5d582cc3",
     "bytes": 61737
+  },
+  "export/STEP/README_V55.md": {
+    "sha256": "0b9b3e51f784065e44a4b1a1b91e9b85abf30f42564727b7c84507c9d72151f8",
+    "bytes": 3784
+  },
+  "export/STEP/Zahvat_V55_OCCT.step": {
+    "sha256": "d868862494a9872cff6fcd0656b559b9a34cf7277b9526f34cb53cdf2944ea1b",
+    "bytes": 2034460
+  },
+  "export/STEP/Zahvat_V55_OCCT_validation.json": {
+    "sha256": "2a32841fbdbff91190601a6ce06293c48dc75702f33dae9046e46f3627277b08",
+    "bytes": 15010
   },
   "export/STL/KD-01_AutoCAD.stl": {
     "sha256": "61a18747d5b8d9e979980af216585143ca9318be565a00089eb1f93ee37f260f",
@@ -95,6 +107,10 @@
     "sha256": "979077f86731fe4874fcbcc7dedfc54326201ed50c0a7f2223553dfb3869aa1b",
     "bytes": 5182
   },
+  "scan/lr6/v55_native/autocad_accept.log": {
+    "sha256": "4b10a4b13b3a6b338cbe060004bc6832e22770970621a2189e8461f92ad3a36e",
+    "bytes": 136298
+  },
   "scan/lr6/v55_native/cad_v55_fixed.stl": {
     "sha256": "ac5b625082b53ae2a45e02a96785f8725a6d5428a0f73485d4d1df116636f462",
     "bytes": 755884
@@ -119,6 +135,14 @@
     "sha256": "37c03df88c5a3762695f4f37f427c47242afd10745ae06a9dacd316645c07295",
     "bytes": 426302
   },
+  "scripts/build_v55_step.py": {
+    "sha256": "8a67b8cc3d95d52818b0d5055b020dcec08bc269a1448b3f51f46cae68fe1314",
+    "bytes": 7445
+  },
+  "scripts/validate_v55_step.py": {
+    "sha256": "f7bdb005e8f2fc0aa03959e03045e7623971af70d62580e70a9e2ed2488fed1f",
+    "bytes": 4824
+  },
   "tables/lr4_nominals_v14.md": {
     "sha256": "846648ab6bd49c7e9ce90030a8aa84387cab709df68738b6dcb57ddb578a565e",
     "bytes": 15179
@@ -128,7 +152,7 @@
     "bytes": 35632
   },
   "ЛР6_Воротилов_Метелкин.md": {
-    "sha256": "0b342c36f9df0cc0b99a1f4ae7d02507ca878dca0f75c2fb1ad7648949c94140",
-    "bytes": 50756
+    "sha256": "8a02749795c391842399301119975123e854fc1a5bf9292786f0548002974bc1",
+    "bytes": 52499
   }
 }

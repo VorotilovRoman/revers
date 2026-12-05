@@ -18,6 +18,7 @@
 - [V2_Y0.dxf](scan/sections/%D0%9C%D0%B5%D1%82%D0%B5%D0%BB%D0%BA%D0%B8%D0%BD/V2_Y0.dxf)
 - [KD-01_OCCT_same_drawing.step](export/STEP/KD-01_OCCT_same_drawing.step)
 - [KD-01_AutoCAD.stl](export/STL/KD-01_AutoCAD.stl)
+- [Zahvat_V55_OCCT.step](export/STEP/Zahvat_V55_OCCT.step) — аналитическая сборка V5.5; [протокол проверки](export/STEP/README_V55.md).
 - [cad_v55_fixed.stl](scan/lr6/v55_native/cad_v55_fixed.stl)
 
 ## Состав
