@@ -311,7 +311,7 @@
       (zh-cut head tool)))
   (prompt "\nZH_CAP_FASTENER_HEADS=4 (diagnostic envelopes; dimensions unverified)"))
 ;; Fixed conditional visible stack, from mount face toward negative Y:
-;; lower steel R9 t1.75; seal rubber R6.75 t0.75; seal metal R7.25 t1.50;
+;; lower steel R9 t1.75; seal rubber R7.25 t1.75; seal metal R7.25 t0.50;
 ;; head R5 t6.00. Overall protrusion remains NoseLength=10 in mode 3.
 ;; Bore R4 is a representation choice, not a measured hidden shank.
 (defun zh55-ring (cx cz y1 y2 radius layer / ring tool)
@@ -322,8 +322,8 @@
 (defun zh53-central-fastener (face v / cx cz head tool)
   (setq cx 0.55 cz 0.12)
   (zh55-ring cx cz (- face 1.75) face 9.0 "ZH_CENTRAL_WASHER")
-  (zh55-ring cx cz (- face 2.5) (- face 1.75) 6.75 "ZH_CENTRAL_SEAL_RUBBER")
-  (zh55-ring cx cz (- face 4.0) (- face 2.5) 7.25 "ZH_CENTRAL_SEAL_METAL")
+  (zh55-ring cx cz (- face 3.5) (- face 1.75) 7.25 "ZH_CENTRAL_SEAL_RUBBER")
+  (zh55-ring cx cz (- face 4.0) (- face 3.5) 7.25 "ZH_CENTRAL_SEAL_METAL")
   (setq head (zh-pin cx cz (- face (nth 7 v)) (- face 4.0)
                     (/ (nth 12 v) 2.0) "ZH_NOSE")
         tool (zh-prism (zh-hex cx cz (/ 5.0 (sqrt 3.0)))
@@ -586,8 +586,8 @@
 (defun zh55-stack-check (/ specs spec ids e ed layer info lo hi ok count expected r h)
   (vl-load-com)
   (setq specs '(("ZH_CENTRAL_WASHER" 9.0 -11.75 -10.0)
-                ("ZH_CENTRAL_SEAL_RUBBER" 6.75 -12.5 -11.75)
-                ("ZH_CENTRAL_SEAL_METAL" 7.25 -14.0 -12.5)
+                ("ZH_CENTRAL_SEAL_RUBBER" 7.25 -13.5 -11.75)
+                ("ZH_CENTRAL_SEAL_METAL" 7.25 -14.0 -13.5)
                 ("ZH_NOSE" 5.0 -20.0 -14.0))
         ids (zh-ids (zh-selection)) ok T)
   (foreach spec specs
@@ -680,5 +680,5 @@
   (prompt "\nZH_NECK_TEST_RETIRED: scan-derived irregular geometry rejected. Use ZHCASE 1 or 5.")
   (princ))
 (defun c:ZHCORRECT () (prompt "\nRetired in V5.5. Use a new empty drawing.") (princ))
-(prompt "\nV5.5 CANDIDATE: corrected central washer and rubber seal stack. ZHCASE 5, ZHVERIFY, ZHPARAM, ZHACCEPT. NEW drawing only.")
+(prompt "\nV5.5 REVISED: thin seal metal + thick rubber layer. ZHCASE 5, ZHVERIFY, ZHPARAM, ZHACCEPT. NEW drawing only.")
 (princ)

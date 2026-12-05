@@ -230,20 +230,20 @@
     {
       "name": "rubber",
       "layer": "ZH_CENTRAL_SEAL_RUBBER",
-      "r": 6.75,
-      "y0": -12.5,
+      "r": 7.25,
+      "y0": -13.5,
       "y1": -11.75,
       "color": "#181818",
-      "volume_mm3": 69.6549996163112
+      "volume_mm3": 201.0128424445344
     },
     {
       "name": "seal metal",
       "layer": "ZH_CENTRAL_SEAL_METAL",
       "r": 7.25,
       "y0": -14,
-      "y1": -12.5,
+      "y1": -13.5,
       "color": "#a0a0a0",
-      "volume_mm3": 172.2967220953152
+      "volume_mm3": 57.432240698438406
     },
     {
       "name": "head",
@@ -256,5 +256,11 @@
     }
   ],
   "bore_radius_mm": 4,
-  "notes": "Metal/rubber split and bore conditional; no hidden shank; visible outer envelope preserved overall length. R2 > R1."
+  "notes": "Metal/rubber split and bore conditional; no hidden shank; visible outer envelope preserved overall length. R2 > R1.",
+  "previous_revision": "74799356583d251081b9e6ed9c44b97f66577e8f",
+  "photo_revision": {
+    "date": "2026-12-05",
+    "basis": "User close-up photograph of actual central fastener, not calibrated; same apparent metal/rubber OD, thin metal and thick rubber. Flat ring approximation; edge rounding and possible dish not measured.",
+    "changes": "Metal thickness 1.5 -> 0.5; rubber thickness 0.75 -> 1.75; rubber OD 13.5 -> 14.5; all other nominal dimensions unchanged."
+  }
 }
