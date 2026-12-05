@@ -1,7 +1,7 @@
 {
   "source_commit": "b4f1a80094ca2f1346dedbe2f15e7ec9b104fad5",
   "lab": 4,
-  "files": 84,
+  "files": 85,
   "images": 33,
   "models": 2,
   "source_files": [
@@ -9,7 +9,7 @@
       "path": "audit/LR4_acceptance_checklist.md",
       "source": "audit/LR4_acceptance_checklist.md",
       "source_blob": "fc8fff904a24c6b5005e5e1a109daa5d0d0dd7e9",
-      "copy": "identical blob"
+      "copy": "Markdown links adjusted"
     },
     {
       "path": "audit/LR4_teacher_agreement.md",
@@ -21,7 +21,7 @@
       "path": "audit/LR6_fastener_photo_clarification.md",
       "source": "audit/LR6_fastener_photo_clarification.md",
       "source_blob": "966578be453f797440559fec574de95c56b6be96",
-      "copy": "identical blob"
+      "copy": "Markdown links adjusted"
     },
     {
       "path": "md_assets/ЛР5_Воротилов_Метелкин/media/image2.png",
@@ -63,7 +63,7 @@
       "path": "scan/lr4/README.md",
       "source": "scan/lr4/README.md",
       "source_blob": "41db6680b9af9bba02f6657b1426ca93b8a3eae6",
-      "copy": "identical blob"
+      "copy": "Markdown links adjusted"
     },
     {
       "path": "scan/lr4/axial_heights.json",
@@ -423,7 +423,7 @@
       "path": "scan/lr4/section_export.md",
       "source": "scan/lr4/section_export.md",
       "source_blob": "f50d0d73c78d15c73f23b68973f50afdda32fcb4",
-      "copy": "identical blob"
+      "copy": "Markdown links adjusted"
     },
     {
       "path": "scan/lr4/sections.npz",
@@ -489,13 +489,13 @@
       "path": "tables/lr4_nominals_v14.md",
       "source": "tables/lr4_nominals_v14.md",
       "source_blob": "67c4946246d14364795629c07e51b0a2a8996a2c",
-      "copy": "identical blob"
+      "copy": "Markdown links adjusted"
     },
     {
       "path": "tables/lr4_nominals_v20.md",
       "source": "tables/lr4_nominals_v20.md",
       "source_blob": "0502ac24979e2182ba0149683d7dded895da7911",
-      "copy": "identical blob"
+      "copy": "Markdown links adjusted"
     },
     {
       "path": "ЛР4_Воротилов_Метелкин.md",
@@ -507,7 +507,18 @@
       "path": "МУ_лабораторная_4.md",
       "source": "МУ_лабораторная_4.md",
       "source_blob": "284e08ce2f6329bdc98dd169fb7291ab9c327bbb",
+      "copy": "Markdown links adjusted"
+    },
+    {
+      "source": "МУ_лабораторная_4.docx",
+      "path": "МУ_лабораторная_4.docx",
+      "source_blob": "70623abe07af3f633ac37ed4693a70e175834bc3",
       "copy": "identical blob"
     }
-  ]
+  ],
+  "auxiliary_link_review": {
+    "adjusted_files": 7,
+    "links_to_archive": 21,
+    "preexisting_unresolved": []
+  }
 }

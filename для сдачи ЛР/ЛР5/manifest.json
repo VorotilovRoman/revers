@@ -1,7 +1,7 @@
 {
   "source_commit": "b4f1a80094ca2f1346dedbe2f15e7ec9b104fad5",
   "lab": 5,
-  "files": 28,
+  "files": 29,
   "images": 8,
   "models": 2,
   "source_files": [
@@ -45,7 +45,7 @@
       "path": "photogrammetry/lr3_visual_comparison/README.md",
       "source": "photogrammetry/lr3_visual_comparison/README.md",
       "source_blob": "b7cfb696dd5d3cbe82eaf362f1852a15c3200830",
-      "copy": "identical blob"
+      "copy": "Markdown links adjusted"
     },
     {
       "path": "photogrammetry/lr3_visual_comparison/comparison_metrics.json",
@@ -69,7 +69,7 @@
       "path": "photogrammetry/Анализ_SfM_трёх_моделей.md",
       "source": "photogrammetry/Анализ_SfM_трёх_моделей.md",
       "source_blob": "6149761657bc2c88139cfa7ec5d35ba93f6e1cfb",
-      "copy": "identical blob"
+      "copy": "Markdown links adjusted"
     },
     {
       "path": "scan/final/reconstructed_regions.json",
@@ -111,7 +111,7 @@
       "path": "scan/lr4/protocol_A.md",
       "source": "scan/lr4/protocol_A.md",
       "source_blob": "7e36634e3b609e7c87557dbba33082105392ae39",
-      "copy": "identical blob"
+      "copy": "Markdown links adjusted"
     },
     {
       "path": "scan/lr4/section_bands.npz",
@@ -159,7 +159,7 @@
       "path": "tables/lr4_nominals_v14.md",
       "source": "tables/lr4_nominals_v14.md",
       "source_blob": "67c4946246d14364795629c07e51b0a2a8996a2c",
-      "copy": "identical blob"
+      "copy": "Markdown links adjusted"
     },
     {
       "path": "ЛР5_Воротилов_Метелкин.md",
@@ -171,7 +171,18 @@
       "path": "МУ_лабораторная_5.md",
       "source": "МУ_лабораторная_5.md",
       "source_blob": "32d8f55100b8696cc1b79799082c9fedccc26a93",
+      "copy": "Markdown links adjusted"
+    },
+    {
+      "source": "МУ_лабораторная_5.docx",
+      "path": "МУ_лабораторная_5.docx",
+      "source_blob": "dda291cde0872e8f0abede56b7fceee57d173b44",
       "copy": "identical blob"
     }
-  ]
+  ],
+  "auxiliary_link_review": {
+    "adjusted_files": 5,
+    "links_to_archive": 60,
+    "preexisting_unresolved": []
+  }
 }

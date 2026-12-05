@@ -1,8 +1,8 @@
 {
   "source_commit": "b4f1a80094ca2f1346dedbe2f15e7ec9b104fad5",
   "lab": 6,
-  "files": 68,
-  "images": 18,
+  "files": 72,
+  "images": 20,
   "models": 20,
   "source_files": [
     {
@@ -27,7 +27,7 @@
       "path": "audit/LR6_v55_native_acceptance.md",
       "source": "audit/LR6_v55_native_acceptance.md",
       "source_blob": "fe419fd35409ccf9a5a1d5179c905a763bd11e82",
-      "copy": "identical blob"
+      "copy": "Markdown links adjusted"
     },
     {
       "path": "audit/LR6_v55_reopen_interference.md",
@@ -255,13 +255,13 @@
       "path": "tables/lr4_nominals_v14.md",
       "source": "tables/lr4_nominals_v14.md",
       "source_blob": "67c4946246d14364795629c07e51b0a2a8996a2c",
-      "copy": "identical blob"
+      "copy": "Markdown links adjusted"
     },
     {
       "path": "tables/lr4_nominals_v20.md",
       "source": "tables/lr4_nominals_v20.md",
       "source_blob": "0502ac24979e2182ba0149683d7dded895da7911",
-      "copy": "identical blob"
+      "copy": "Markdown links adjusted"
     },
     {
       "path": "ЛР6_Воротилов_Метелкин.md",
@@ -411,7 +411,36 @@
       "path": "МУ_лабораторная_6.md",
       "source": "МУ_лабораторная_6.md",
       "source_blob": "41730bebac19a1bb91ab377c19e0a4ff7e6e9736",
+      "copy": "Markdown links adjusted"
+    },
+    {
+      "source": "МУ_лабораторная_6.docx",
+      "path": "МУ_лабораторная_6.docx",
+      "source_blob": "fda058db764eeaa8233bfc6242fcfd1f68289c07",
+      "copy": "identical blob"
+    },
+    {
+      "source": "md_assets/ЛР6_Воротилов_Метелкин/media/image13.png",
+      "path": "md_assets/ЛР6_Воротилов_Метелкин/media/image13.png",
+      "source_blob": "3624e1718a7c3d459e1777c4b36aae1e8b537e2a",
+      "copy": "identical blob"
+    },
+    {
+      "source": "md_assets/ЛР6_Воротилов_Метелкин/media/image14.png",
+      "path": "md_assets/ЛР6_Воротилов_Метелкин/media/image14.png",
+      "source_blob": "8bf3e3500a3a9814ed383d1da9459062ddd44059",
+      "copy": "identical blob"
+    },
+    {
+      "source": "ЛР6_Сдача_Воротилов_Метелкин_AutoCAD/Протокол_ЛР6_Воротилов_Метелкин_AutoCAD.xlsx",
+      "path": "Протокол_ЛР6_Воротилов_Метелкин_AutoCAD.xlsx",
+      "source_blob": "97f0fd7e0524bae2983a21f798ab5b5bab621156",
       "copy": "identical blob"
     }
-  ]
+  ],
+  "auxiliary_link_review": {
+    "adjusted_files": 4,
+    "links_to_archive": 48,
+    "preexisting_unresolved": []
+  }
 }

@@ -1,8 +1,8 @@
 {
   "source_commit": "b4f1a80094ca2f1346dedbe2f15e7ec9b104fad5",
   "lab": 3,
-  "files": 196,
-  "images": 59,
+  "files": 217,
+  "images": 77,
   "models": 36,
   "source_files": [
     {
@@ -39,13 +39,13 @@
       "path": "audit/LR1-3_report_completeness.md",
       "source": "audit/LR1-3_report_completeness.md",
       "source_blob": "ae0ad62535b28e0701d02f533a3c3bc4d2d4f285",
-      "copy": "identical blob"
+      "copy": "Markdown links adjusted"
     },
     {
       "path": "audit/LR1-3_teacher_agreement.md",
       "source": "audit/LR1-3_teacher_agreement.md",
       "source_blob": "246921ae80d4b5dffc304dbc9be2ae54f6ff45c6",
-      "copy": "identical blob"
+      "copy": "Markdown links adjusted"
     },
     {
       "path": "lr3_smooth_decimate.py",
@@ -153,13 +153,13 @@
       "path": "photogrammetry/Анализ_SfM_трёх_моделей.md",
       "source": "photogrammetry/Анализ_SfM_трёх_моделей.md",
       "source_blob": "6149761657bc2c88139cfa7ec5d35ba93f6e1cfb",
-      "copy": "identical blob"
+      "copy": "Markdown links adjusted"
     },
     {
       "path": "photogrammetry/ИСТОРИЯ_ОБРАБОТКИ_ДАТАСЕТОВ.md",
       "source": "photogrammetry/ИСТОРИЯ_ОБРАБОТКИ_ДАТАСЕТОВ.md",
       "source_blob": "b1b8c92e315596f7d84efe7b04f7444a2a836f55",
-      "copy": "identical blob"
+      "copy": "Markdown links adjusted"
     },
     {
       "path": "photogrammetry/модель 2/LR3_smoothing_decimation/decimation_error.png",
@@ -1161,7 +1161,7 @@
       "path": "МУ_лабораторная_3.md",
       "source": "МУ_лабораторная_3.md",
       "source_blob": "596a5a0e8189b181fa566639b56e8760744b4e97",
-      "copy": "identical blob"
+      "copy": "Markdown links adjusted"
     },
     {
       "path": "Сканы отчетов/IMG_4711.jpeg",
@@ -1179,7 +1179,138 @@
       "path": "Сканы отчетов/README.md",
       "source": "Сканы отчетов/README.md",
       "source_blob": "f3451c442df7528e4d946fbcd0e89aef1a040850",
+      "copy": "Markdown links adjusted"
+    },
+    {
+      "source": "МУ_лабораторная_3.docx",
+      "path": "МУ_лабораторная_3.docx",
+      "source_blob": "2899ebd11e34130f34438a7112beddf65d5ea0e5",
+      "copy": "identical blob"
+    },
+    {
+      "source": "Протокол_ЛР_03.xlsx",
+      "path": "Протокол_ЛР_03.xlsx",
+      "source_blob": "1c857fa9c92e47dcf11742d1a731b858a79cafab",
+      "copy": "identical blob"
+    },
+    {
+      "source": "md_assets/ЛР3_Воротилов/media/image1.jpg",
+      "path": "md_assets/ЛР3_Воротилов/media/image1.jpg",
+      "source_blob": "8e4411388d2733361eb6d7da692c88fb12645512",
+      "copy": "identical blob"
+    },
+    {
+      "source": "md_assets/ЛР3_Воротилов/media/image10.jpg",
+      "path": "md_assets/ЛР3_Воротилов/media/image10.jpg",
+      "source_blob": "e8293dda7f4a8b4d38a79d069b1b858badaa19a1",
+      "copy": "identical blob"
+    },
+    {
+      "source": "md_assets/ЛР3_Воротилов/media/image11.jpg",
+      "path": "md_assets/ЛР3_Воротилов/media/image11.jpg",
+      "source_blob": "805be9d69633f95f9cc71b03f5fd2cf621983490",
+      "copy": "identical blob"
+    },
+    {
+      "source": "md_assets/ЛР3_Воротилов/media/image12.jpg",
+      "path": "md_assets/ЛР3_Воротилов/media/image12.jpg",
+      "source_blob": "12f767240af8578436414fb373bef5a6a0df1389",
+      "copy": "identical blob"
+    },
+    {
+      "source": "md_assets/ЛР3_Воротилов/media/image13.jpg",
+      "path": "md_assets/ЛР3_Воротилов/media/image13.jpg",
+      "source_blob": "911c4aa5ac3c3cf64e683fb224ba749c405810fd",
+      "copy": "identical blob"
+    },
+    {
+      "source": "md_assets/ЛР3_Воротилов/media/image14.jpg",
+      "path": "md_assets/ЛР3_Воротилов/media/image14.jpg",
+      "source_blob": "b42feb5be22a30809464863218d1142e661b0d81",
+      "copy": "identical blob"
+    },
+    {
+      "source": "md_assets/ЛР3_Воротилов/media/image15.jpg",
+      "path": "md_assets/ЛР3_Воротилов/media/image15.jpg",
+      "source_blob": "701b45a70f6562defa1dc50719e1fdabc5d9e940",
+      "copy": "identical blob"
+    },
+    {
+      "source": "md_assets/ЛР3_Воротилов/media/image16.jpg",
+      "path": "md_assets/ЛР3_Воротилов/media/image16.jpg",
+      "source_blob": "0a6f21f08d837aba000c4f24cde877a69f97b1df",
+      "copy": "identical blob"
+    },
+    {
+      "source": "md_assets/ЛР3_Воротилов/media/image17.jpg",
+      "path": "md_assets/ЛР3_Воротилов/media/image17.jpg",
+      "source_blob": "dd7f2fd2f1a5dbf8114c45978cfb10404401073d",
+      "copy": "identical blob"
+    },
+    {
+      "source": "md_assets/ЛР3_Воротилов/media/image2.png",
+      "path": "md_assets/ЛР3_Воротилов/media/image2.png",
+      "source_blob": "6e0b9d97422fc1d388be3d6ab85035fc375c804b",
+      "copy": "identical blob"
+    },
+    {
+      "source": "md_assets/ЛР3_Воротилов/media/image3.jpg",
+      "path": "md_assets/ЛР3_Воротилов/media/image3.jpg",
+      "source_blob": "1452a2940b19d6771ccd9dfd2ceeaca0be066c66",
+      "copy": "identical blob"
+    },
+    {
+      "source": "md_assets/ЛР3_Воротилов/media/image4.jpg",
+      "path": "md_assets/ЛР3_Воротилов/media/image4.jpg",
+      "source_blob": "e0ee4f634d3c987cfef49cbaac1c5433984199c8",
+      "copy": "identical blob"
+    },
+    {
+      "source": "md_assets/ЛР3_Воротилов/media/image5.png",
+      "path": "md_assets/ЛР3_Воротилов/media/image5.png",
+      "source_blob": "236e68ab8d3563cb48293781a63e393e4f4a23a7",
+      "copy": "identical blob"
+    },
+    {
+      "source": "md_assets/ЛР3_Воротилов/media/image6.jpg",
+      "path": "md_assets/ЛР3_Воротилов/media/image6.jpg",
+      "source_blob": "bafdee20fff2683118669071149d0ead783c66b1",
+      "copy": "identical blob"
+    },
+    {
+      "source": "md_assets/ЛР3_Воротилов/media/image7.jpg",
+      "path": "md_assets/ЛР3_Воротилов/media/image7.jpg",
+      "source_blob": "6a5807ab009a294c714c131f76eb6e31d250079c",
+      "copy": "identical blob"
+    },
+    {
+      "source": "md_assets/ЛР3_Воротилов/media/image8.jpg",
+      "path": "md_assets/ЛР3_Воротилов/media/image8.jpg",
+      "source_blob": "87929f9ba7c6735ec3d1a6513b6631a5736d6a42",
+      "copy": "identical blob"
+    },
+    {
+      "source": "md_assets/ЛР3_Воротилов/media/image9.png",
+      "path": "md_assets/ЛР3_Воротилов/media/image9.png",
+      "source_blob": "6c16b90677768f2962241b1745a6312b73b015c9",
+      "copy": "identical blob"
+    },
+    {
+      "source": "3d_screenshots/rendered/03_STL_orthographic_projections.png",
+      "path": "3d_screenshots/rendered/03_STL_orthographic_projections.png",
+      "source_blob": "236e68ab8d3563cb48293781a63e393e4f4a23a7",
+      "copy": "identical blob"
+    },
+    {
+      "source": "run_lr3_smooth_decimate.cmd",
+      "path": "run_lr3_smooth_decimate.cmd",
+      "source_blob": "7f4d3d9b6beb0f6840285c8b01103ac15c602b9e",
       "copy": "identical blob"
     }
-  ]
+  ],
+  "auxiliary_link_review": {
+    "adjusted_files": 6,
+    "links_to_archive": 53,
+    "preexisting_unresolved": []
+  }
 }

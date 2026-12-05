@@ -1,8 +1,8 @@
 {
   "source_commit": "b4f1a80094ca2f1346dedbe2f15e7ec9b104fad5",
   "lab": 2,
-  "files": 195,
-  "images": 118,
+  "files": 211,
+  "images": 132,
   "models": 25,
   "source_files": [
     {
@@ -45,7 +45,7 @@
       "path": "3d_screenshots/exports_msi2431/README.md",
       "source": "3d_screenshots/exports_msi2431/README.md",
       "source_blob": "5444f4329062ea874d7f5bd68af25bfd46fcacf9",
-      "copy": "identical blob"
+      "copy": "Markdown links adjusted"
     },
     {
       "path": "3d_screenshots/exports_msi2431/STL_3/01_iso_front.webp",
@@ -507,13 +507,13 @@
       "path": "audit/LR1-3_report_completeness.md",
       "source": "audit/LR1-3_report_completeness.md",
       "source_blob": "ae0ad62535b28e0701d02f533a3c3bc4d2d4f285",
-      "copy": "identical blob"
+      "copy": "Markdown links adjusted"
     },
     {
       "path": "audit/LR1-3_teacher_agreement.md",
       "source": "audit/LR1-3_teacher_agreement.md",
       "source_blob": "246921ae80d4b5dffc304dbc9be2ae54f6ff45c6",
-      "copy": "identical blob"
+      "copy": "Markdown links adjusted"
     },
     {
       "path": "md_assets/ЛР5_Воротилов_Метелкин/media/image2.png",
@@ -543,19 +543,19 @@
       "path": "photogrammetry/README.md",
       "source": "photogrammetry/README.md",
       "source_blob": "dc134c131ebdd3033536f3382656b49322ccce84",
-      "copy": "identical blob"
+      "copy": "Markdown links adjusted"
     },
     {
       "path": "photogrammetry/Анализ_SfM_трёх_моделей.md",
       "source": "photogrammetry/Анализ_SfM_трёх_моделей.md",
       "source_blob": "6149761657bc2c88139cfa7ec5d35ba93f6e1cfb",
-      "copy": "identical blob"
+      "copy": "Markdown links adjusted"
     },
     {
       "path": "photogrammetry/ИСТОРИЯ_ОБРАБОТКИ_ДАТАСЕТОВ.md",
       "source": "photogrammetry/ИСТОРИЯ_ОБРАБОТКИ_ДАТАСЕТОВ.md",
       "source_blob": "b1b8c92e315596f7d84efe7b04f7444a2a836f55",
-      "copy": "identical blob"
+      "copy": "Markdown links adjusted"
     },
     {
       "path": "photogrammetry/модель 1/fc48b706f223541cfea646812fdc4c1060a83e33/fc48b706f223541cfea646812fdc4c1060a83e33/bundle_adjustment.csv",
@@ -849,7 +849,7 @@
       "path": "scan/inter_scan/README.md",
       "source": "scan/inter_scan/README.md",
       "source_blob": "278c284cc82395aa3f72bc6cb1389a4c331df90f",
-      "copy": "identical blob"
+      "copy": "Markdown links adjusted"
     },
     {
       "path": "scan/source/Mesh_day1_uploaded.ply",
@@ -861,7 +861,7 @@
       "path": "scan_analysis/Анализ_Detal_MSI2431_2_3.md",
       "source": "scan_analysis/Анализ_Detal_MSI2431_2_3.md",
       "source_blob": "e1deaed59679cc4989b8375fd59a3f361e573dee",
-      "copy": "identical blob"
+      "copy": "Markdown links adjusted"
     },
     {
       "path": "Еще проект CrealityScan/Detal_MSI2431_2.m3d",
@@ -897,13 +897,13 @@
       "path": "МУ_лабораторная_2.md",
       "source": "МУ_лабораторная_2.md",
       "source_blob": "592f1c501b145a12f0e8bdc0c875180fc8d17278",
-      "copy": "identical blob"
+      "copy": "Markdown links adjusted"
     },
     {
       "path": "Сканы отчетов/README.md",
       "source": "Сканы отчетов/README.md",
       "source_blob": "f3451c442df7528e4d946fbcd0e89aef1a040850",
-      "copy": "identical blob"
+      "copy": "Markdown links adjusted"
     },
     {
       "path": "набор фото/IMG_4512 (2).jpeg",
@@ -1174,6 +1174,108 @@
       "source": "фото первой съемки на подставке/IMG_20260919_114240.jpg",
       "source_blob": "6a7b2766836964f13b6b82fa71334929e765ef3b",
       "copy": "identical blob"
+    },
+    {
+      "source": "МУ_лабораторная_2.docx",
+      "path": "МУ_лабораторная_2.docx",
+      "source_blob": "a15eccdd97a9b1b0c3689d4272612aa383313b76",
+      "copy": "identical blob"
+    },
+    {
+      "source": "Протокол_ЛР_02.xlsx",
+      "path": "Протокол_ЛР_02.xlsx",
+      "source_blob": "b1f0a2a9951416612788a4277af57640c7319e37",
+      "copy": "identical blob"
+    },
+    {
+      "source": "md_assets/ЛР2_Воротилов/media/image1.jpg",
+      "path": "md_assets/ЛР2_Воротилов/media/image1.jpg",
+      "source_blob": "97bade27aafee68044d0ce2444064f11fb62028a",
+      "copy": "identical blob"
+    },
+    {
+      "source": "md_assets/ЛР2_Воротилов/media/image10.png",
+      "path": "md_assets/ЛР2_Воротилов/media/image10.png",
+      "source_blob": "31871065c6d3c5233cd61992f1425abe6305e9f2",
+      "copy": "identical blob"
+    },
+    {
+      "source": "md_assets/ЛР2_Воротилов/media/image11.png",
+      "path": "md_assets/ЛР2_Воротилов/media/image11.png",
+      "source_blob": "ca331dcd5f271c9dae8d439a3a5adf847f7fb234",
+      "copy": "identical blob"
+    },
+    {
+      "source": "md_assets/ЛР2_Воротилов/media/image2.jpg",
+      "path": "md_assets/ЛР2_Воротилов/media/image2.jpg",
+      "source_blob": "f0a6d6c05743aac8319191caa599afb779b5d8a0",
+      "copy": "identical blob"
+    },
+    {
+      "source": "md_assets/ЛР2_Воротилов/media/image3.jpg",
+      "path": "md_assets/ЛР2_Воротилов/media/image3.jpg",
+      "source_blob": "bdd2c750c9129b491525725b83a5c5686a95a4cb",
+      "copy": "identical blob"
+    },
+    {
+      "source": "md_assets/ЛР2_Воротилов/media/image4.jpg",
+      "path": "md_assets/ЛР2_Воротилов/media/image4.jpg",
+      "source_blob": "447b4eae30459b3b8fe661ea7acfa41a9ada8cca",
+      "copy": "identical blob"
+    },
+    {
+      "source": "md_assets/ЛР2_Воротилов/media/image5.jpg",
+      "path": "md_assets/ЛР2_Воротилов/media/image5.jpg",
+      "source_blob": "452841f806271917849087c4f23925366b6ab11c",
+      "copy": "identical blob"
+    },
+    {
+      "source": "md_assets/ЛР2_Воротилов/media/image6.jpg",
+      "path": "md_assets/ЛР2_Воротилов/media/image6.jpg",
+      "source_blob": "abb85c47a2edd5f603adb717710412619fcabe46",
+      "copy": "identical blob"
+    },
+    {
+      "source": "md_assets/ЛР2_Воротилов/media/image7.jpg",
+      "path": "md_assets/ЛР2_Воротилов/media/image7.jpg",
+      "source_blob": "31eaae38aa275ba5afc3b5e39924480a07f5aa72",
+      "copy": "identical blob"
+    },
+    {
+      "source": "md_assets/ЛР2_Воротилов/media/image8.png",
+      "path": "md_assets/ЛР2_Воротилов/media/image8.png",
+      "source_blob": "4c161ddc0a69c67dca34b2b06177f1ab41076eab",
+      "copy": "identical blob"
+    },
+    {
+      "source": "md_assets/ЛР2_Воротилов/media/image9.png",
+      "path": "md_assets/ЛР2_Воротилов/media/image9.png",
+      "source_blob": "fe9b20637485acb0abd93f2e3746eb02d6c65d4e",
+      "copy": "identical blob"
+    },
+    {
+      "source": "photogrammetry/модель 1/Модель 1 до чистки.png",
+      "path": "photogrammetry/модель 1/Модель 1 до чистки.png",
+      "source_blob": "c883a4569e5478d8a7b5e4077b298fe80d961e82",
+      "copy": "identical blob"
+    },
+    {
+      "source": "3d_screenshots/rendered/01_scan_geometry_a.jpg",
+      "path": "3d_screenshots/rendered/01_scan_geometry_a.jpg",
+      "source_blob": "805be9d69633f95f9cc71b03f5fd2cf621983490",
+      "copy": "identical blob"
+    },
+    {
+      "source": "3d_screenshots/rendered/02_scan_geometry_regions.jpg",
+      "path": "3d_screenshots/rendered/02_scan_geometry_regions.jpg",
+      "source_blob": "12f767240af8578436414fb373bef5a6a0df1389",
+      "copy": "identical blob"
     }
-  ]
+  ],
+  "auxiliary_link_review": {
+    "adjusted_files": 10,
+    "links_to_archive": 139,
+    "preexisting_unresolved": [],
+    "repaired_missing_zip_links": 3
+  }
 }

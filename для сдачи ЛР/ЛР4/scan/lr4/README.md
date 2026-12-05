@@ -13,7 +13,7 @@
 | Продольные размеры | [протокол](axial_heights.md), [данные](axial_heights.json) |
 | Крепёж | [диагностика](mounting_diagnostics.md) |
 | Наклонный переход | [диагностика](chamfer_diagnostics.md) |
-| Иллюстрации | [figures](figures/) |
+| Иллюстрации | [figures](../../../../%D0%90%D1%80%D1%85%D0%B8%D0%B2/%D0%A0%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82/scan/lr4/figures) |
 
 Итоговые иллюстрации импортированы и проверены: [лист PNG](figures/lr4_assembly_dimensions.png), [SVG](figures/lr4_assembly_dimensions.svg), [диагностика P1](figures/lr4_chamfer_sections.png).
 

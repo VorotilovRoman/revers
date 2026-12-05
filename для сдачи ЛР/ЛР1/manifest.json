@@ -1,27 +1,27 @@
 {
   "source_commit": "b4f1a80094ca2f1346dedbe2f15e7ec9b104fad5",
   "lab": 1,
-  "files": 51,
-  "images": 43,
+  "files": 57,
+  "images": 47,
   "models": 0,
   "source_files": [
     {
       "path": "audit/LR1-3_report_completeness.md",
       "source": "audit/LR1-3_report_completeness.md",
       "source_blob": "ae0ad62535b28e0701d02f533a3c3bc4d2d4f285",
-      "copy": "identical blob"
+      "copy": "Markdown links adjusted"
     },
     {
       "path": "audit/LR1-3_teacher_agreement.md",
       "source": "audit/LR1-3_teacher_agreement.md",
       "source_blob": "246921ae80d4b5dffc304dbc9be2ae54f6ff45c6",
-      "copy": "identical blob"
+      "copy": "Markdown links adjusted"
     },
     {
       "path": "audit/LR6_fastener_photo_clarification.md",
       "source": "audit/LR6_fastener_photo_clarification.md",
       "source_blob": "966578be453f797440559fec574de95c56b6be96",
-      "copy": "identical blob"
+      "copy": "Markdown links adjusted"
     },
     {
       "path": "md_assets/ЛР1_Воротилов/media/image1.jpg",
@@ -129,7 +129,7 @@
       "path": "scan/inter_scan/README.md",
       "source": "scan/inter_scan/README.md",
       "source_blob": "278c284cc82395aa3f72bc6cb1389a4c331df90f",
-      "copy": "identical blob"
+      "copy": "Markdown links adjusted"
     },
     {
       "path": "scan/v2_quality/datum_axonometric.png",
@@ -141,7 +141,7 @@
       "path": "sketches/lr1/README.md",
       "source": "sketches/lr1/README.md",
       "source_blob": "e6dfa4347bb1258cab80995959d18fed3d39d2a4",
-      "copy": "identical blob"
+      "copy": "Markdown links adjusted"
     },
     {
       "path": "sketches/lr1/assembly_dimensions.svg",
@@ -165,7 +165,7 @@
       "path": "МУ_лабораторная_1.md",
       "source": "МУ_лабораторная_1.md",
       "source_blob": "6b51e38bdabbcb771bc8186ccde6d672111713f1",
-      "copy": "identical blob"
+      "copy": "Markdown links adjusted"
     },
     {
       "path": "Сканы отчетов/IMG_4707.jpeg",
@@ -219,7 +219,7 @@
       "path": "Сканы отчетов/README.md",
       "source": "Сканы отчетов/README.md",
       "source_blob": "f3451c442df7528e4d946fbcd0e89aef1a040850",
-      "copy": "identical blob"
+      "copy": "Markdown links adjusted"
     },
     {
       "path": "набор фото/IMG_4539.jpeg",
@@ -310,6 +310,47 @@
       "source": "фото к 1ой ЛР/эскиз вид спереди.jpeg",
       "source_blob": "90cab9e0ffb5e13bd1f3f3f029d462d756f3631e",
       "copy": "identical blob"
+    },
+    {
+      "source": "МУ_лабораторная_1.docx",
+      "path": "МУ_лабораторная_1.docx",
+      "source_blob": "d0756761989ec966520f4176cb801205dc789614",
+      "copy": "identical blob"
+    },
+    {
+      "source": "Протокол_ЛР_01.xlsx",
+      "path": "Протокол_ЛР_01.xlsx",
+      "source_blob": "ab42d0c8f17faa366c5d76bee67b7b36e21d561c",
+      "copy": "identical blob"
+    },
+    {
+      "source": "md_assets/ЛР1_Воротилов/media/image13.png",
+      "path": "md_assets/ЛР1_Воротилов/media/image13.png",
+      "source_blob": "236e68ab8d3563cb48293781a63e393e4f4a23a7",
+      "copy": "identical blob"
+    },
+    {
+      "source": "md_assets/ЛР1_Воротилов/media/image14.png",
+      "path": "md_assets/ЛР1_Воротилов/media/image14.png",
+      "source_blob": "80527a2e0124e716effe6b71631cda21e2d9234f",
+      "copy": "identical blob"
+    },
+    {
+      "source": "md_assets/ЛР1_Воротилов/media/image2.jpg",
+      "path": "md_assets/ЛР1_Воротилов/media/image2.jpg",
+      "source_blob": "6336b26901671e1bff044130e2809bb035f460da",
+      "copy": "identical blob"
+    },
+    {
+      "source": "md_assets/ЛР1_Воротилов/media/image3.jpg",
+      "path": "md_assets/ЛР1_Воротилов/media/image3.jpg",
+      "source_blob": "c495fb3540f7d6cb9e3eff82ee48a9d5ba745b14",
+      "copy": "identical blob"
     }
-  ]
+  ],
+  "auxiliary_link_review": {
+    "adjusted_files": 7,
+    "links_to_archive": 20,
+    "preexisting_unresolved": []
+  }
 }
