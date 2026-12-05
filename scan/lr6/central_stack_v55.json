@@ -1,0 +1,260 @@
+{
+  "source_commit": "357fb7c9a3375489aefc44c6239aa3b284a17a46",
+  "source_path": "scan/lr4/figures/central_sections.svg",
+  "source_blob": "765b1bd1db3456f75d7389118aaae4ea310d69bc",
+  "method": "Inverted Matplotlib plot coordinates, exact displayed source line segments, not raw PLY. No alignment; widths from central plane intersections, not fitted diameters.",
+  "widths": {
+    "X_0": [
+      {
+        "y": -18,
+        "hits": [
+          -4.60413,
+          4.99605
+        ],
+        "width": 9.60017
+      },
+      {
+        "y": -17,
+        "hits": [
+          -4.63445,
+          4.97539
+        ],
+        "width": 9.60984
+      },
+      {
+        "y": -16,
+        "hits": [
+          -4.66561,
+          4.94869
+        ],
+        "width": 9.6143
+      },
+      {
+        "y": -15,
+        "hits": [
+          -4.57617,
+          4.91306
+        ],
+        "width": 9.48923
+      },
+      {
+        "y": -13,
+        "hits": [
+          -6.94906,
+          6.98336
+        ],
+        "width": 13.93242
+      },
+      {
+        "y": -12.75,
+        "hits": [
+          -7.00766,
+          7.07795
+        ],
+        "width": 14.08561
+      },
+      {
+        "y": -12.5,
+        "hits": [
+          -7.0295,
+          7.12108
+        ],
+        "width": 14.15058
+      },
+      {
+        "y": -12.25,
+        "hits": [
+          -7.03513,
+          7.14223
+        ],
+        "width": 14.17736
+      },
+      {
+        "y": -12,
+        "hits": [
+          -7.04849,
+          7.181
+        ],
+        "width": 14.22949
+      },
+      {
+        "y": -11,
+        "hits": [
+          -8.43535,
+          9.15688
+        ],
+        "width": 17.59224
+      },
+      {
+        "y": -10.75,
+        "hits": [
+          -8.51453,
+          9.18843
+        ],
+        "width": 17.70296
+      },
+      {
+        "y": -10.5,
+        "hits": [
+          -8.52746,
+          9.20114
+        ],
+        "width": 17.7286
+      },
+      {
+        "y": -10.25,
+        "hits": [
+          -8.53959,
+          9.23825
+        ],
+        "width": 17.77784
+      }
+    ],
+    "Z_0": [
+      {
+        "y": -18,
+        "hits": [
+          -4.49655,
+          5.64234
+        ],
+        "width": 10.13889
+      },
+      {
+        "y": -17,
+        "hits": [
+          -4.41444,
+          5.61969
+        ],
+        "width": 10.03413
+      },
+      {
+        "y": -16,
+        "hits": [
+          -4.46918,
+          5.58966
+        ],
+        "width": 10.05885
+      },
+      {
+        "y": -15,
+        "hits": [
+          -4.35989,
+          5.56438
+        ],
+        "width": 9.92427
+      },
+      {
+        "y": -13,
+        "hits": [
+          -6.85347,
+          7.91377
+        ],
+        "width": 14.76724
+      },
+      {
+        "y": -12.75,
+        "hits": [
+          -6.92126,
+          8.02362
+        ],
+        "width": 14.94488
+      },
+      {
+        "y": -12.5,
+        "hits": [
+          -6.93579,
+          8.07274
+        ],
+        "width": 15.00854
+      },
+      {
+        "y": -12.25,
+        "hits": [
+          -6.94856,
+          8.10781
+        ],
+        "width": 15.05637
+      },
+      {
+        "y": -12,
+        "hits": [
+          -6.96544,
+          8.14569
+        ],
+        "width": 15.11112
+      },
+      {
+        "y": -11,
+        "hits": [
+          -8.57876,
+          9.76071
+        ],
+        "width": 18.33947
+      },
+      {
+        "y": -10.75,
+        "hits": [
+          -8.71589,
+          9.83423
+        ],
+        "width": 18.55012
+      },
+      {
+        "y": -10.5,
+        "hits": [
+          -8.84654,
+          9.88843
+        ],
+        "width": 18.73496
+      },
+      {
+        "y": -10.25,
+        "hits": [
+          -8.98996,
+          9.93323
+        ],
+        "width": 18.92319
+      }
+    ]
+  },
+  "parts": [
+    {
+      "name": "lower steel",
+      "layer": "ZH_CENTRAL_WASHER",
+      "r": 9,
+      "y0": -11.75,
+      "y1": -10,
+      "color": "#a0a0a0",
+      "volume_mm3": 357.3561643458389
+    },
+    {
+      "name": "rubber",
+      "layer": "ZH_CENTRAL_SEAL_RUBBER",
+      "r": 6.75,
+      "y0": -12.5,
+      "y1": -11.75,
+      "color": "#181818",
+      "volume_mm3": 69.6549996163112
+    },
+    {
+      "name": "seal metal",
+      "layer": "ZH_CENTRAL_SEAL_METAL",
+      "r": 7.25,
+      "y0": -14,
+      "y1": -12.5,
+      "color": "#a0a0a0",
+      "volume_mm3": 172.2967220953152
+    },
+    {
+      "name": "head",
+      "layer": "ZH_NOSE",
+      "r": 5,
+      "y0": -20,
+      "y1": -14,
+      "color": "#a0a0a0",
+      "volume_mm3": 406.28699275463606
+    }
+  ],
+  "bore_radius_mm": 4,
+  "notes": "Metal/rubber split and bore conditional; no hidden shank; visible outer envelope preserved overall length. R2 > R1."
+}
