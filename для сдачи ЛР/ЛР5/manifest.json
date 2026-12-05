@@ -1,8 +1,8 @@
 {
   "source_commit": "b4f1a80094ca2f1346dedbe2f15e7ec9b104fad5",
   "lab": 5,
-  "files": 29,
-  "images": 8,
+  "files": 36,
+  "images": 15,
   "models": 2,
   "source_files": [
     {
@@ -177,6 +177,48 @@
       "source": "МУ_лабораторная_5.docx",
       "path": "МУ_лабораторная_5.docx",
       "source_blob": "dda291cde0872e8f0abede56b7fceee57d173b44",
+      "copy": "identical blob"
+    },
+    {
+      "source": "scan/v2_quality/datum_orthographic.png",
+      "path": "scan/v2_quality/datum_orthographic.png",
+      "source_blob": "357d3a295b0f9d17ca5e243be3f94160027761a2",
+      "copy": "identical blob"
+    },
+    {
+      "source": "scan/figures/section_quality.png",
+      "path": "scan/figures/section_quality.png",
+      "source_blob": "1ca6202b935ba8fc7c261d8ed0a10ebf86948422",
+      "copy": "identical blob"
+    },
+    {
+      "source": "scan/inter_scan/distance_maps.png",
+      "path": "scan/inter_scan/distance_maps.png",
+      "source_blob": "316c17246b9ed3857668a1652578056aac39628c",
+      "copy": "identical blob"
+    },
+    {
+      "source": "scan/lr4/figures/lr4_assembly_dimensions.png",
+      "path": "scan/lr4/figures/lr4_assembly_dimensions.png",
+      "source_blob": "5af4a09298f8830f01816188b81baf5b34ac9a80",
+      "copy": "identical blob"
+    },
+    {
+      "source": "scan/lr4/figures/lr4_d4.png",
+      "path": "scan/lr4/figures/lr4_d4.png",
+      "source_blob": "c68f9e1ed9fe4df0505fb235a8b3fd41ed95616a",
+      "copy": "identical blob"
+    },
+    {
+      "source": "scan/lr4/linear_series.svg",
+      "path": "scan/lr4/linear_series.svg",
+      "source_blob": "70728962087834be769341138886b703ed390a0f",
+      "copy": "identical blob"
+    },
+    {
+      "source": "scan/lr4/primitive_quality.svg",
+      "path": "scan/lr4/primitive_quality.svg",
+      "source_blob": "2e14eb36a748bff36faa1bd790f1782aaaeb1333",
       "copy": "identical blob"
     }
   ],
