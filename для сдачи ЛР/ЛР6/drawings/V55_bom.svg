@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297"><rect width="420" height="297" fill="white"/>
+<rect x="10" y="10" width="400" height="277" fill="none" stroke="#111" stroke-width="0.5"/>
+<text x="15" y="19" font-family="DejaVu Sans" font-size="6" text-anchor="start" font-weight="bold">Магнитный захват — ведомость состава модели</text>
+<text x="15" y="25" font-family="DejaVu Sans" font-size="3.4" text-anchor="start">Учебная реконструкция | V5.5 | размеры в мм | не для изготовления</text>
+<path d="M15.000,40.000 L15.000,232.000" fill="none" stroke="#101010" stroke-width="0.25"/>
+<path d="M38.000,40.000 L38.000,232.000" fill="none" stroke="#101010" stroke-width="0.25"/>
+<path d="M165.000,40.000 L165.000,232.000" fill="none" stroke="#101010" stroke-width="0.25"/>
+<path d="M370.000,40.000 L370.000,232.000" fill="none" stroke="#101010" stroke-width="0.25"/>
+<path d="M403.000,40.000 L403.000,232.000" fill="none" stroke="#101010" stroke-width="0.25"/>
+<path d="M15.000,40.000 L403.000,40.000" fill="none" stroke="#101010" stroke-width="0.25"/>
+<path d="M15.000,52.000 L403.000,52.000" fill="none" stroke="#101010" stroke-width="0.25"/>
+<path d="M15.000,64.000 L403.000,64.000" fill="none" stroke="#101010" stroke-width="0.25"/>
+<path d="M15.000,76.000 L403.000,76.000" fill="none" stroke="#101010" stroke-width="0.25"/>
+<path d="M15.000,88.000 L403.000,88.000" fill="none" stroke="#101010" stroke-width="0.25"/>
+<path d="M15.000,100.000 L403.000,100.000" fill="none" stroke="#101010" stroke-width="0.25"/>
+<path d="M15.000,112.000 L403.000,112.000" fill="none" stroke="#101010" stroke-width="0.25"/>
+<path d="M15.000,124.000 L403.000,124.000" fill="none" stroke="#101010" stroke-width="0.25"/>
+<path d="M15.000,136.000 L403.000,136.000" fill="none" stroke="#101010" stroke-width="0.25"/>
+<path d="M15.000,148.000 L403.000,148.000" fill="none" stroke="#101010" stroke-width="0.25"/>
+<path d="M15.000,160.000 L403.000,160.000" fill="none" stroke="#101010" stroke-width="0.25"/>
+<path d="M15.000,172.000 L403.000,172.000" fill="none" stroke="#101010" stroke-width="0.25"/>
+<path d="M15.000,184.000 L403.000,184.000" fill="none" stroke="#101010" stroke-width="0.25"/>
+<path d="M15.000,196.000 L403.000,196.000" fill="none" stroke="#101010" stroke-width="0.25"/>
+<path d="M15.000,208.000 L403.000,208.000" fill="none" stroke="#101010" stroke-width="0.25"/>
+<path d="M15.000,220.000 L403.000,220.000" fill="none" stroke="#101010" stroke-width="0.25"/>
+<path d="M15.000,232.000 L403.000,232.000" fill="none" stroke="#101010" stroke-width="0.25"/>
+<text x="26" y="48" font-family="DejaVu Sans" font-size="3.6" text-anchor="middle" font-weight="bold">Поз.</text>
+<text x="42" y="48" font-family="DejaVu Sans" font-size="3.6" text-anchor="start" font-weight="bold">Наименование</text>
+<text x="169" y="48" font-family="DejaVu Sans" font-size="3.6" text-anchor="start" font-weight="bold">Номинальные размеры, мм / примечание</text>
+<text x="386" y="48" font-family="DejaVu Sans" font-size="3.6" text-anchor="middle" font-weight="bold">Кол.</text>
+<text x="26" y="60" font-family="DejaVu Sans" font-size="3.5" text-anchor="middle">01</text>
+<text x="42" y="60" font-family="DejaVu Sans" font-size="3.5" text-anchor="start">Монтажный блок</text>
+<text x="169" y="60" font-family="DejaVu Sans" font-size="3.5" text-anchor="start">56 × 40 × 40; полки 10; перемычка 32</text>
+<text x="386" y="60" font-family="DejaVu Sans" font-size="3.5" text-anchor="middle">1</text>
+<text x="26" y="72" font-family="DejaVu Sans" font-size="3.5" text-anchor="middle">02</text>
+<text x="42" y="72" font-family="DejaVu Sans" font-size="3.5" text-anchor="start">Резьбовая вставка</text>
+<text x="169" y="72" font-family="DejaVu Sans" font-size="3.5" text-anchor="start">Ø6 × 5; условная M4 × 0,7; проход Ø3,3</text>
+<text x="386" y="72" font-family="DejaVu Sans" font-size="3.5" text-anchor="middle">4</text>
+<text x="26" y="84" font-family="DejaVu Sans" font-size="3.5" text-anchor="middle">03</text>
+<text x="42" y="84" font-family="DejaVu Sans" font-size="3.5" text-anchor="start">Переходник</text>
+<text x="169" y="84" font-family="DejaVu Sans" font-size="3.5" text-anchor="start">25,6 × 20 × 15</text>
+<text x="386" y="84" font-family="DejaVu Sans" font-size="3.5" text-anchor="middle">1</text>
+<text x="26" y="96" font-family="DejaVu Sans" font-size="3.5" text-anchor="middle">04</text>
+<text x="42" y="96" font-family="DejaVu Sans" font-size="3.5" text-anchor="start">Буртик</text>
+<text x="169" y="96" font-family="DejaVu Sans" font-size="3.5" text-anchor="start">Ø30 × 5</text>
+<text x="386" y="96" font-family="DejaVu Sans" font-size="3.5" text-anchor="middle">1</text>
+<text x="26" y="108" font-family="DejaVu Sans" font-size="3.5" text-anchor="middle">05</text>
+<text x="42" y="108" font-family="DejaVu Sans" font-size="3.5" text-anchor="start">Верхняя крышка</text>
+<text x="169" y="108" font-family="DejaVu Sans" font-size="3.5" text-anchor="start">52 × 57 × 10</text>
+<text x="386" y="108" font-family="DejaVu Sans" font-size="3.5" text-anchor="middle">1</text>
+<text x="26" y="120" font-family="DejaVu Sans" font-size="3.5" text-anchor="middle">06</text>
+<text x="42" y="120" font-family="DejaVu Sans" font-size="3.5" text-anchor="start">Корпус</text>
+<text x="169" y="120" font-family="DejaVu Sans" font-size="3.5" text-anchor="start">52 × 57 × 50; 8 пазов R1,4</text>
+<text x="386" y="120" font-family="DejaVu Sans" font-size="3.5" text-anchor="middle">1</text>
+<text x="26" y="132" font-family="DejaVu Sans" font-size="3.5" text-anchor="middle">07</text>
+<text x="42" y="132" font-family="DejaVu Sans" font-size="3.5" text-anchor="start">Нижняя крышка</text>
+<text x="169" y="132" font-family="DejaVu Sans" font-size="3.5" text-anchor="start">56 × 58 × 10</text>
+<text x="386" y="132" font-family="DejaVu Sans" font-size="3.5" text-anchor="middle">1</text>
+<text x="26" y="144" font-family="DejaVu Sans" font-size="3.5" text-anchor="middle">08</text>
+<text x="42" y="144" font-family="DejaVu Sans" font-size="3.5" text-anchor="start">Головка винта крышки</text>
+<text x="169" y="144" font-family="DejaVu Sans" font-size="3.5" text-anchor="start">Ø9,5 × 2; посадка Ø10 × 2,5; сетка 40 × 40</text>
+<text x="386" y="144" font-family="DejaVu Sans" font-size="3.5" text-anchor="middle">8</text>
+<text x="26" y="156" font-family="DejaVu Sans" font-size="3.5" text-anchor="middle">09</text>
+<text x="42" y="156" font-family="DejaVu Sans" font-size="3.5" text-anchor="start">Фитинг (условная модель PC04-01)</text>
+<text x="169" y="156" font-family="DejaVu Sans" font-size="3.5" text-anchor="start">S10; проход Ø4; выступ вместе с цангой 12,2</text>
+<text x="386" y="156" font-family="DejaVu Sans" font-size="3.5" text-anchor="middle">2</text>
+<text x="26" y="168" font-family="DejaVu Sans" font-size="3.5" text-anchor="middle">10</text>
+<text x="42" y="168" font-family="DejaVu Sans" font-size="3.5" text-anchor="start">Цанга фитинга</text>
+<text x="169" y="168" font-family="DejaVu Sans" font-size="3.5" text-anchor="start">Условная геометрия, часть узла фитинга</text>
+<text x="386" y="168" font-family="DejaVu Sans" font-size="3.5" text-anchor="middle">2</text>
+<text x="26" y="180" font-family="DejaVu Sans" font-size="3.5" text-anchor="middle">11</text>
+<text x="42" y="180" font-family="DejaVu Sans" font-size="3.5" text-anchor="start">Головка центрального болта</text>
+<text x="169" y="180" font-family="DejaVu Sans" font-size="3.5" text-anchor="start">Ø10 × 6; скрытый стержень не восстановлен</text>
+<text x="386" y="180" font-family="DejaVu Sans" font-size="3.5" text-anchor="middle">1</text>
+<text x="26" y="192" font-family="DejaVu Sans" font-size="3.5" text-anchor="middle">12</text>
+<text x="42" y="192" font-family="DejaVu Sans" font-size="3.5" text-anchor="start">Верхнее кольцо металлическое</text>
+<text x="169" y="192" font-family="DejaVu Sans" font-size="3.5" text-anchor="start">Ø14,5 × 0,5; проход Ø8</text>
+<text x="386" y="192" font-family="DejaVu Sans" font-size="3.5" text-anchor="middle">1</text>
+<text x="26" y="204" font-family="DejaVu Sans" font-size="3.5" text-anchor="middle">13</text>
+<text x="42" y="204" font-family="DejaVu Sans" font-size="3.5" text-anchor="start">Резиновое кольцо</text>
+<text x="169" y="204" font-family="DejaVu Sans" font-size="3.5" text-anchor="start">Ø14,5 × 1,75; проход Ø8</text>
+<text x="386" y="204" font-family="DejaVu Sans" font-size="3.5" text-anchor="middle">1</text>
+<text x="26" y="216" font-family="DejaVu Sans" font-size="3.5" text-anchor="middle">14</text>
+<text x="42" y="216" font-family="DejaVu Sans" font-size="3.5" text-anchor="start">Нижняя шайба</text>
+<text x="169" y="216" font-family="DejaVu Sans" font-size="3.5" text-anchor="start">Ø18 × 1,75; проход Ø8</text>
+<text x="386" y="216" font-family="DejaVu Sans" font-size="3.5" text-anchor="middle">1</text>
+<text x="42" y="228" font-family="DejaVu Sans" font-size="3.8" text-anchor="start" font-weight="bold">ИТОГО: тела ACIS</text>
+<text x="386" y="228" font-family="DejaVu Sans" font-size="3.8" text-anchor="middle" font-weight="bold">26</text>
+<path d="M10.000,255.000 L410.000,255.000" fill="none" stroke="#101010" stroke-width="0.5"/>
+<path d="M260.000,255.000 L260.000,287.000" fill="none" stroke="#101010" stroke-width="0.5"/>
+<text x="15" y="262" font-family="DejaVu Sans" font-size="3.3" text-anchor="start">Ведомость учебной модели, состав по таблице 5 отчёта ЛР6.</text>
+<text x="15" y="267" font-family="DejaVu Sans" font-size="3.3" text-anchor="start">Номера позиций относятся к данной ведомости, не к библиотечным атрибутам DWG.</text>
+<text x="15" y="272" font-family="DejaVu Sans" font-size="3.3" text-anchor="start">Точные марки материалов, длины реальных винтов, резьбы и допуски не установлены.</text>
+<text x="265" y="263" font-family="DejaVu Sans" font-size="3.5" text-anchor="start" font-weight="bold">МТУСИ • МСИ 2431 • Бригада № 1</text>
+<text x="265" y="270" font-family="DejaVu Sans" font-size="3.5" text-anchor="start">Воротилов Р. Ю. / Метелкин Ю. Г.</text>
+<text x="265" y="277" font-family="DejaVu Sans" font-size="3.5" text-anchor="start">Захват магнитный | V5.5 | Лист 4/4</text>
+<text x="265" y="283" font-family="DejaVu Sans" font-size="3.2" text-anchor="start">06.12.2026 | Учебный чертёж</text>
+</svg>

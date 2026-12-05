@@ -1,0 +1,134 @@
+{
+  "README.md": {
+    "sha256": "6af9dae2eb93aaa20eeb4b17d8af89b31484367cb8a977b908ca2bb71a4219b1",
+    "bytes": 4348
+  },
+  "audit/LR6_v55_final_acceptance.md": {
+    "sha256": "27ec41b1b1d78b6970a3d82d672f3944696e9cc123e7042e859850b78e3ef528",
+    "bytes": 5145
+  },
+  "audit/LR6_v55_full_regression.md": {
+    "sha256": "d70ff433b2946aa80e5ddaf5c1b63ca8b9d341b7c1d1408639c922c5a5714316",
+    "bytes": 5196
+  },
+  "audit/LR6_v55_reopen_interference.md": {
+    "sha256": "e0c337f397fcff068ea9cc9fe3fc4909ca08839e2e07770f9d589901ae0497c5",
+    "bytes": 7253
+  },
+  "drawings/README.md": {
+    "sha256": "80d6e5a00109c47fad8d0a706600b3f3d1dcb75a537225beb6395c341be3df0f",
+    "bytes": 4843
+  },
+  "drawings/V55_assembly.svg": {
+    "sha256": "9b4445c860047e86916e260bd651a867c82d37b4b3e1c838625e3f23e01bc78f",
+    "bytes": 189621
+  },
+  "drawings/V55_bom.svg": {
+    "sha256": "4c859caad26eab9b4789c3a37664e9932cd64060c50d85837ec4eb2e3a043bc6",
+    "bytes": 11070
+  },
+  "drawings/V55_drawings.pdf": {
+    "sha256": "54e1f58a8e06ccb8d6c20bf615fb31389645cd2940575ce25a9d9b5f68a2ecac",
+    "bytes": 199578
+  },
+  "drawings/V55_profiles.svg": {
+    "sha256": "e9b6cf15e08f0f7356a5f55d9d393d0d714e11a8b8b7e8aa657cf636f9d36bb6",
+    "bytes": 38235
+  },
+  "drawings/V55_sections.svg": {
+    "sha256": "85a738b57abccd070ea2c451f81c2aef6afa62073fcf607d56b2ea98c191600e",
+    "bytes": 40237
+  },
+  "drawings/V55_views_1to1.dxf": {
+    "sha256": "ce8300330c01cef000bd13a8528da70e14c5f8b41d6d423dbacc9514dad07bc4",
+    "bytes": 436555
+  },
+  "drawings/build_v55_drawings.py": {
+    "sha256": "60d79c33764bd8431634edf48f56104b63afa21df2774f38b19e6529b35076bb",
+    "bytes": 16177
+  },
+  "export/STEP/KD-01_OCCT_same_drawing.step": {
+    "sha256": "920334a22d167757c55632cd8f8da7441d7254048fcd4fda3b8a699e5d582cc3",
+    "bytes": 61737
+  },
+  "export/STL/KD-01_AutoCAD.stl": {
+    "sha256": "61a18747d5b8d9e979980af216585143ca9318be565a00089eb1f93ee37f260f",
+    "bytes": 77084
+  },
+  "model/00_Модель_захвата/Zahvat_Parametric_V5_5_candidate.lsp": {
+    "sha256": "9bd1706412e6bf4d57781b3e057e8d71d408176050795264ef31926dd2f7e332",
+    "bytes": 36720
+  },
+  "model/00_Модель_захвата/Zahvat_Parametric_V5_5_test.dwg": {
+    "sha256": "433f60a4ddc78e8fe80cd724b9cc905839a31ac8706b4728d89176dc37d93c53",
+    "bytes": 136686
+  },
+  "model/00_Модель_захвата/Zahvat_Sketch_Parametric.dwg": {
+    "sha256": "2ca90c1dc843e5cee9497e1feef4b954f638eaf1f0cf438182e93ec5c6afc1c1",
+    "bytes": 266492
+  },
+  "model/01_Планка/LR6_plank.lsp": {
+    "sha256": "e7a4eaf6d8f1f12c33bc189ad35bb6bfa05dc8698df98d39239b5674f42feb64",
+    "bytes": 927
+  },
+  "model/01_Планка/LR6_plank_centered.lsp": {
+    "sha256": "ec155b395afafa9c3ea7426ffc71b93e7ed28422852911facd55af131272de6d",
+    "bytes": 1259
+  },
+  "model/01_Планка/Plank_L120_B30_AutoCAD.dwg": {
+    "sha256": "98ff1824c19abe9420d6bc824cffe0d83beab3b4e9600310aaee8105485d48dc",
+    "bytes": 19690
+  },
+  "model/01_Планка/Plank_L80_B20_AutoCAD.dwg": {
+    "sha256": "f30ab01472b66c4db161809612bfba4c9debbae8b78c9eb8e4c74ad369ce9e2b",
+    "bytes": 19689
+  },
+  "model/02_КД-01/KD-01_AutoCAD.dwg": {
+    "sha256": "97e47f606af18a8fb469487ed26bdf4015583bb800505374e333b919575dd9f4",
+    "bytes": 27723
+  },
+  "model/03_Сборка/KD-01_assembly_verified.dwg": {
+    "sha256": "3bc0b3dca34f5060d4f1c7d8f754470f0e02aa0a0d60789e7fcda059c2cf8d6b",
+    "bytes": 45110
+  },
+  "scan/lr6/central_stack_v55.json": {
+    "sha256": "979077f86731fe4874fcbcc7dedfc54326201ed50c0a7f2223553dfb3869aa1b",
+    "bytes": 5182
+  },
+  "scan/lr6/v55_native/cad_v55_fixed.stl": {
+    "sha256": "ac5b625082b53ae2a45e02a96785f8725a6d5428a0f73485d4d1df116636f462",
+    "bytes": 755884
+  },
+  "scan/lr6/v55_native/comparison_v55.json": {
+    "sha256": "8d68a7115ff25f189da8338287f53a4528a1dea413960d69b5c02a7a67c901ed",
+    "bytes": 2047
+  },
+  "scan/sections/Воротилов/Section_Ym5_AutoCAD.dwg": {
+    "sha256": "c26f10e619cd6d910e878ad5b46311508921fb88f3706f6cff3af6fe21a73c19",
+    "bytes": 150771
+  },
+  "scan/sections/Воротилов/V2_Y-5.dxf": {
+    "sha256": "18116ca37f2101f8b6bc2b31936fb7c1ec00feeb32a207fb2c467f548ce016e2",
+    "bytes": 460167
+  },
+  "scan/sections/Метелкин/Section_Y0_AutoCAD.dwg": {
+    "sha256": "b0aa4501c9ecfafd6f97631b7798eeed2a3549abb1ea0d114d3d07fac1f8fae2",
+    "bytes": 141873
+  },
+  "scan/sections/Метелкин/V2_Y0.dxf": {
+    "sha256": "37c03df88c5a3762695f4f37f427c47242afd10745ae06a9dacd316645c07295",
+    "bytes": 426302
+  },
+  "tables/lr4_nominals_v14.md": {
+    "sha256": "846648ab6bd49c7e9ce90030a8aa84387cab709df68738b6dcb57ddb578a565e",
+    "bytes": 15179
+  },
+  "tables/lr4_nominals_v20.md": {
+    "sha256": "922980ddd6ec22f26553eccefa5189e0d4757ae9acd40b9e3011bd63ac23ca23",
+    "bytes": 35632
+  },
+  "ЛР6_Воротилов_Метелкин.md": {
+    "sha256": "0b342c36f9df0cc0b99a1f4ae7d02507ca878dca0f75c2fb1ad7648949c94140",
+    "bytes": 50756
+  }
+}
